@@ -1,0 +1,209 @@
+---
+---
+// Override link colour before theme import so !important wins cleanly after
+$link-color: #444;
+
+// Sidebar width overrides (defaults: 200/300/400px)
+$right-sidebar-width-narrow: 160px;
+$right-sidebar-width:        220px;
+$right-sidebar-width-wide:   260px;
+
+@import "minimal-mistakes";
+
+// Global link colour — override theme blue
+a, a:visited {
+  color: #444 !important;
+}
+
+a:hover {
+  color: #111 !important;
+}
+
+
+// Reduce outer page padding
+#main { padding-inline: 0; margin-inline: 1em; }
+
+// Remove top margin from first sidebar child
+.sidebar > *:first-child { margin-top: 0 !important; }
+.sidebar { padding-right: 5px; }
+
+// Author avatar — left-aligned with defined border
+.author__avatar {
+  text-align: left;
+  img {
+    margin: 0;
+    border: 1px solid #000;
+    border-radius: 50%;
+  }
+}
+
+// Remove sidebar fade-out effect
+.sidebar {
+  opacity: 1 !important;
+  transition: none !important;
+}
+
+// Sidebar search link
+.sidebar__search-link {
+  margin-top: 1em;
+
+  h3 { margin-top: 0; margin-bottom: 0; }
+
+  a, a:hover {
+    text-decoration: none !important;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3em;
+    white-space: nowrap;
+  }
+
+  i { line-height: 1; }
+}
+
+// Author social links — icons only, single row
+.author__social-icons {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 0.6em;
+  margin-top: 0.5em;
+  margin-bottom: 0;
+  font-size: 0; // collapse stray text nodes
+
+  a {
+    font-size: 1.3rem;
+    color: inherit;
+    text-decoration: none;
+
+    &:hover {
+      color: #111;
+    }
+  }
+}
+
+// Sidebar subscribe form
+.sidebar__subscribe form {
+  background-color: transparent;
+  padding: 0;
+  margin-bottom: 0;
+}
+
+.sidebar__subscribe {
+  margin-top: 1em;
+
+  h3 { margin-top: 0; margin-bottom: 0.25em; }
+
+  p {
+    font-size: 0.8em;
+    color: #666;
+    margin: 0 0 0.6em;
+  }
+
+  input[type="email"] {
+    width: 100%;
+    padding: 0.45em 0.6em;
+    font-size: 0.8em;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    box-sizing: border-box;
+    margin-bottom: 0.4em;
+
+    &:focus {
+      outline: none;
+      border-color: #888;
+    }
+  }
+
+  button {
+    width: 100%;
+    padding: 0.45em;
+    font-size: 0.8em;
+    background: #444;
+    color: #fff !important;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.4em;
+
+    &:hover { background: #111; }
+  }
+}
+
+// Sidebar category list
+.sidebar__categories {
+  margin-top: 1em;
+
+  h3 {
+    margin-top: 0;
+  }
+
+  ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  li {
+    font-size: 0.85em;
+    padding: 0.2em 0;
+  }
+
+  .sidebar__category-count {
+    color: #888;
+    font-size: 0.9em;
+  }
+}
+
+// Post images — centered, no float
+img {
+  display: block;
+  margin: 1em auto;
+  max-width: 100%;
+  float: none !important;
+}
+
+a:has(> img) {
+  display: block;
+  text-align: center;
+}
+
+// Hide images inside excerpt text (teaser handles it)
+.archive__item-excerpt img,
+.archive__item-excerpt p:has(img) {
+  display: none !important;
+}
+
+// Responsive YouTube embeds
+.youtube-embed {
+  position: relative;
+  padding-bottom: 56.25%; // 16:9
+  height: 0;
+  overflow: hidden;
+  max-width: 100%;
+  margin: 1em 0;
+
+  iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+  }
+}
+
+// Archive list — full-width teaser above title
+.list__item .archive__item-teaser {
+  margin-bottom: 0.5em;
+
+  img {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    margin: 0 auto;
+    display: block;
+    border-radius: 4px;
+  }
+}

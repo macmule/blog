@@ -1,0 +1,31 @@
+---
+layout: default
+---
+{%- assign locale = page.locale | default: layout.locale | default: site.locale %}
+
+<div id="main" role="main">
+  {% include sidebar.html locale=locale %}
+
+  <div class="archive">
+    <h1 id="page-title" class="page__title">{{ page.title }}</h1>
+
+    {{ content }}
+
+    <input type="text" id="search" class="search-input" placeholder="Enter your search term..." />
+    <div id="results" class="results"></div>
+  </div>
+</div>
+
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    var q = new URLSearchParams(window.location.search).get("q");
+    if (q) {
+      var input = document.getElementById("search");
+      if (input) {
+        input.value = q;
+        input.dispatchEvent(new Event("input", { bubbles: true }));
+        input.dispatchEvent(new KeyboardEvent("keyup", { bubbles: true }));
+      }
+    }
+  });
+</script>

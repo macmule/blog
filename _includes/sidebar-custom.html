@@ -1,0 +1,24 @@
+{% include sidebar-search.html %}
+
+<nav class="sidebar__categories">
+  <h3>Categories</h3>
+  <ul>
+    {% assign sorted_categories = site.categories | sort %}
+    {% for category in sorted_categories %}
+      <li>
+        <a href="/categories/{{ category[0] | slugify }}/">
+          {{ category[0] }} <span class="sidebar__category-count">({{ category[1].size }})</span>
+        </a>
+      </li>
+    {% endfor %}
+  </ul>
+</nav>
+
+<div class="sidebar__subscribe">
+  <h3>Subscribe</h3>
+  <p>Get new posts delivered to your inbox.</p>
+  <form action="https://app.kit.com/forms/10296711/subscriptions" method="post" target="_blank">
+    <input type="email" name="email_address" placeholder="your@email.com" required>
+    <button type="submit">Subscribe <i class="fas fa-envelope" aria-hidden="true"></i></button>
+  </form>
+</div>
