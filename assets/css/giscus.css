@@ -1,0 +1,23 @@
+/* Giscus custom theme — macmule.com */
+/* Base: light theme overrides */
+
+:root {
+  --color-btn-primary-bg: #444;
+  --color-btn-primary-hover-bg: #111;
+  --color-btn-primary-border: #444;
+  --color-btn-primary-hover-border: #111;
+  --color-btn-primary-text: #fff;
+  --color-btn-primary-shadow: none;
+  --color-btn-primary-inset-shadow: none;
+}
+
+.btn-primary {
+  background-color: #444 !important;
+  border-color: #444 !important;
+  color: #fff !important;
+}
+
+.btn-primary:hover {
+  background-color: #111 !important;
+  border-color: #111 !important;
+}
