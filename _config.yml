@@ -33,9 +33,9 @@ author:
 comments:
   provider: "giscus"
   giscus:
-    repo_id: "REPLACE_WITH_REPO_ID"
+    repo_id: "R_kgDOWKKnMQ"
     category_name: "Comments"
-    category_id: "REPLACE_WITH_CATEGORY_ID"
+    category_id: "DIC_kwDOWKKnMc4DM5kq"
     discussion_term: "pathname"
     reactions_enabled: "1"
     theme: "light"
