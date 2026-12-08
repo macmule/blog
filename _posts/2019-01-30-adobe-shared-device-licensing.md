@@ -48,7 +48,7 @@ Please do not click the migrate button just yet!
 
 The issue pertains to the below:
 
-![](https://i1.wp.com/macmule.com/wp-content/uploads/2019/01/Screenshot-2019-01-29-23.46.13.png?fit=687%2C225&ssl=1)<https://helpx.adobe.com/enterprise/kb/migrate-dl-to-sdl.html>
+![](/assets/images/2019/01/Screenshot-2019-01-29-23.46.13.png<https://helpx.adobe.com/enterprise/kb/migrate-dl-to-sdl.html>
 
 ## What license methods are available now?
 
@@ -70,13 +70,13 @@ With a typical use case being for Labs.
 
 If we then review this [Adobe help page](<https://helpx.adobe.com/enterprise/using/licensing.html>) & expand the "Shared Device Licensing" section we see the below:
 
-![](https://i0.wp.com/macmule.com/wp-content/uploads/2019/01/Screenshot-2019-01-29-23.48.20.png?fit=687%2C481&ssl=1)
+![](/assets/images/2019/01/Screenshot-2019-01-29-23.48.20.png
 
 ## Device License Expiry
 
 So, the above might make it seem that your Device Pool Licensing or Serial Number Licensing will expire:
 
-![](https://i1.wp.com/macmule.com/wp-content/uploads/2019/01/Screenshot-2019-01-29-23.55.29.png?fit=687%2C82&ssl=1)
+![](/assets/images/2019/01/Screenshot-2019-01-29-23.55.29.png
 
 Well, some folks have also received an email which looks like the below:
 
@@ -84,7 +84,7 @@ Well, some folks have also received an email which looks like the below:
 
 The last section is the most important here, & one that will allow some to breathe a sigh of relief:
 
-![](https://i0.wp.com/macmule.com/wp-content/uploads/2019/01/Screenshot-2019-01-30-00.00.14.png?fit=687%2C57&ssl=1)
+![](/assets/images/2019/01/Screenshot-2019-01-30-00.00.14.png
 
 So, if you have Serial Numbers which expire 2021 (for example), you can still use them until then with any CC app which supports Serial Number licensing until they expire (which is CC 2018 & before).
 
@@ -110,13 +110,13 @@ Once you have migrated the licenses within the Admin Console & created any accou
 
 However, remember that the transition on the console side & device needs to be completed within 30 days as per:
 
-![](https://i1.wp.com/macmule.com/wp-content/uploads/2019/01/Screenshot-2019-01-29-23.46.13.png?fit=687%2C225&ssl=1)<https://helpx.adobe.com/enterprise/kb/migrate-dl-to-sdl.html>
+![](/assets/images/2019/01/Screenshot-2019-01-29-23.46.13.png<https://helpx.adobe.com/enterprise/kb/migrate-dl-to-sdl.html>
 
 But, it's not quite as simple as just deploying a new license pkg apparently. 
 
 Below are the steps which Adobe advise, & have been take from this [Adobe Help document](<https://helpx.adobe.com/enterprise/kb/migrate-dl-to-sdl.html>).
 
-![](https://i1.wp.com/macmule.com/wp-content/uploads/2019/01/Screenshot-2019-01-30-00.19.58.png?fit=687%2C421&ssl=1)<https://helpx.adobe.com/enterprise/kb/migrate-dl-to-sdl.html>
+![](/assets/images/2019/01/Screenshot-2019-01-30-00.19.58.png<https://helpx.adobe.com/enterprise/kb/migrate-dl-to-sdl.html>
 
 So, you need to uninstall the old license before deploying the new.
 

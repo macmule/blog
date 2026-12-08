@@ -43,7 +43,7 @@ Below are the details around these two options.
 
 This setting enables/disables the Apps Panel, with the Apps Panel disabled the Adobe Creative Cloud Desktop App looks like the following:
 
-![](https://i2.wp.com/macmule.com/wp-content/uploads/2018/12/Screenshot-2018-12-11-21.39.02.png?fit=633%2C1024&ssl=1)
+![](/assets/images/2018/12/Screenshot-2018-12-11-21.39.02.png
 
 If you edit the ServiceConfig.xml:
     
@@ -52,7 +52,7 @@ If you edit the ServiceConfig.xml:
 
 By setting the <visible> element of Apps Panel to true to show, & relaunching the Adobe Creative Cloud Desktop App you should now see the Apps panel as the 1st tab.
 
-![](https://i2.wp.com/macmule.com/wp-content/uploads/2018/12/Screenshot-2018-12-11-21.40.53.png?fit=633%2C1024&ssl=1)
+![](/assets/images/2018/12/Screenshot-2018-12-11-21.40.53.png
 
 And, if you wish to hide the Apps Panel just set the key to false.
 

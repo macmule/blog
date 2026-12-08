@@ -3,7 +3,7 @@ layout: single
 title: "DEP errors after updated software license agreements"
 date: 2019-09-20 22:37:15 
 header:
-  teaser: https://i0.wp.com/macmule.com/wp-content/uploads/2019/09/Screenshot-2019-09-20-20.09.56-1.png?fit=687%2C450&amp;ssl=1
+  teaser: /assets/images/2019/09/Screenshot-2019-09-20-20.09.56-1.png
 categories:
   - "Errors"
 tags:
@@ -12,7 +12,7 @@ tags:
   - "mdm"
 ---
 
-![](https://i0.wp.com/macmule.com/wp-content/uploads/2019/09/Screenshot-2019-09-20-20.09.56-1.png?fit=687%2C450&ssl=1)
+![](/assets/images/2019/09/Screenshot-2019-09-20-20.09.56-1.png
 
 With the release of [iOS 13](<https://www.apple.com/uk/ios/ios-13/features/>) last night, new Terms and Conditions were released.
 
@@ -32,7 +32,7 @@ Agreeing of this new Terms and Conditions is an annual activity now for those of
 
 It's a big deal too, which is why Apple email "Program Administrators" in advance:
 
-![](https://i0.wp.com/macmule.com/wp-content/uploads/2019/09/Screenshot-2019-09-20-21.14.06-1.png?fit=687%2C430&ssl=1)
+![](/assets/images/2019/09/Screenshot-2019-09-20-21.14.06-1.png
 
 At the end of the email, there is the following link: [https://support.apple.com/en-gb/HT203063.](<https://support.apple.com/en-gb/HT203063>)
 
@@ -59,7 +59,7 @@ This has been the norm for awhile now, so much that some MDM's even have UI elem
 
 ![](/assets/images/2019/09/Screen-Shot-2019-09-19-at-5.08.51-PM-2.png)
 
-![](https://i0.wp.com/macmule.com/wp-content/uploads/2019/09/Screen-Shot-2019-09-19-at-5.08.38-PM.png?fit=687%2C89&ssl=1)
+![](/assets/images/2019/09/Screen-Shot-2019-09-19-at-5.08.38-PM.png
 
 ## Alert, Alert!
 
@@ -79,7 +79,7 @@ Instead we were hit with another log message:
 
 Which, triggers a different alert for us:
 
-![](https://i1.wp.com/macmule.com/wp-content/uploads/2019/09/Screenshot-2019-09-19-18.57.56.png?fit=687%2C699&ssl=1)
+![](/assets/images/2019/09/Screenshot-2019-09-19-18.57.56.png
 
 ## So, what changed?
 
@@ -89,7 +89,7 @@ Which, depending on the MDM, can have some repercussions.
 
 In Jamf, you'll see an alert like the following within the affected Device Enrollment Program instance within Jamf Pro.
 
-![](https://i1.wp.com/macmule.com/wp-content/uploads/2019/09/Screenshot-2019-09-20-20.08.29.png?fit=687%2C384&ssl=1)
+![](/assets/images/2019/09/Screenshot-2019-09-20-20.08.29.png
 
 Accepting the Terms and Conditions will then clear the above error with Jamf Pro.
 

@@ -3,7 +3,7 @@ layout: single
 title: "Managing Apple Software Update Server Across Multiple Servers 10.8+"
 date: 2013-12-16 21:26:48 
 header:
-  teaser: https://i2.wp.com/macmule.com/wp-content/uploads/2015/11/SoftwareUpdate.png?w=256&amp;ssl=1
+  teaser: /assets/images/2015/11/SoftwareUpdate.png
 categories:
   - "How to"
 tags:
@@ -13,7 +13,7 @@ tags:
   - "Software Update"
 ---
 
-![](https://i2.wp.com/macmule.com/wp-content/uploads/2015/11/SoftwareUpdate.png?w=256&ssl=1)
+![](/assets/images/2015/11/SoftwareUpdate.png
 
 Way back in 2011 I wrote the post: [Managing Apple Software Update Server Across Multiple Servers 10.5/10.6/10.7](<http://macmule.com/2011/08/23/managing-apple-software-update-server-across-mulitple-servers-10-5-10-6-10-7/> "Managing Apple Software Update Server Across Multiple Servers 10.5/10.6/10.7"). This itself was based off of an Apple KB article that seems to have disappeared, but the method outlined in the post above is alive & well, just needs some tweaking for 10.8+.
 

@@ -3,7 +3,7 @@ layout: single
 title: "Deploying Microsoft Office from the Mac App Store"
 date: 2019-01-26 21:54:33 
 header:
-  teaser: https://i2.wp.com/macmule.com/wp-content/uploads/2019/01/Screenshot-2019-01-26-16.06.03.png?fit=687%2C549&amp;ssl=1
+  teaser: /assets/images/2019/01/Screenshot-2019-01-26-16.06.03.png
 categories:
   - "Tips"
 tags:
@@ -11,7 +11,7 @@ tags:
   - "VPP"
 ---
 
-![](https://i2.wp.com/macmule.com/wp-content/uploads/2019/01/Screenshot-2019-01-26-16.06.03.png?fit=687%2C549&ssl=1)
+![](/assets/images/2019/01/Screenshot-2019-01-26-16.06.03.png
 
 When macOS Mojave's Mac App Stores new look was unveiled during WWDC 2018 it was also announced that Microsoft would be bringing the [Office suite to the Mac App Store.](<https://appleinsider.com/articles/18/06/04/mac-app-store-getting-ios-treatment-office-365-bbedit-lightroom-cc-and-more>)
 

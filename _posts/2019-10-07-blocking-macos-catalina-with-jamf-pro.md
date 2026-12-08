@@ -31,7 +31,7 @@ As with any new OS release, you might have some required software titles which a
 For example, today [Adobe released a KB](<https://helpx.adobe.com/enterprise/kb/known-issues-macos-1015-catalina.html>) with some details around issues with Creative Cloud Packages & macOS Catalina, below is an excerpt.  
 
 
-![](https://i0.wp.com/macmule.com/wp-content/uploads/2019/10/Screenshot-2019-10-07-21.02.17.png?fit=687%2C442&ssl=1)<https://helpx.adobe.com/enterprise/kb/known-issues-macos-1015-catalina.html>  
+![](/assets/images/2019/10/Screenshot-2019-10-07-21.02.17.png<https://helpx.adobe.com/enterprise/kb/known-issues-macos-1015-catalina.html>  
 
 
 The writing has been on the wall for [32-bit apps since 10.13.4,](<https://support.apple.com/en-gb/HT208436>) & at WWDC this year it was mentioned that Catalina would not support 32-bit apps.
@@ -52,7 +52,7 @@ Admittedly, there are methods to subvert this. But they are better discussed els
 
 To block macOS Catalina via [Restricted Software,](<https://docs.jamf.com/10.15.0/jamf-pro/administrator-guide/Restricted_Software.html>) see the below:
 
-![](https://i0.wp.com/macmule.com/wp-content/uploads/2019/10/Screenshot-2019-10-07-20.23.05.png?fit=687%2C442&ssl=1)
+![](/assets/images/2019/10/Screenshot-2019-10-07-20.23.05.png
 
 You can tweak these options as per your requirements, but the above should be the bare minimum. The scope & message etc should all be set as per your organisational needs.
 
