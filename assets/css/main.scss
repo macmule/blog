@@ -23,7 +23,7 @@ a:hover {
 // Reduce outer page padding
 #main { padding-inline: 0; margin-inline: 1em; }
 
-// Mobile: sidebar moves to bottom, margins tighten
+// Mobile: sidebar moves to bottom, margins tighten, text larger
 @media (max-width: 767px) {
   #main {
     display: flex;
@@ -34,6 +34,8 @@ a:hover {
   .page {
     order: 1;
     min-width: 0;
+    padding-top: 0.25em !important;
+    font-size: 1.1em;
   }
 
   .sidebar {
@@ -41,6 +43,12 @@ a:hover {
     width: 100%;
     float: none;
     padding-right: 0;
+    font-size: 1.1em;
+  }
+
+  .sidebar__categories li,
+  .sidebar__subscribe p {
+    font-size: 1em;
   }
 }
 
