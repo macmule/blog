@@ -23,9 +23,10 @@ a:hover {
 // Reduce outer page padding
 #main { padding-inline: 0; margin-inline: 1em; }
 
-// Remove top margin from first sidebar child
+// Remove top margin/padding from sidebar and main content
 .sidebar > *:first-child { margin-top: 0 !important; }
-.sidebar { padding-right: 5px; }
+.sidebar { padding-right: 5px; padding-top: 0 !important; }
+.page { padding-top: 0 !important; }
 
 // Author avatar — left-aligned with defined border
 .author__avatar {
