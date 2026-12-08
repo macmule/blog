@@ -1,5 +1,13 @@
 {% include sidebar-search.html %}
 
+<div class="author__social-icons">
+  {% for link in site.author.links %}
+    <a href="{{ link.url }}" title="{{ link.label }}"{% unless link.url contains 'mailto' %} target="_blank" rel="noopener noreferrer"{% endunless %}>
+      <i class="{{ link.icon }}" aria-hidden="true"></i>
+    </a>
+  {% endfor %}
+</div>
+
 <nav class="sidebar__categories">
   <h3>Categories</h3>
   <ul>
