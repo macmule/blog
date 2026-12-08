@@ -38,7 +38,7 @@ Shown below is the app working:
 
 ![Newsfeed_Fixed_1](/assets/images/2014/01/Newsfeed_Fixed_1-576x1024.png)
 
-The setting that is causing the issue is actually present in both of the the above images, if you missed it i'll give you a hint;
+The setting that is causing the issue is actually present in both of the above images, if you missed it i'll give you a hint;
 
 [![Newsfeed_Fixed_2](/assets/images/2014/01/Newsfeed_Fixed_2.png)](</assets/images/2014/01/Newsfeed_Fixed_2.png>)
 

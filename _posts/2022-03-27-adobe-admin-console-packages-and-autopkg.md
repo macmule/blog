@@ -87,7 +87,7 @@ Hope they help!
 
 # Creative Cloud Support Policy
 
-In an aside the the above, Adobe announced their [Creative Cloud Support Policy](<https://helpx.adobe.com/uk/support/programs/cc-support-policy.html>). Why is this important?
+In an aside the above, Adobe announced their [Creative Cloud Support Policy](<https://helpx.adobe.com/uk/support/programs/cc-support-policy.html>). Why is this important?
 
 Well, there are now some releases which can receive: Long Term Supported Version (LTS).
 

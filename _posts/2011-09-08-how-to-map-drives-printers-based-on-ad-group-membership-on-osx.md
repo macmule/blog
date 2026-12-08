@@ -45,7 +45,7 @@ And below, I'll piece it all together.
 
 1st thing, we need to get the users name:
 
-The the users UniqueID:
+The users UniqueID:
 
 Next we need to get what dscl calls the nodename. This is what you see under your search paths in Directory Utility.
 

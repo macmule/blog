@@ -45,7 +45,7 @@ This is because you've not told the JSS what username you wish to perform the LD
     
     sudo jamf recon -endUsername $3
 
-This will update the users users name on the JSS & then instruct the JSS to perform an LDAP lookup using that username.
+This will update the users name on the JSS & then instruct the JSS to perform an LDAP lookup using that username.
 
 However, as the above uses Casper's $3 variable, it will only work at login. Also as jamf binary runs as root you can't use the $USER variable.
 

@@ -32,6 +32,6 @@ If you happen to want to turn off this setting, the below will turn it off for a
 
 Whilst the above will turn off the "Automatic Proxy", it doesn't clear it. Sadly there is no way via the [networksetup command](<https://developer.apple.com/library/mac/documentation/Darwin/Reference/ManPages/man8/networksetup.8.html>) to remove an "Automatic Proxy URL" once set.
 
-If this bothers you, then then below will set the "Automatic Proxy URL" to " ". It works the same as clearing the URL, but the space will show when typing into the URL field.
+If this bothers you, then below will set the "Automatic Proxy URL" to " ". It works the same as clearing the URL, but the space will show when typing into the URL field.
 
 [![Screen Shot 2014-12-07 at 21.52.56](/assets/images/2011/09/Screen-Shot-2014-12-07-at-21.52.56-1024x908.png)](</assets/images/2011/09/Screen-Shot-2014-12-07-at-21.52.56.png>)

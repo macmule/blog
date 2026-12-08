@@ -50,7 +50,7 @@ For example (not these are illustrative & your Exchange admin should be able to 
 
 This would invariably work, which showed that the clients could contact our mail server from their location. & over the correct ports.
 
-The break came when one of our Senior Managers was in a location & was affected by the the issue. We ran some lookups from his PC & the reverse lookup for our OWA URL. It appeared to return a DNS entry for the ISP that they were connect to & not our servers Public FQDN as expected.
+The break came when one of our Senior Managers was in a location & was affected by the issue. We ran some lookups from his PC & the reverse lookup for our OWA URL. It appeared to return a DNS entry for the ISP that they were connect to & not our servers Public FQDN as expected.
 
 That was odd, so checking some DNS propagation services showed that the entry for the Public FQDN had not propagated correctly to all DNS severs. This lead to some having forward & not reverse entries.
 

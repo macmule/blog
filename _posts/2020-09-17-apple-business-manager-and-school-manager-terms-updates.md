@@ -29,7 +29,7 @@ The impact of not agreeing these terms are:
 > 
 > https://support.apple.com/en-gb/HT203063
 
-However, Jamf Pro has a new alert is shown if you have an Apple School Manager integration with with Jamf Pro for Classroom data, and as such is worth noting when these new terms are released for Apple School Manager:
+However, Jamf Pro has a new alert is shown if you have an Apple School Manager integration with Jamf Pro for Classroom data, and as such is worth noting when these new terms are released for Apple School Manager:
 
 ![](/assets/images/2020/09/Screenshot-2020-09-17-at-10.42.23-1024x297.png)
 

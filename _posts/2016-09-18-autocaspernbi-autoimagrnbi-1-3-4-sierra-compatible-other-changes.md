@@ -31,7 +31,7 @@ As both AutoCasperNBI & AutoImagrNBI share the same code base, the below are com
 
 ## Put NBI in subfolder, with restorable DMG in the root of that folder - AutoCasperNBI & AutoImagrNBI
 
-This issue is one of the bigger changes, & is documented within each projects [help document.](<https://macmule.com/projects/>) But worth covering off below: [![screenshot-2016-09-11-21-52-24](/assets/images/2015/05/Screenshot-2016-09-11-21.52.24-1024x528.png)](</assets/images/2015/05/Screenshot-2016-09-11-21.52.24.png>)On clicking “Build” AutoCasperNBI/AutoImagrNBI will ask for the location to create the NBI’s enclosing folder. This folder will be named the the same as what you set the NBI name to, & within there will be the .nbi folder for uploading to a NetBoot Server. Also, the .restorable.dmg, will be located in this folder at the same level as the .nbi folder. 
+This issue is one of the bigger changes, & is documented within each projects [help document.](<https://macmule.com/projects/>) But worth covering off below: [![screenshot-2016-09-11-21-52-24](/assets/images/2015/05/Screenshot-2016-09-11-21.52.24-1024x528.png)](</assets/images/2015/05/Screenshot-2016-09-11-21.52.24.png>)On clicking “Build” AutoCasperNBI/AutoImagrNBI will ask for the location to create the NBI’s enclosing folder. This folder will be named the same as what you set the NBI name to, & within there will be the .nbi folder for uploading to a NetBoot Server. Also, the .restorable.dmg, will be located in this folder at the same level as the .nbi folder. 
 
 # AutoCasperNBI Only Updates
 

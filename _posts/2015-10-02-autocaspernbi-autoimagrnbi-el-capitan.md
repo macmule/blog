@@ -96,7 +96,7 @@ Many thanks for msardes & foigus on the macadmins.org Slack for their help with 
 
 ## Update to the Update
 
-With 10.11.2 Apple have added the the “SupportedModelProperties” array missing from the PlatformSupport.plist on 10.11-10.11.1.
+With 10.11.2 Apple have added the “SupportedModelProperties” array missing from the PlatformSupport.plist on 10.11-10.11.1.
 
 So I've made appropriate changes to AutoCasperNBI & soon AutoImagrNBI.
 

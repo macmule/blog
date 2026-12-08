@@ -33,7 +33,7 @@ Below is some detail on what has caused these new sync errors & how to resolve.
 
 So, these errors appeared in the Jamf Pro UI as shown at the top of this post.
 
-This the same same UI that was presented with the recent [Terms & Conditions](<https://macmule.com/2019/09/20/dep-errors-after-updated-software-license-agreements/>) update.
+This the same UI that was presented with the recent [Terms & Conditions](<https://macmule.com/2019/09/20/dep-errors-after-updated-software-license-agreements/>) update.
 
 However, logging into an affected deployments ABM/ASM did not offer any new [Terms & Conditions](<https://macmule.com/2019/09/20/dep-errors-after-updated-software-license-agreements/>), the logs were not showing the same errors & re-uploading the DEP token would either not work or not resolve the issue.
 

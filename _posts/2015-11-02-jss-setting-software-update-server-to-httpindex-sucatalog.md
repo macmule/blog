@@ -70,7 +70,7 @@ When moving to caching servers, we had set a policy for all Mac's that ran the b
 
 This should have been enough to reset each Mac to look at Apple for Software Updates & therefore use our caching servers.
 
-However, as you can see from the above I hadn't realised yet that that this was only part of the solution.
+However, as you can see from the above I hadn't realised yet that this was only part of the solution.
 
 So I set about figuring out what was going on with the below Extension Attribute & a Smart Group that was the EA returning "Set"
 

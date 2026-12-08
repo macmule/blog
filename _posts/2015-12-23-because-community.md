@@ -200,7 +200,7 @@ It's incredible growth, has been somewhat to the detriment of IRC. But at the he
 
 It's a great thing to be apart of & even vendors are now joining & seeing the value.
 
-But, if IRC can can seem a bit like having a conversation in a crowded bar at times, Slack can as well. However, this is mitigated by the numerous rooms allowing for more focused conversations.
+But, if IRC can seem a bit like having a conversation in a crowded bar at times, Slack can as well. However, this is mitigated by the numerous rooms allowing for more focused conversations.
 
 For instance, Munki question? ask in #munki. JAMF question? Ask in #jamfnation.
 

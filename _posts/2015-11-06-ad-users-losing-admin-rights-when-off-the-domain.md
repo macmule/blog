@@ -63,7 +63,7 @@ The above should return a list of users whom are Admins due to the users being a
 
 The script can be ran whenever (for example, any JSS trigger when a user is logged in). But will need elevated privileges (fine when ran via the JSS as will be ran as root), & was attempted to be written in a portable way.
 
-Obviously, test test test to make sure things work as they should for you.
+Obviously, test test to make sure things work as they should for you.
 
 The echo'd output is in an Extension Attribute format (more on that below), but amend to your requirements.
 

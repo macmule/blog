@@ -47,7 +47,7 @@ The below items is one of the more impactful to us Apple Admins:
 
 ## How does the MDM know?
 
-If you see the the last bullet point within the Apple article:
+If you see the last bullet point within the Apple article:
 
 > Your MDM server might report an error message like "403 T_C_NOT_SIGNED” when communicating with Apple’s device management servers.
 > 

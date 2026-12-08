@@ -39,7 +39,7 @@ With a URL clicked on, a Finder window launched allowing you to open the require
 
 However, you'd need to use the [Self Service Bookmarks](<https://docs.jamf.com/jamf-pro/administrator-guide/Jamf_Self_Service_for_macOS_Bookmarks.html>) to launch the URL's in a browser.
 
-Not long after [Richard](<https://www.linkedin.com/in/richardmallion/>) joined [dataJAR](<https://datajar.co.uk>), he revised this again & rewrote [Jamf Switcher](<https://marketplace.jamf.com/details/jamf-switcher/>) as a Swift app which would iterate over the the same Self Service Bookmarks but in a tenth of the time of what my [Jamf Switcher](<https://marketplace.jamf.com/details/jamf-switcher/>) AppleScript app took. 
+Not long after [Richard](<https://www.linkedin.com/in/richardmallion/>) joined [dataJAR](<https://datajar.co.uk>), he revised this again & rewrote [Jamf Switcher](<https://marketplace.jamf.com/details/jamf-switcher/>) as a Swift app which would iterate over the same Self Service Bookmarks but in a tenth of the time of what my [Jamf Switcher](<https://marketplace.jamf.com/details/jamf-switcher/>) AppleScript app took. 
 
 This version also brought a search function, as well as an option to either open the URL in your internet browser or launch a Jamf Pro application.
 

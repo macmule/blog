@@ -16,7 +16,7 @@ tags:
 
 During day one of this years [JNUC](<https://www.jamf.com/events/jamf-nation-user-conference/2021/>), I gave a talk titled "Managing iPads, for the Mac Admin".
 
-The premise of this talk was to touch on on things which are both familiar and unknown, when it comes to being a Mac Admin suddenly tasked with managing iPads.
+The premise of this talk was to touch on things which are both familiar and unknown, when it comes to being a Mac Admin suddenly tasked with managing iPads.
 
 Below you’ll find a link to the talks video and a link to the talks GitHub repo.
 

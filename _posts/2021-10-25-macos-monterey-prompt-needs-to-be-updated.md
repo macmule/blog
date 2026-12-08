@@ -124,4 +124,4 @@ There may well be some processes which lead to /usr/bin/python or /usr/bin/env p
 
 Also, /usr/bin/python and /usr/bin/env python might well be being called from within a pkg's preinstall or postinstall script.. or a process which they themselves call.
 
-In those instances, I'd suggest reaching out to people within [macadmins Slack](<https://www.macadmins.org>), as a a problem shared is a problem halved.
+In those instances, I'd suggest reaching out to people within [macadmins Slack](<https://www.macadmins.org>), as a problem shared is a problem halved.

@@ -59,7 +59,7 @@ Tomorrow my family & I say goodbye to a Brother, Father & Grandad whom passed aw
 
 Pentland approved my attending of [JNUC2015](<https://jamfnation.jamfsoftware.com/jnuc.html>) just last week, which as we're [short atm](<https://careers-pentland.icims.com/jobs/1697/junior-mac-analyst/job>) is very good of them & JAMF have approved my talk: [Let’s Talk About Certificates](<https://jamfnation.jamfsoftware.com/jnucEvent.html?eventId=139&view=info>).
 
-So not only will I now get to attend, but will also be found wittering-on on stage about something.
+So not only will I now get to attend, but will also be found wittering-on stage about something.
 
 I have also deferred my operation for the [Lisfranc](<http://orthoinfo.aaos.org/topic.cfm?topic=A00162>) until October 22nd. Recovery for which is 4 weeks non-weight bearing & then 12-16+ weeks partial. Which, as it's my right foot, means I'll not be able to drive until maybe February-March 2016.
 
