@@ -16,7 +16,7 @@ tags:
 
 As forewarned by Apple a week ago, the Business Manager and School Manager Terms have been updated today.
 
-I've covered this [a few times](<https://macmule.com/?s=terms>), but essentially an AxM Administrator for your organisation will need to agree to the new terms.
+I've covered this a few times, but essentially an AxM Administrator for your organisation will need to agree to the new terms.
 
 Also the AxM Administrator(s) for your organisation should have the above email (or it's School Manager equivalent).
 

@@ -125,7 +125,7 @@ The above, will output something like the below:
 
 With a line per table which is MyISAM being outputted.
 
-So, for the table shown in the ["Pre-Change",](<https://macmule.com/?p=2779#Pre-Change>) you would have 417 MySQL statements of output.
+So, for the table shown in the ["Pre-Change",](#pre-change) you would have 417 MySQL statements of output.
 
 # Copying The Output
 

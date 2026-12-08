@@ -17,7 +17,7 @@ tags:
 
 Yesterday, Apple issued updated terms to both Apple Business Manager and Apple School Manager.
 
-Not much has changed here from [my prior posts](<https://macmule.com/?s=terms>) on these and the on the mechanisms at play here and the impact.
+Not much has changed here from my prior posts on these and the on the mechanisms at play here and the impact.
 
 The impact of not agreeing these terms are:
 
