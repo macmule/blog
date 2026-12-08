@@ -1,0 +1,7 @@
+{% assign locale = include.locale | default: site.locale %}
+<div class="sidebar sticky">
+  {% if page.author_profile or layout.author_profile %}
+    {% include author-profile.html locale=locale %}
+  {% endif %}
+  {% include sidebar-custom.html %}
+</div>
