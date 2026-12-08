@@ -30,8 +30,8 @@ I've posted [How To: Set a Macs Time Server](<https://macmule.com/2013/12/14/how
  
 
   1. Before we start, we need UDP port 123 open from clients to server.
-  2. Now we need to figure out our domains primary NTP by using: [How To: Check Your Active Directory Domains Time](<http://macmule.com/wp-admin/post.php?post=1111&action=edit> "Edit “How To: Check Your Active Directory Domains Time”"). (We're using the domains primary NTP as we'll be sharing it with clients & whilst we could use the same external source as our domains primary NTP, we could have an issue if we drift due to some communication issues).
-  3. So with the domains primary NTP discovered, set this as the NTP on the OSX Server you'll be using as an NTP server via [How To: Set a Macs Time Server](<http://macmule.com/wp-admin/post.php?post=1108&action=edit> "Edit “How To: Set a Macs Time Server”") or just manually type it into the time server field in the Date & Time preference pane in System Preferences.
+  2. Now we need to figure out our domains primary NTP by using: [How To: Check Your Active Directory Domains Time](/2013/12/14/how-to-check-your-active-directory-domains-time/). (We're using the domains primary NTP as we'll be sharing it with clients & whilst we could use the same external source as our domains primary NTP, we could have an issue if we drift due to some communication issues).
+  3. So with the domains primary NTP discovered, set this as the NTP on the OSX Server you'll be using as an NTP server via [How To: Set a Macs Time Server](/2013/12/14/how-to-set-a-macs-time-server/) or just manually type it into the time server field in the Date & Time preference pane in System Preferences.
   4. Once set, unload the ntp plist; 
          
          sudo launchctl unload /System/Library/LaunchDaemons/org.ntp.ntpd.plist 
@@ -55,7 +55,7 @@ This will allow clients to query the NTP server. But, [there is much much more y
         
         sudo launchctl load /System/Library/LaunchDaemons/org.ntp.ntpd.plist
 
-  * Now, patience.. give it time (pun intended). The service can take a few minutes to start serving time. To verify use the method outlined in: [How To: Sync Time With NTP via Script](<http://macmule.com/wp-admin/post.php?post=1068&action=edit> "Edit “How To: Sync Time With NTP via Script”"). 
+  * Now, patience.. give it time (pun intended). The service can take a few minutes to start serving time. To verify use the method outlined in: [How To: Sync Time With NTP via Script](/2013/11/30/how-to-sync-time-with-ntp-via-script/). 
         
         sudo ntpdate -u $NTPServer
 
