@@ -75,7 +75,7 @@ In this iPhones case, it was waiting for the above date.
 
 With the time known that the device would become enabled, why was it not enabled on 14/01/2014?
 
-Well, as mentioned the iPhone thought that the date was 01/01/1970. And in seeing that I remembered [some previous posts](<https://macmule.com/tag/ntp/>) on NTP & realised that the device needed a network connection in order to update it's time with it's set NTP.
+Well, as mentioned the iPhone thought that the date was 01/01/1970. And in seeing that I remembered [some previous posts](</tags/ntp/>) on NTP & realised that the device needed a network connection in order to update it's time with it's set NTP.
 
 However, around iOS 7, iOS devices with a passcode set will not connect to a wireless network until unlocked.
 

@@ -14,7 +14,7 @@ tags:
 
 ![Safari-extension](/assets/images/2015/09/Safari-extension-e1447527487287.png)
 
-As mentioned [previously](<https://macmule.com/tag/safari-extensions/>), we deploy a custom Safari Toolbar with links to various sites to our Macs.
+As mentioned [previously](</tags/safari-extensions/>), we deploy a custom Safari Toolbar with links to various sites to our Macs.
 
 [![HT6409_migrated_en](/assets/images/2014/10/HT6409_migrated_en.png)](</assets/images/2014/10/HT6409_migrated_en.png>)
 

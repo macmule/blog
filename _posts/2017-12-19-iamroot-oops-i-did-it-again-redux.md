@@ -11,7 +11,7 @@ tags:
   - "macOS High Sierra"
 ---
 
-![](/assets/images/2017/12/slack-imgs.com_.gif) This post is a redux of the [#iamroot](<https://macmule.com/tag/iamroot/>) vulnerability. The vulnerability was fully patched in 10.13.2, so there is nothing new here. Secondly, this is also another excuse to post a dancing Groot gif. 
+![](/assets/images/2017/12/slack-imgs.com_.gif) This post is a redux of the [#iamroot](</tags/iamroot/>) vulnerability. The vulnerability was fully patched in 10.13.2, so there is nothing new here. Secondly, this is also another excuse to post a dancing Groot gif. 
 
 # So, what happened?
 
