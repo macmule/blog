@@ -1,5 +1,7 @@
 ---
 layout: single
+toc: true
+toc_sticky: true
 title: "AutoCasperNBI"
 date: 2014-10-23 21:00:33 
 header:

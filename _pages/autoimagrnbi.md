@@ -1,5 +1,7 @@
 ---
 layout: single
+toc: true
+toc_sticky: true
 title: "AutoImagrNBI"
 date: 2015-05-14 14:16:19 
 header:
