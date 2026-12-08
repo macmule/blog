@@ -38,7 +38,7 @@ That's it, right there.. The 6ft tall guy with a limp being awarded the jacket f
 
 Couple that with this blog getting 100k views in just over 3 years (not sure if that's good by WordPress standards, but certainly something for me) & people in the community (incl. JAMF Staff) thanking me for this blog & mentioning that they use one of my scripts day-to-day has made me realise, i'm doing OK & have given back to the people that have given me so much.
 
-What's next? Well this blog is now no longer hosted on WordPress but on BlueHost, this has allowed me to customise the CSS (such as column width) as well as add plugins such as the [contact page](<http://macmule.com/contact/>) & the GitHub content you'll see throughout that should make things more readable.
+What's next? Well this blog is now no longer hosted on WordPress but on BlueHost, this has allowed me to customise the CSS (such as column width) as well as add plugins such as the contact page & the GitHub content you'll see throughout that should make things more readable.
 
 Over 2014 I'm hoping to post more, as the Mac Admin community is growing there are a few whom has started out the same as me that I hope will appreciate some of my future posts. There are also a few others that I may approach asking if they will write here too.
 
