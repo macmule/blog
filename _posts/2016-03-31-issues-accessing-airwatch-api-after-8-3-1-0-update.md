@@ -11,7 +11,7 @@ tags:
   - "API"
 ---
 
-![post_airwatch](/assets/images/2015/12/post_airwatch.jpg) As mentioned before we have some scripts that access Airwatch's REST API. Sadly a recent update to our SaaS instance to 8.3.1.0 lead to our scripts failing. Below is a little post with the resolution. 
+![post_airwatch](/assets/images/2015/12/post_airwatch.jpg) As [mentioned before](/tags/airwatch/) we have some scripts that access Airwatch's REST API. Sadly a recent update to our SaaS instance to 8.3.1.0 lead to our scripts failing. Below is a little post with the resolution. 
 
 # What Happened?
 
