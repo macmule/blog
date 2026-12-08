@@ -1,6 +1,6 @@
 {% include sidebar-search.html %}
 
-<div class="author__social-icons">
+<div class="author__social-icons sidebar__social-mobile">
   {% for link in site.author.links %}
     <a href="{{ link.url }}" title="{{ link.label }}"{% unless link.url contains 'mailto' %} target="_blank" rel="noopener noreferrer"{% endunless %}>
       <i class="{{ link.icon }}" aria-hidden="true"></i>
