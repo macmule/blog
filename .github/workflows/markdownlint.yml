@@ -1,0 +1,19 @@
+name: Markdown Lint
+
+on:
+  pull_request:
+    paths:
+      - "_posts/**"
+      - "_pages/**"
+      - "*.md"
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: DavidAnson/markdownlint-cli2-action@v16
+        with:
+          globs: "_posts/**/*.md _pages/**/*.md"
+          config: ".markdownlint.json"
