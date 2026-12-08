@@ -1,6 +1,7 @@
 ---
 layout: single
 title: "Projects"
+classes: no-pagination
 permalink: /projects/
 author_profile: false
 ---
