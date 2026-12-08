@@ -23,6 +23,27 @@ a:hover {
 // Reduce outer page padding
 #main { padding-inline: 0; margin-inline: 1em; }
 
+// Mobile: sidebar moves to bottom, margins tighten
+@media (max-width: 767px) {
+  #main {
+    display: flex;
+    flex-direction: column;
+    margin-inline: 0.25em;
+  }
+
+  .page {
+    order: 1;
+    min-width: 0;
+  }
+
+  .sidebar {
+    order: 2;
+    width: 100%;
+    float: none;
+    padding-right: 0;
+  }
+}
+
 // Remove top margin/padding from sidebar and main content
 .sidebar > *:first-child { margin-top: 0 !important; }
 .sidebar { padding-right: 5px; padding-top: 0.5em !important; }
