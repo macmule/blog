@@ -101,6 +101,6 @@ exclude:
   - wp_to_jekyll.py
   - download_images.py
   - image_download_failures.txt
-  - "*.xml"
+  - wp_sitemap.xml
   - vendor/
   - .bundle/

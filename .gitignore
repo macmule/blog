@@ -4,6 +4,6 @@ _site/
 .jekyll-metadata
 vendor/
 .bundle/
-*.xml
+wp_sitemap.xml
 .DS_Store
 .claude/

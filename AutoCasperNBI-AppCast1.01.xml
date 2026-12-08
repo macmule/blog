@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:dc="http://purl.org/dc/elements/1.1/">
+    <channel>
+        <title>AutoCasperNBI's Changelog</title>
+        <link>https://macmule.com/AutoCasperNBI-AppCast.xml</link>
+        <description>Most recent changes with links to updates.</description>
+        <language>en</language>
+        <item>
+            <title>Version 1.0.1</title>
+                <description><![CDATA[
+        <h2>1.0.1</h2>
+		<li> Fixes an issue with a blank value added to the additionalPKGs array. <a href="https://github.com/macmule/AutoCasperNBI/issues/1">#1</a></li>
+		<li> Fixes the invalid declaration of the additionalCerts array. <a href="https://github.com/macmule/AutoCasperNBI/issues/5">#5</a></li>
+		<li> Fixes an issue where ARD password would not be written correctly if some characters are used <a href="https://github.com/macmule/AutoCasperNBI/issues/2">#2</a></li>
+		<li> NBImageInfo.plist is now converted to xml for use on non-OSX NetBoot servers. <a href="https://github.com/macmule/AutoCasperNBI/issues/3">#3</a></li>
+    ]]>
+    </description>
+            <pubDate>Fri, 21 Oct 2014 00:00 +0000</pubDate>
+            <enclosure url="https://macmule.com/downloads/AutoCasperNBI.zip" 
+            sparkle:version="1.0.1" 
+            length="1623481" 
+            type="application/octet-stream" 
+            sparkle:dsaSignature="MCwCFBdOEyKHyFZjeq00MkZIuH4PHwI5AhRCa5N2FEPWQIea5aYIC+ELFK7kyQ==" />
+            <sparkle:minimumSystemVersion>10.7</sparkle:minimumSystemVersion>
+        </item>
+
+    </channel>
+</rss>

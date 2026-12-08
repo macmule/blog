@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:dc="http://purl.org/dc/elements/1.1/">
+    <channel>
+        <title>AutoImagrNBI's Changelog</title>
+        <link>https://macmule.com/AutoImagrNBI-AppCast.xml</link>
+        <description>Most recent changes with links to updates.</description>
+        <language>en</language>
+        <item>
+		<title>Version 1.5.2</title>
+            <description><![CDATA[
+                <h2>1.5.2</h2>
+                <h2>Notarized!</h2>
+                <p>As per the forthcoming changes mentioned, <a href="https://developer.apple.com/documentation/security/notarizing_your_app_before_distribution">here.</a></p>
+                <h2>Updates/Changes</h2>
+                <li>Updated project settings to recommended</li>
+				<li>Updated Sparkle to 1.21.3</li>
+				<li>Added/Amended items required to enable notarization</li>
+                <h2>1.5.1</h2>
+                <h2>Minor update</h2>
+                <li>Mojave Custom Desktop - <a href="https://github.com/macmule/AutoImagrNBI/issues/58" class="issue-link">#58</a></li>
+            	<h2>1.5.0</h2>
+				<h2>AutoImagrNBI Mojave & possibly last major release!</h2>
+				<p>For more info: <a href="https://macmule.com/2018/10/19/autocaspernbi-autoimagrnbi-1-5-0-the-final-major-updates/" class="issue-link">https://macmule.com/2018/10/19/autocaspernbi-autoimagrnbi-1-5-0-the-final-major-updates/</a></p>
+				<h2>Updates/Changes</h2>
+				<li>Cannot read OS Version if existing Preboot volume present enhancement - <a href="https://github.com/macmule/AutoImagrNBI/issues/53" class="issue-link">#53</a></li>
+				<li>Fix incrementing CFBundleVersion - <a href="https://github.com/macmule/AutoImagrNBI/issues/54" class="issue-link">#54</a></li>
+				<li>Dark Mode - <a href="https://github.com/macmule/AutoImagrNBI/issues/55" class="issue-link">#55</a></li>
+				<li>Mojave Support - <a href="https://github.com/macmule/AutoImagrNBI/issues/56" class="issue-link">#56</a></li>
+            	<h2>1.4.0</h2>
+            	<h2>AutoImagrNBI High Sierra support release!</h2>
+				<p>Sadly some known issues, &amp; as ever with a new OS.. possibly some new issues to uncover.</p>
+				<h2>Known Issues</h2>
+				<li>10.13 NBI: Auto Login Sometimes Fails - <a href="https://github.com/macmule/AutoImagrNBI/issues/47" class="issue-link js-issue-link" data-error-text="Failed to load issue title" data-id="260597098" data-permission-text="Issue title is private" data-url="https://github.com/macmule/AutoImagrNBI/issues/47">#47</a><br></li>
+				<li>10.13 NBI: Take 8+ minutes to boot - <a href="https://github.com/macmule/AutoImagrNBI/issues/48" class="issue-link js-issue-link" data-error-text="Failed to load issue title" data-id="260599580" data-permission-text="Issue title is private" data-url="https://github.com/macmule/AutoImagrNBI/issues/48">#48</a><br></li>
+				<li>NetInstall Service NFS on High Sierra - <a href="https://github.com/macmule/AutoImagrNBI/issues/49" class="issue-link js-issue-link" data-error-text="Failed to load issue title" data-id="260600931" data-permission-text="Issue title is private" data-url="https://github.com/macmule/AutoImagrNBI/issues/49">#49</a></p></li>
+				<h2>Updates/Changes</h2>
+				<li>Validation on file:/// paths - <a href="https://github.com/macmule/AutoImagrNBI/issues/40" class="issue-link js-issue-link" data-error-text="Failed to load issue title" data-id="207537847" data-permission-text="Issue title is private" data-url="https://github.com/macmule/AutoImagrNBI/issues/40">#40</a><br></li>
+				<li>CodeSigning issue - <a href="https://github.com/macmule/AutoImagrNBI/issues/41" class="issue-link js-issue-link" data-error-text="Failed to load issue title" data-id="207963012" data-permission-text="Issue title is private" data-url="https://github.com/macmule/AutoImagrNBI/issues/41">#41</a><br></li>
+				<li>APFS Volume support - <a href="https://github.com/macmule/AutoImagrNBI/issues/42" class="issue-link js-issue-link" data-error-text="Failed to load issue title" data-id="255878102" data-permission-text="Issue title is private" data-url="https://github.com/macmule/AutoImagrNBI/issues/42">#42</a><br></li>
+				<li>System Preference "Keyboard" missing when "Reduce Image Size" is selected - <a href="https://github.com/macmule/AutoImagrNBI/issues/43" class="issue-link js-issue-link" data-error-text="Failed to load issue title" data-id="255878312" data-permission-text="Issue title is private" data-url="https://github.com/macmule/AutoImagrNBI/issues/43">#43</a><br></li>
+				<li>'New to Mac?' appears in top-right - <a href="https://github.com/macmule/AutoImagrNBI/issues/44" class="issue-link js-issue-link" data-error-text="Failed to load issue title" data-id="255883350" data-permission-text="Issue title is private" data-url="https://github.com/macmule/AutoImagrNBI/issues/44">#44</a><br></li>
+				<li>Generate XPC Cache - <a href="https://github.com/macmule/AutoImagrNBI/issues/45" class="issue-link js-issue-link" data-error-text="Failed to load issue title" data-id="256046619" data-permission-text="Issue title is private" data-url="https://github.com/macmule/AutoImagrNBI/issues/45">#45</a><br></li>
+				<li>Cannot build 10.13 APFS NBI on older OS's - <a href="https://github.com/macmule/AutoImagrNBI/issues/46" class="issue-link js-issue-link" data-error-text="Failed to load issue title" data-id="256081915" data-permission-text="Issue title is private" data-url="https://github.com/macmule/AutoImagrNBI/issues/46">#46</a></p></li>
+				<h2>Acknowledgements</h2>
+				<p>Many thanks to the following for helping me test this release on Slack:<br></li>
+				eholtam, jkeller13, mks007, poxonus, tiny_at_jamf, trademarkable, typeusernamehere
+            	<h2>1.3.4</h2>
+            	        <p>AutoImagrNBI is now signed &amp; is Sierra compatible.</p>
+
+				<p>Also, AutoImagrNBI now creates a folder titled your NBI name, within which will be the .nbi folder.  </p>
+
+				<p>This is so that the NetBoot.restorable.dmg will be placed next to the .nbi to avoid issues like: <a href="https://github.com/macmule/AutoCasperNBI/issues/83" class="issue-link js-issue-link" data-url="https://github.com/macmule/AutoCasperNBI/issues/83" data-id="173860854" data-error-text="Failed to load issue title" data-permission-text="Issue title is private">macmule/AutoCasperNBI#83</a><br>
+				<a href="https://cloud.githubusercontent.com/assets/2464974/18615665/47d6857a-7da4-11e6-9ea7-22ac892edbc3.png" target="_blank"><img src="https://cloud.githubusercontent.com/assets/2464974/18615665/47d6857a-7da4-11e6-9ea7-22ac892edbc3.png" alt="screenshot 2016-09-11 21 52 24" style="max-width:100%;"></a></p>
+
+				<p>The complete list of fixes/enhancements can be found below:</p>
+
+				<ul>
+				<li>Add reporturl option to App config file. enhancement - <a href="https://github.com/macmule/AutoImagrNBI/issues/21" class="issue-link js-issue-link" data-url="https://github.com/macmule/AutoImagrNBI/issues/21" data-id="139300631" data-error-text="Failed to load issue title" data-permission-text="Issue title is private">#21</a>
+				</li>
+				<li>Add Danish keyboard layout - <a href="https://github.com/macmule/AutoImagrNBI/issues/24" class="issue-link js-issue-link" data-url="https://github.com/macmule/AutoImagrNBI/issues/24" data-id="175079503" data-error-text="Failed to load issue title" data-permission-text="Issue title is private">#24</a>
+				</li>
+				<li>Sign AutoImagrNBI - <a href="https://github.com/macmule/AutoImagrNBI/issues/25" class="issue-link js-issue-link" data-url="https://github.com/macmule/AutoImagrNBI/issues/25" data-id="176171875" data-error-text="Failed to load issue title" data-permission-text="Issue title is private">#25</a>
+				</li>
+				<li>Sierra Compatibility - <a href="https://github.com/macmule/AutoImagrNBI/issues/26" class="issue-link js-issue-link" data-url="https://github.com/macmule/AutoImagrNBI/issues/26" data-id="176171884" data-error-text="Failed to load issue title" data-permission-text="Issue title is private">#26</a>
+				</li>
+				<li>Don't allow root for ARD Username - <a href="https://github.com/macmule/AutoImagrNBI/issues/27" class="issue-link js-issue-link" data-url="https://github.com/macmule/AutoImagrNBI/issues/27" data-id="176171898" data-error-text="Failed to load issue title" data-permission-text="Issue title is private">#27</a>
+				</li>
+				<li>Allow continuance when cannot get Imagr config_plist - <a href="https://github.com/macmule/AutoImagrNBI/issues/28" class="issue-link js-issue-link" data-url="https://github.com/macmule/AutoImagrNBI/issues/28" data-id="176182971" data-error-text="Failed to load issue title" data-permission-text="Issue title is private">#28</a>
+				</li>
+				<li>Check config_plist via validateplist  -  <a href="https://github.com/macmule/AutoImagrNBI/issues/29" class="issue-link js-issue-link" data-url="https://github.com/macmule/AutoImagrNBI/issues/29" data-id="176182998" data-error-text="Failed to load issue title" data-permission-text="Issue title is private">#29</a>
+				</li>
+				<li>Update Sparkle to 1.14 - <a href="https://github.com/macmule/AutoImagrNBI/issues/30" class="issue-link js-issue-link" data-url="https://github.com/macmule/AutoImagrNBI/issues/30" data-id="176183230" data-error-text="Failed to load issue title" data-permission-text="Issue title is private">#30</a>
+				</li>
+				<li>Put NBI in subfolder, with restorable DMG in the root of that folder - <a href="https://github.com/macmule/AutoImagrNBI/issues/31" class="issue-link js-issue-link" data-url="https://github.com/macmule/AutoImagrNBI/issues/31" data-id="176183984" data-error-text="Failed to load issue title" data-permission-text="Issue title is private">#31</a>
+				</li>
+				<li>AutoImagrNBI crashes when Imagr URL is blank bug - <a href="https://github.com/macmule/AutoImagrNBI/issues/32" class="issue-link js-issue-link" data-url="https://github.com/macmule/AutoImagrNBI/issues/32" data-id="176184116" data-error-text="Failed to load issue title" data-permission-text="Issue title is private">#32</a>
+				</li>
+				<li>Disable persistence to stop potential doubling running on removable media - <a href="https://github.com/macmule/AutoImagrNBI/issues/33" class="issue-link js-issue-link" data-url="https://github.com/macmule/AutoImagrNBI/issues/33" data-id="176187060" data-error-text="Failed to load issue title" data-permission-text="Issue title is private">#33</a>
+				</li>
+				<li>Require an imagr_config url to be passed - <a href="https://github.com/macmule/AutoImagrNBI/issues/34" class="issue-link js-issue-link" data-url="https://github.com/macmule/AutoImagrNBI/issues/34" data-id="176187146" data-error-text="Failed to load issue title" data-permission-text="Issue title is private">#34</a>
+				</li>
+				<li>Run Full Finder in El Cap - Sierra resolves... ¯\_(ツ)_/¯ <a href="https://github.com/macmule/AutoImagrNBI/issues/36" class="issue-link js-issue-link" data-url="https://github.com/macmule/AutoImagrNBI/issues/36" data-id="177645768" data-error-text="Failed to load issue title" data-permission-text="Issue title is private">#36</a>
+				</li>
+				<li>Remove un-needed debug mode - <a href="https://github.com/macmule/AutoImagrNBI/issues/37" class="issue-link js-issue-link" data-url="https://github.com/macmule/AutoImagrNBI/issues/36" data-id="177645768" data-error-text="Failed to load issue title" data-permission-text="Issue title is private">#36</a>
+				</li>
+				</ul>
+            	<h2>1.3.3</h2>
+            	<br>
+            	This release brings AutoImagrNBI inline with AutoCasperNBI 1.3.3 as well as resolving an issue with tooltips.<br>
+            	<br>
+            	The next version of AutoImagrNBI will bring a more features for Imagr.<br>
+            	<br>
+            	<li>Updated Sparkle framework to 1.13.1</li>
+            	<li>Mentions of 'Casper' (Gasp!) in some tooltips. <a href="https://github.com/macmule/AutoImagrNBI/issues/19" class="issue-link" title="Mentions of 'Casper' (Gasp!) in some tooltips.">#19</a></li>
+            	<li>Resolves an issue where ARD &/or VNC cannot be enabled on a 10.11.2 NBI with the "Reduce Image Size" option selected for NBI creation. <a href="https://github.com/macmule/AutoCasperNBI/issues/75" class="issue-link" title="10.11.2 ARD/VNC Unable to Authenticate">#75</a></li>
+            	<li>10.11.2 brings back the “SupportedModelProperties” array missing from the PlatformSupport.plist on 10.11-10.11.1 but usually found in: /System/Library/CoreServices/PlatformSupport.plist. As per, <a href="https://macmule.com/2015/10/02/autocaspernbi-autoimagrnbi-el-capitan/#PlatformSupportplist_nbspNBImageInfoplist" class="issue-link" title="AutoCasperNBI, AutoImagrNBI & El Capitan">this post</a> Therefore, AutoImagrNBI no longer has for shenanigans included to download an OS specific NBImageInfo.plist, instead if on 10.11-10.11.1 it uses a NBImageInfo.plist found within the bundle. Else it uses the /System/Library/CoreServices/PlatformSupport.plist (as per 10.7+)</li>
+                <li>Run Full Finder in El Capitan: Due to an issue with El Capitan (10.11) not reverting Simple Finder when enabled, some dialog boxes have been added to warn when either a 10.11 OS.dmg is selected & Simple Finder enabled & when a 10.11 NBI is attempted to be built with Simple Finder enabled. You can proceed with enabling Simple Finder or not set Simple Finder from the prompt. More to come when Apple resolves. <a href="https://github.com/macmule/AutoCasperNBI/issues/67" class="issue-link" title="Run Full Finder in El Cap">#67</a></li>
+                <li>Compacting NetBoot.sparseimage error: Hopefully resolved this long standing issue. Issue seemed to be due to the success tone failing when run on a Mac or VM with no soundard (as in an XServe) <a href="https://github.com/macmule/AutoCasperNBI/issues/49" class="issue-link" title="Compacting NetBoot.sparseimage error:">#49</a></li>
+                <li>Correct Deleting BootCaches Log <a href="https://github.com/macmule/AutoCasperNBI/issues/57" class="issue-link" title="Correct Deleting BootCaches Log">#68</a></li>
+                <li>Change Build Target to 10.9+ <a href="https://github.com/macmule/AutoCasperNBI/issues/70" class="issue-link" title="Change Build Target to 10.9+">#70</a></li>
+				<li>Remove extra single file ditto calls <a href="https://github.com/macmule/AutoCasperNBI/issues/72" class="issue-link" title="Remove extra single file ditto calls">#72</a></li>
+                <li>10.9.5 generating kernelcache error with 10.11 NBI <a href="https://github.com/macmule/AutoCasperNBI/issues/73" class="issue-link" title="10.9.5 generating kernelcache error with 10.11 NBI">#73</a></li>
+                <li>Increment build number per build <a href="https://github.com/macmule/AutoCasperNBI/issues/74" class="issue-link" title="Increment build number, per build">#74</a></li>
+                <h2>1.3.0</h2>
+            	AutoImagrNBI now supports 10.11. Please see this post for more info: <a href="https://macmule.com/2015/10/02/autoImagrnbi-autoimagrnbi-el-capitan/" class="issue-link" title="AutoImagrNBI, AutoImagrNBI & El Capitan">AutoImagrNBI, AutoImagrNBI & El Capitan</a><br>
+            	<br>
+            	<strong>NOTE:</strong> AutoImagrNBI will not check the version of Imagr.app against latest release or can download the latest release for you. Thanks to clburlison for logging the enhancement & helping implement <a href="https://github.com/macmule/AutoImagrNBI/issues/2" class="issue-link" title=""Download Imagr.app from Github">#2</a><br>
+            	<br>
+            	Other fixes included are:
+				<li>10.11: Deleting dockfixup error <a href="https://github.com/macmule/AutoImagrNBI/issues/15" class="issue-link" title="10.11: Deleting dockfixup error">#15</a></li>
+				<li>10.11: Error Copying booter.efi <a href="https://github.com/macmule/AutoImagrNBI/issues/14" class="issue-link" title="10.11: Error Copying booter.efi">#14</a></li>
+				<li>10.11: Error Writing NBImageInfo.plist <a href="https://github.com/macmule/AutoImagrNBI/issues/13" class="issue-link" title="10.11: Error Writing NBImageInfo.plist">#13</a></li>
+				<li>10.11: SIP enabled <a href="https://github.com/macmule/AutoImagrNBI/issues/12" class="issue-link" title="10.11: SIP enabled">#12</a></li>
+				<li>Imagr slow to launch on 10.10  <a href="https://github.com/macmule/AutoImagrNBI/issues/11" class="issue-link" title="Imagr Imaging slow to launch on 10.10">#11</a></li>
+            	<h2>1.0.3</h2>
+            	<li>Correct boot.sh paths <a href="https://github.com/macmule/AutoImagrNBI/issues/5" class="issue-link" title="Correct boot.sh paths">#5</a></li>
+            	<li>Fix perms on desktop image post copy <a href="https://github.com/macmule/AutoImagrNBI/issues/6" class="issue-link" title="Fix perms on desktop image post copy">#6</a></li>
+            	<li>Update Label for USB boot <a href="https://github.com/macmule/AutoImagrNBI/issues/7" class="issue-link" title="Update Label for USB boot">#7</a></li>            	
+            	<li>Reduce RAM Disk size from 2GB to 1GB <a href="https://github.com/macmule/AutoImagrNBI/issues/8" class="issue-link" title="Reduce RAM Disk size from 2GB to 1GB">#8</a></li>            	
+            	<li>NetBoot.restorable.dmg Non Journaled Volume  <a href="https://github.com/macmule/AutoImagrNBI/issues/9" class="issue-link" title="NetBoot.restorable.dmg Non Journaled Volume">#9</a></li>
+            	<li>Keep Date & Time pref pane  <a href="https://github.com/macmule/AutoImagrNBI/issues/10" class="issue-link" title="Keep Date & Time pref pane">#10</a></li>           	            	
+            	<h2>1.0.2</h2>
+            	<li>Tick rc.netboot by default <a href="https://github.com/macmule/AutoImagrNBI/issues/1" class="issue-link" title="Tick rc.netboot by default ">#1</a></li>
+				<li>Tick "Served from NetSUS" by default & change title <a href="https://github.com/macmule/AutoImagrNBI/issues/3" class="issue-link" title="Tick "Served from NetSUS" by default & change title">#3</a></li>
+				<li>Set HTTP by default <a href="https://github.com/macmule/AutoImagrNBI/issues/4" class="issue-link" title="Set HTTP by default">#4</a></li>
+				<h2>1.0.1</h2>
+				<li>Changed help link from Github Wiki to macmule page</li>
+				<li>Amended URL behaviour</li>
+				<li>Changed deployment target to 10.9</li>
+            	<h2>1.0.0</h2>
+            	<p>Initial release</p>
+			]]>
+    		</description>
+            <pubDate>Sat, 4 May 2019 14:00 +0000</pubDate>
+            <enclosure url="https://github.com/macmule/AutoImagrNBI/releases/download/1.5.2/AutoImagrNBI.zip" 
+            sparkle:version="48"
+            length="1623481" 
+            type="application/octet-stream" 
+            sparkle:dsaSignature="MC0CFCLQAucvxU+L1z+Ag0YybHZ0F92GAhUAqSmRIm+ahj/OD74PSH6+YimRnEs=" />
+            <sparkle:minimumSystemVersion>10.10</sparkle:minimumSystemVersion>
+        </item>
+    </channel>
+</rss>

@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:dc="http://purl.org/dc/elements/1.1/">
+    <channel>
+        <title>AutoCasperNBI's Changelog</title>
+        <link>https://macmule.com/AutoCasperNBI-AppCast.xml</link>
+        <description>Most recent changes with links to updates.</description>
+        <language>en</language>
+        <item>
+		<title>Version 1.5.2</title>
+            <description><![CDATA[
+             	<h2>1.5.2</h2>
+                <h2>Notarized!</h2>
+                <p>As per the forthcoming changes mentioned, <a href="https://developer.apple.com/documentation/security/notarizing_your_app_before_distribution">here.</a></p>
+                <h2>Updates/Changes</h2>
+                <li>Updated project settings to recommended</li>
+				<li>Updated Sparkle to 1.21.3</li>
+				<li>Added/Amended items required to enable notarization</li>
+                <h2>1.5.1</h2>
+                <h2>Minor update</h2>
+                <li>Mojave Custom Desktop - <a href="https://github.com/macmule/AutoCasperNBI/issues/122" class="issue-link">#122</a></li>
+                <li>Correctly Sign - <a href="https://github.com/macmule/AutoCasperNBI/issues/123" class="issue-link">#123</a></li>
+            	<h2>1.5.0</h2>
+				<h2>AutoCasperNBI Mojave & possibly last major release!</h2>
+				<p>For more info: <a href="https://macmule.com/2018/10/19/autocaspernbi-AutoCasperNBI-1-5-0-the-final-major-updates/" class="issue-link">https://macmule.com/2018/10/19/autocaspernbi-AutoCasperNBI-1-5-0-the-final-major-updates/</a></p>
+				<h2>Updates/Changes</h2>
+				<li>Build and options greyed out with 10.13.6 - <a href="https://github.com/macmule/AutoCasperNBI/issues/114" class="issue-link">#114</a></li>
+				<li>Trying to build with a 10.14 OS.dmg fails - <a href="https://github.com/macmule/AutoCasperNBI/issues/115" class="issue-link">#115</a></li>
+				<li>Dark Mode - <a href="https://github.com/macmule/AutoCasperNBI/issues/117" class="issue-link">#117</a></li>
+				<li>Mojave Support - <a href="https://github.com/macmule/AutoCasperNBI/issues/118" class="issue-link">#118</a></li>
+				<li>Fix incrementing CFBundleVersion - <a href="https://github.com/macmule/AutoCasperNBI/issues/119" class="issue-link">#119</a></li>
+                <h2>1.4.1</h2>
+                <h2>Minor update</h2>
+                <h2>Known Issues</h2>
+                <li>10.13 NBI: Auto Login Sometimes Fails - <a href="https://github.com/macmule/AutoCasperNBI/issues/108" class="issue-link js-issue-link" data-error-text="Failed to load issue title" data-id="260009266" data-permission-text="Issue title is private" data-url="https://github.com/macmule/AutoCasperNBI/issues/108">#108</a><br></li>
+                <li>10.13 NBI: Take 8+ minutes to boot - <a href="https://github.com/macmule/AutoCasperNBI/issues/109" class="issue-link js-issue-link" data-error-text="Failed to load issue title" data-id="260599735" data-permission-text="Issue title is private" data-url="https://github.com/macmule/AutoCasperNBI/issues/109">#109</a><br></li>
+                <li>NetInstall Service NFS on High Sierra - <a href="https://github.com/macmule/AutoCasperNBI/issues/110" class="issue-link js-issue-link" data-error-text="Failed to load issue title" data-id="260600948" data-permission-text="Issue title is private" data-url="https://github.com/macmule/AutoCasperNBI/issues/110">#110</a></p></li>
+                <h2>Updates/Changes</h2>
+                <li>Build Greyed out when major version difference - <a href="https://github.com/macmule/AutoCasperNBI/issues/112" class="issue-link js-issue-link" data-url="https://github.com/macmule/AutoCasperNBI/issues/112" data-id="114261098" data-error-text="Failed to load issue title" data-permission-text="Issue title is private">#112</a></p></li>
+                <h2>Acknowledgements</h2>
+                <p>nvts on Slack for pointing out the above issue</p>
+                <h2>1.4.0</h2>
+                <h2>AutoCasperNBI High Sierra support release!</h2>
+                <p>Sadly some known issues, &amp; as ever with a new OS.. possibly some new issues to uncover.</p></li>
+                <h2>Known Issues</h2>
+                <li>10.13 NBI: Auto Login Sometimes Fails - <a href="https://github.com/macmule/AutoCasperNBI/issues/108" class="issue-link js-issue-link" data-error-text="Failed to load issue title" data-id="260009266" data-permission-text="Issue title is private" data-url="https://github.com/macmule/AutoCasperNBI/issues/108">#108</a><br></li>
+                <li>10.13 NBI: Take 8+ minutes to boot - <a href="https://github.com/macmule/AutoCasperNBI/issues/109" class="issue-link js-issue-link" data-error-text="Failed to load issue title" data-id="260599735" data-permission-text="Issue title is private" data-url="https://github.com/macmule/AutoCasperNBI/issues/109">#109</a><br></li>
+                <li>NetInstall Service NFS on High Sierra - <a href="https://github.com/macmule/AutoCasperNBI/issues/110" class="issue-link js-issue-link" data-error-text="Failed to load issue title" data-id="260600948" data-permission-text="Issue title is private" data-url="https://github.com/macmule/AutoCasperNBI/issues/110">#110</a></p></li>
+                <h2>Updates/Changes</h2>
+                <li>'New to Mac?' appears in top-right. - <a href="https://github.com/macmule/AutoCasperNBI/issues/92" class="issue-link js-issue-link" data-error-text="Failed to load issue title" data-id="178914744" data-permission-text="Issue title is private" data-url="https://github.com/macmule/AutoCasperNBI/issues/92">#92</a><br></li>
+                <li>Unidentified developer error in 1.3.4 - <a href="https://github.com/macmule/AutoCasperNBI/issues/96" class="issue-link js-issue-link" data-error-text="Failed to load issue title" data-id="193209822" data-permission-text="Issue title is private" data-url="https://github.com/macmule/AutoCasperNBI/issues/96">#96</a><br></li>
+                <li>System Preference "Keyboard" missing when "Reduce Image Size" is selected - <a href="https://github.com/macmule/AutoCasperNBI/issues/101" class="issue-link js-issue-link" data-error-text="Failed to load issue title" data-id="246964064" data-permission-text="Issue title is private" data-url="https://github.com/macmule/AutoCasperNBI/issues/101">#101</a><br></li>
+                <li>APFS Volume support - <a href="https://github.com/macmule/AutoCasperNBI/issues/103" class="issue-link js-issue-link" data-error-text="Failed to load issue title" data-id="254249769" data-permission-text="Issue title is private" data-url="https://github.com/macmule/AutoCasperNBI/issues/103">#103</a><br></li>
+                <li>Jamf Imaging 10.0 - <a href="https://github.com/macmule/AutoCasperNBI/issues/104" class="issue-link js-issue-link" data-error-text="Failed to load issue title" data-id="255682457" data-permission-text="Issue title is private" data-url="https://github.com/macmule/AutoCasperNBI/issues/104">#104</a> by TinyAtJamf was closed 12 days ago<br></li>
+                <li>Generate XPC Cache - <a href="https://github.com/macmule/AutoCasperNBI/issues/105" class="issue-link js-issue-link" data-error-text="Failed to load issue title" data-id="256046412" data-permission-text="Issue title is private" data-url="https://github.com/macmule/AutoCasperNBI/issues/105">#105</a><br></li>
+                <li>Cannot build 10.13 APFS NBI on older OS's - <a href="https://github.com/macmule/AutoCasperNBI/issues/106" class="issue-link js-issue-link" data-error-text="Failed to load issue title" data-id="256081791" data-permission-text="Issue title is private" data-url="https://github.com/macmule/AutoCasperNBI/issues/106">#106</a><br></li>
+                <li>Add Jamf Imaging.app to Dock  - <a href="https://github.com/macmule/AutoCasperNBI/issues/107" class="issue-link js-issue-link" data-error-text="Failed to load issue title" data-id="260009247" data-permission-text="Issue title is private" data-url="https://github.com/macmule/AutoCasperNBI/issues/107">#107</a></p></li>
+                <h2>Acknowledgements</h2>
+                <p>Many thanks to the following for helping me test this release on Slack:<br></li>
+                eholtam, jkeller13, mks007, poxonus, tiny_at_jamf, trademarkable, typeusernamehere
+                <h2>1.3.4</h2>
+                <p>AutoCasperNBI is now signed &amp; is Sierra compatible.</p>
+				<p>Also, AutoCasperNBI now creates a folder titled your NBI name, within which will be the .nbi folder.  </p>
+				<p>This is so that the NetBoot.restorable.dmg will be placed next to the .nbi to avoid issues like: <a href="https://github.com/macmule/AutoCasperNBI/issues/83" class="issue-link js-issue-link" data-url="https://github.com/macmule/AutoCasperNBI/issues/83" data-id="173860854" data-error-text="Failed to load issue title" data-permission-text="Issue title is private">#83</a><br>
+				<a href="https://camo.githubusercontent.com/5244b78d35e9205b23964c4b64c80a5f387c694e/68747470733a2f2f6a616d666e6174696f6e2e6a616d66736f6674776172652e636f6d2f75706c6f61646564496d616765732f3336613136313962393863393435363438623163643631393835343033373832" target="_blank"><img src="https://camo.githubusercontent.com/5244b78d35e9205b23964c4b64c80a5f387c694e/68747470733a2f2f6a616d666e6174696f6e2e6a616d66736f6674776172652e636f6d2f75706c6f61646564496d616765732f3336613136313962393863393435363438623163643631393835343033373832" alt="" data-canonical-src="https://jamfnation.jamfsoftware.com/uploadedImages/36a1619b98c945648b1cd61985403782" style="max-width:100%;"></a></p>
+				<p>The complete list of fixes/enhancements can be found below:</p>
+				<li>Run Full Finder in El Cap - Sierra resolves... ¯\_(ツ)_/¯ <a href="https://github.com/macmule/AutoCasperNBI/issues/67" class="issue-link js-issue-link" data-url="https://github.com/macmule/AutoCasperNBI/issues/67" data-id="114261098" data-error-text="Failed to load issue title" data-permission-text="Issue title is private">#67</a>
+				</li>
+				<li>Multiple instances of Casper Imaging  - <a href="https://github.com/macmule/AutoCasperNBI/issues/76" class="issue-link js-issue-link" data-url="https://github.com/macmule/AutoCasperNBI/issues/76" data-id="124969309" data-error-text="Failed to load issue title" data-permission-text="Issue title is private">#76</a>
+				</li>
+				<li>Update Sparkle to 1.14 - <a href="https://github.com/macmule/AutoCasperNBI/issues/80" class="issue-link js-issue-link" data-url="https://github.com/macmule/AutoCasperNBI/issues/80" data-id="159507273" data-error-text="Failed to load issue title" data-permission-text="Issue title is private">#80</a>
+				</li>
+				<li>Prevent the use of root as an ARD username bug - <a href="https://github.com/macmule/AutoCasperNBI/issues/81" class="issue-link js-issue-link" data-url="https://github.com/macmule/AutoCasperNBI/issues/81" data-id="164606117" data-error-text="Failed to load issue title" data-permission-text="Issue title is private">#81</a>
+				</li>
+				<li>Cannot get JSS version on Limited JSS - <a href="https://github.com/macmule/AutoCasperNBI/issues/82" class="issue-link js-issue-link" data-url="https://github.com/macmule/AutoCasperNBI/issues/82" data-id="172680382" data-error-text="Failed to load issue title" data-permission-text="Issue title is private">#82</a>
+				</li>
+				<li>Mac auto-restarting using 10.11.6, Casper Imaging 9.93, JSS 9.93 on AutoCasperNBI 1.3.3 created NetBoot  - <a href="https://github.com/macmule/AutoCasperNBI/issues/83" class="issue-link js-issue-link" data-url="https://github.com/macmule/AutoCasperNBI/issues/83" data-id="173860854" data-error-text="Failed to load issue title" data-permission-text="Issue title is private">#83</a>
+				</li>
+				<li>AutoCasperNBI and Casper Imaging 9.96  - <a href="https://github.com/macmule/AutoCasperNBI/issues/84" class="issue-link js-issue-link" data-url="https://github.com/macmule/AutoCasperNBI/issues/84" data-id="175840737" data-error-text="Failed to load issue title" data-permission-text="Issue title is private">#84</a>
+				</li>
+				<li>Sign AutoCasperNBI - <a href="https://github.com/macmule/AutoCasperNBI/issues/85" class="issue-link js-issue-link" data-url="https://github.com/macmule/AutoCasperNBI/issues/85" data-id="175969948" data-error-text="Failed to load issue title" data-permission-text="Issue title is private">#85</a>
+				</li>
+				<li>Sierra Compatibility - <a href="https://github.com/macmule/AutoCasperNBI/issues/86" class="issue-link js-issue-link" data-url="https://github.com/macmule/AutoCasperNBI/issues/86" data-id="176004548" data-error-text="Failed to load issue title" data-permission-text="Issue title is private">#86</a>
+				</li>
+				<li>Put NBI in subfolder, with restorable DMG in the root of that folder - <a href="https://github.com/macmule/AutoCasperNBI/issues/87" class="issue-link js-issue-link" data-url="https://github.com/macmule/AutoCasperNBI/issues/87" data-id="176038114" data-error-text="Failed to load issue title" data-permission-text="Issue title is private">#87</a>
+				</li>
+				<li>Add Danish keyboard layout - <a href="https://github.com/macmule/AutoCasperNBI/issues/89" class="issue-link js-issue-link" data-url="https://github.com/macmule/AutoCasperNBI/issues/89" data-id="176260810" data-error-text="Failed to load issue title" data-permission-text="Issue title is private">#89</a>
+				</li>
+				<li>Casper Imaging 9.96 Version (not found)  - <a href="https://github.com/macmule/AutoCasperNBI/issues/90" class="issue-link js-issue-link" data-url="https://github.com/macmule/AutoCasperNBI/issues/90" data-id="176429991" data-error-text="Failed to load issue title" data-permission-text="Issue title is private">#90</a>
+				</li>
+				<li>Image does not appear as an option in Mac Server NetInstall  - <a href="https://github.com/macmule/AutoCasperNBI/issues/91" class="issue-link js-issue-link" data-url="https://github.com/macmule/AutoCasperNBI/issues/91" data-id="176727379" data-error-text="Failed to load issue title" data-permission-text="Issue title is private">#91</a>
+				</li>
+                <h2>1.3.3</h2>
+				Resolves an issue where ARD &/or VNC cannot be enabled on a 10.11.2 NBI with the "Reduce Image Size" option selected for NBI creation. <a href="https://github.com/macmule/AutoCasperNBI/issues/75" class="issue-link" title="10.11.2 ARD/VNC Unable to Authenticate">#75</a>
+				<br>
+				For more information, see <a href="https://macmule.com/2015/12/18/10-11-2-cannot-enable-ard-or-vnc-if-libraryapplication-supportappleremote-desktop-is-missing/">this post.</a>
+				<h2>1.3.2</h2>
+            	<strong>10.11.2 support:</strong> 10.11.2 brings back the “SupportedModelProperties” array missing from the PlatformSupport.plist on 10.11-10.11.1 but usually found in: /System/Library/CoreServices/PlatformSupport.plist. As per, <a href="https://macmule.com/2015/10/02/autocaspernbi-autoimagrnbi-el-capitan/#PlatformSupportplist_nbspNBImageInfoplist" class="issue-link" title="AutoCasperNBI, AutoImagrNBI & El Capitan">this post</a><br>
+            	<br>
+            	Therefore, AutoCasperNBI no longer has for shenanigans included to download an OS specific NBImageInfo.plist, instead if on 10.11-10.11.1 it uses a NBImageInfo.plist found within the bundle. Else it uses the /System/Library/CoreServices/PlatformSupport.plist (as per 10.7+).
+                <h2>1.3.1</h2>
+                <li>Run Full Finder in El Capitan: Due to an issue with El Capitan (10.11) not reverting Simple Finder when enabled, some dialog boxes have been added to warn when either a 10.11 OS.dmg is selected & Simple Finder enabled & when a 10.11 NBI is attempted to be built with Simple Finder enabled. You can proceed with enabling Simple Finder or not set Simple Finder from the prompt. More to come when Apple resolves.<a href="https://github.com/macmule/AutoCasperNBI/issues/67" class="issue-link" title="Run Full Finder in El Cap">#67</a></li>
+                <li>Compacting NetBoot.sparseimage error: Hopefully resolved this long standing issue. Issue seemed to be due to the success tone failing when run on a Mac or VM with no soundard (as in an XServer)<a href="https://github.com/macmule/AutoCasperNBI/issues/49" class="issue-link" title="Compacting NetBoot.sparseimage error:">#49</a></li>
+                <li>Correct Deleting BootCaches Log <a href="https://github.com/macmule/AutoCasperNBI/issues/57" class="issue-link" title="Correct Deleting BootCaches Log">#68</a></li>
+                <li>Change Build Target to 10.9+ <a href="https://github.com/macmule/AutoCasperNBI/issues/70" class="issue-link" title="Change Build Target to 10.9+">#70</a></li>
+                <li>Enable rc.netboot by default: This applies to new builds with AutoCasperNBI, if you've built on an NBI with AutoCasperNBI with this option unchecked, it'll not be checked.' <a href="https://github.com/macmule/AutoCasperNBI/issues/71" class="issue-link" title="Enable rc.netboot by default">#71</a></li>
+                <li>Remove extra single file ditto calls <a href="https://github.com/macmule/AutoCasperNBI/issues/72" class="issue-link" title="Remove extra single file ditto calls">#72</a></li>
+                <li>10.9.5 generating kernelcache error with 10.11 NBI <a href="https://github.com/macmule/AutoCasperNBI/issues/73" class="issue-link" title="10.9.5 generating kernelcache error with 10.11 NBI">#73</a></li>
+                <li>Increment build number per build <a href="https://github.com/macmule/AutoCasperNBI/issues/74" class="issue-link" title="Increment build number, per build">#74</a></li>
+            	<h2>1.3.0</h2>
+            	AutoCasperNBI now supports 10.11. Please see this post for more info: <a href="https://macmule.com/2015/10/02/autocaspernbi-autoimagrnbi-el-capitan/" class="issue-link" title="AutoCasperNBI, AutoImagrNBI & El Capitan">AutoCasperNBI, AutoImagrNBI & El Capitan</a><br>
+            	<br>
+            	<strong>NOTE:</strong> AutoCasperNBI will now only run on 10.9+, however 10.7+ NBI's can still be created. As ever, OS versions DO NOT need to match.<br>
+            	<br>
+            	Other fixes included are:
+            	<li>"Date & Time" prefpane is now not removed <a href="https://github.com/macmule/AutoCasperNBI/issues/57" class="issue-link" title=""Date & Time" prefpane is now not removed">#57</a></li>
+				<li>10.11: Deleting dockfixup error <a href="https://github.com/macmule/AutoCasperNBI/issues/58" class="issue-link" title="10.11: Deleting dockfixup error">#58</a></li>
+				<li>10.11: Error Copying booter.efi <a href="https://github.com/macmule/AutoCasperNBI/issues/59" class="issue-link" title="10.11: Error Copying booter.efi">#59</a></li>
+				<li>Fix perms on desktop image post copy <a href="https://github.com/macmule/AutoCasperNBI/issues/60" class="issue-link" title="Fix perms on desktop image post copy">#60</a></li>
+				<li>10.11: Error Writing NBImageInfo.plist <a href="https://github.com/macmule/AutoCasperNBI/issues/61" class="issue-link" title="10.11: Error Writing NBImageInfo.plist">#61</a></li>
+				<li>10.11: SIP enabled <a href="https://github.com/macmule/AutoCasperNBI/issues/62" class="issue-link" title="10.11: SIP enabled">#62</a></li>
+				<li>Casper Imaging slow to launch on 10.10  <a href="https://github.com/macmule/AutoCasperNBI/issues/65" class="issue-link" title="Casper Imaging slow to launch on 10.10">#65</a></li>
+                <h2>1.2.1</h2>
+                <li>RAM disk now hidden <a href="https://github.com/macmule/AutoCasperNBI/issues/50" class="issue-link" title="RAM disk not hidden">#50</a></li>
+                <li>Support for Limited access JSS <a href="https://github.com/macmule/AutoCasperNBI/issues/53" class="issue-link" title="Support for Limited access JSS">#53</a></li>
+                <li>NetBoot.restorable.dmg Now A Journaled Volume <a href="https://github.com/macmule/AutoCasperNBI/issues/54" class="issue-link" title="NetBoot.restorable.dmg Non Journaled Volume">#54</a></li>
+                <li>Reduces RAM Disk size from 2GB to 1GB <a href="https://github.com/macmule/AutoCasperNBI/issues/55" class="issue-link" title="Reduce RAM Disk size from 2GB to 1GB">#55</a></li>
+                <li>Update Label for USB boot <a href="https://github.com/macmule/AutoCasperNBI/issues/56" class="issue-link" title="Update Label for USB boot ">#56</a></li>
+            	<h2>1.2.0</h2>
+            	<p>Contains fixes from pre-releases 1.1.5 - 1.1.8, many thanks for those of you whom tested those for me.</p>
+				<li>Completely disable Spotlight <a href="https://github.com/macmule/AutoCasperNBI/issues/48" class="issue-link" title="Completely disable Spotlight">#48</a></li>
+				<li>Correct Progress Bar logging <a href="https://github.com/macmule/AutoCasperNBI/issues/47" class="issue-link" title="Correct Progress Bar logging">#47</a></li>
+				<li>Unsigned Kernel Extensions error when creating 10.9 NBI on 10.10 <a href="https://github.com/macmule/AutoCasperNBI/issues/46" class="issue-link" title="Unsigned Kernel Extensions error when creating 10.9 NBI on 10.10">#46</a></li>
+				<li>Add more buttons to success/error window <a href="https://github.com/macmule/AutoCasperNBI/issues/45" class="issue-link" title="Add more buttons to success/error window">#45</a></li>
+				<li>Options greyed out when Imaging.app selected before OS.dmg  <a href="https://github.com/macmule/AutoCasperNBI/issues/43" class="issue-link" title="Options greyed out when Imaging.app selected before OS.dmg">#43</a></li>
+				<li>Hidden content in success popup <a href="https://github.com/macmule/AutoCasperNBI/issues/42" class="issue-link" title="Hidden content in success popup">#42</a></li>
+				<li>Replace inputLayoutID with XIB's Tag ID (Again, thanks Frogor) <a href="https://github.com/macmule/AutoCasperNBI/issues/31" class="issue-link" title="Replace inputLayoutID with XIB's Tag ID">#31</a></li>
+				<li>Sort out the bloody progress bar, proper like! <a href="https://github.com/macmule/AutoCasperNBI/issues/32" class="issue-link" title="Sort out the bloody progress bar, proper like!">#32</a></li>
+				<li>JSS URL not written to plist in 1.1.6 <a href="https://github.com/macmule/AutoCasperNBI/issues/38" class="issue-link" title="JSS URL not written to plist in 1.1.6">#38</a></li>
+				<li>1.1.6 Permissions incorrect on NBImage.plist post NetSUS DMG amendment <a href="https://github.com/macmule/AutoCasperNBI/issues/39" class="issue-link" title="1.1.6 Permissions incorrect on NBImage.plist post NetSUS DMG amendment">#39</a></li>
+				<li>Correct typo in proccess variables <a href="https://github.com/macmule/AutoCasperNBI/issues/40" class="issue-link" title="Correct typo in proccess variables">#40</a></li>
+				<li>Add refresh button for JSS URL <a href="https://github.com/macmule/AutoCasperNBI/issues/41" class="issue-link" title="Add refresh button for JSS URL">#41</a></li>
+				<li>Removed Setup Assistant.app to stop Diagnostics Prompt. <a href="https://github.com/macmule/AutoCasperNBI/issues/37" class="issue-link" title="Diagnostics setup assistant showing on 10.10">#37</a></li>
+				<li>Changed mount points to plist (thanks Frogor!!)</li>
+				<li>Moved free space &amp; total size calculations to bytes via plist of diskutil info, which should resolve a few issues.</li>
+				<li>Amended size calculation as moved to sparse image requires 1/3 less space in some situations.</li>
+				<li>Removed 1k of un-needed code <a href="https://github.com/macmule/AutoCasperNBI/issues/30" class="issue-link" title="So much un-unused Code.. me thinks it's time to delete!">#30</a></li>
+				<li>Fixed behaviour when cancelling build. <a href="https://github.com/macmule/AutoCasperNBI/issues/36" class="issue-link" title="Re-enable build buttons when trying to build &amp; out of space">#36</a></li>
+				<li>Renamed "Read-Only DMG" to "Restorable DMG" in GUI &amp; logs, kept old key in plist for compatibility.</li>
+				<li>Corrected OS Version variable, so should behave correctly.</li>
+				<li>Enhancement: Reduce DMG size further by using .sparseimage <a href="https://github.com/macmule/AutoCasperNBI/issues/4" class="issue-link" title="Enhancement: Reduce DMG size further by using .sparseimage">#4</a></li>
+				<li>Enhancement: Check for updates before creds <a href="https://github.com/macmule/AutoCasperNBI/issues/10" class="issue-link" title="Enhancement: Check for updates before creds">#10</a></li>
+				<li>Enable Disk Utilities debug mode <a href="https://github.com/macmule/AutoCasperNBI/issues/13" class="issue-link" title="Enable Disk Utilities debug mode">#13</a></li>
+				<li>NetBoot Image Description does not get written to NBImageInfo.plist <a href="https://github.com/macmule/AutoCasperNBI/issues/15" class="issue-link" title="NetBoot Image Description does not get written to NBImageInfo.plist">#15</a></li>
+				<li>10.9.x NBI created in 10.10.x won't boot <a href="https://github.com/macmule/AutoCasperNBI/issues/16" class="issue-link" title="10.9.x NBI created in 10.10.x won't boot">#16</a></li>
+				<li>Put Casper Imaging into Debug mode <a href="https://github.com/macmule/AutoCasperNBI/issues/17" class="issue-link" title="Put Casper Imaging into Debug mode">#17</a></li>
+				<li>AutoCasperNBI reading MB as GB when calculating space <a href="https://github.com/macmule/AutoCasperNBI/issues/18" class="issue-link" title="AutoCasperNBI reading MB as GB when calculating space">#18</a></li>
+				<li>Correct typo in TimeMachine ToolTip <a href="https://github.com/macmule/AutoCasperNBI/issues/19" class="issue-link" title="Correct typo in TimeMachine ToolTip">#19</a></li>
+				<li>Change Add Packages/Certs to remember last location &amp; not always change. <a href="https://github.com/macmule/AutoCasperNBI/issues/20" class="issue-link" title="Change Add Packages/Certs to remember last location &amp; not always change.">#20</a></li>
+				<li>"Cannot Read OS Version" from Composer captured OS.dmg's <a href="https://github.com/macmule/AutoCasperNBI/issues/22" class="issue-link" title="&quot;Cannot Read OS Version&quot; from Composer captured OS.dmg's">#22</a></li>
+				<li>Add timeout for JSS URL <a href="https://github.com/macmule/AutoCasperNBI/issues/23" class="issue-link" title="Add timeout for JSS URL">#23</a></li>
+				<li>Automatically Compact NetBoot Image <a href="https://github.com/macmule/AutoCasperNBI/issues/24" class="issue-link" title="Automatically Compact NetBoot Image">#24</a></li>
+				<li>Automatically Expand Image <a href="https://github.com/macmule/AutoCasperNBI/issues/25" class="issue-link" title="Automatically Expand Image">#25</a></li>
+				<li>Update Icons for JSS 9.5 <a href="https://github.com/macmule/AutoCasperNBI/issues/26" class="issue-link" title="Update Icons for JSS 9.5">#26</a></li>
+				<li>Remove status blobs <a href="https://github.com/macmule/AutoCasperNBI/issues/27" class="issue-link" title="Remove status blobs">#27</a></li>
+				<li>Detail everything in "Always Set" section <a href="https://github.com/macmule/AutoCasperNBI/issues/28" class="issue-link" title="Detail everything in &quot;Always Set&quot; section">#28</a></li>
+				<li>Move to GitHub releases page &amp; big button on <a href="https://macmule.com/AutoCasperNBI">https://macmule.com/AutoCasperNBI</a> <a href="https://github.com/macmule/AutoCasperNBI/issues/29" class="issue-link" title="Move to GitHub releases page &amp; big button on https://macmule.com/AutoCasperNBI">#29</a></li>
+				<li>With additional PKG's &amp; Cert's don't revert window <a href="https://github.com/macmule/AutoCasperNBI/issues/33" class="issue-link" title="With additional PKG's &amp; Cert's don't revert window">#33</a></li>
+				<li>Some PKG's cannot be added <a href="https://github.com/macmule/AutoCasperNBI/issues/34" class="issue-link" title="Some PKG's cannot be added ">#34</a></li>
+            	<h2>1.1.4</h2>
+            	<li> Fixes an where changing the NetBoot Image Index field. Results in the error "Maximum Exceeded - Please provide a valid value" <a href="https://github.com/macmule/AutoCasperNBI/issues/12">#12</a></li>
+            	<h2>1.1.3</h2>
+            	<li> Fixes an issue where additional PKG’s are only installed if certs are added too.</li>
+				<li> Corrects the Error message when failing during installing Additional PKGs.</li>
+                <h2>1.1.2</h2>
+                <li> Version number structure changed from 1.xx.x to 1.x.xx. In future x.x releases will be major changes, x.x.x will be minor or bug fixes</li>
+                <li> Added “LastSeenBuddyBuildVersion” to skip diagnostics prompt on 10.10.1 <a href="https://github.com/macmule/AutoCasperNBI/issues/8">#8</a></li>
+                <li> Fixed an issue where the AdditionalPKGs table is not populated until adding a PKG. Resulting in no PKGs being installed when being re-run</li>
+                <h2>1.0.1</h2>
+                <li> Fixes an issue with a blank value added to the additionalPKGs array. <a href="https://github.com/macmule/AutoCasperNBI/issues/1">#1</a></li>
+                <li> Fixes the invalid declaration of the additionalCerts array. <a href="https://github.com/macmule/AutoCasperNBI/issues/5">#5</a></li>
+                <li> Fixes an issue where ARD password would not be written correctly if some characters are used <a href="https://github.com/macmule/AutoCasperNBI/issues/2">#2</a></li>
+                <li> NBImageInfo.plist is now converted to xml for use on non-OSX NetBoot servers. <a href="https://github.com/macmule/AutoCasperNBI/issues/3">#3</a></li>
+                <li> Changed updater to show release notes, which will not show until next release</li>
+    		]]>
+    		</description>
+            <pubDate>Sat, 4 May 2019 14:00 +0000</pubDate>
+            <enclosure url="https://github.com/macmule/AutoCasperNBI/releases/download/1.5.2/AutoCasperNBI.zip"
+            sparkle:version="168"
+            length="1623481" 
+            type="application/octet-stream" 
+            sparkle:dsaSignature="MC0CFQCNRj2tr7z56cXUjRUQzVBxAbpA7QIUVTZUBMwT4WzWShyXMqv1m41+/vA=" />
+            <sparkle:minimumSystemVersion>10.9</sparkle:minimumSystemVersion>
+        </item>
+    </channel>
+</rss>
