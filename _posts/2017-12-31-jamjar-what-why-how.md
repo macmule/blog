@@ -32,7 +32,7 @@ Below is a link to the jamJAR part of the video.
 
 ## Slides
 
-Slides can be downloaded via [this link.](<https://macmule.com/downloads/jamJAR%20-%20What,%20Why,%20How.pdf>)
+Slides can be downloaded via [this link.](<https://github.com/macmule/talks/blob/main/laa-nov-2017/jamJAR%20-%20What%2C%20Why%2C%20How.pdf>)
 
 # Meetup Video
 

@@ -33,7 +33,7 @@ The talk itself contained some details on Jamfs forthcoming Patch & our solution
 
 # The Presentation
 
-The presentation deck can be grabbed from [here.](<https://macmule.com/downloads/Munki&Patch-AComparison.pdf>)
+The presentation deck can be grabbed from [here.](<https://github.com/macmule/talks/blob/main/macaduk2017/Munki%26Patch-AComparison.pdf>)
 
 # jamJAR
 

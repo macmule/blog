@@ -47,4 +47,4 @@ This talk should show just how easy it is to get started with [JumpCloud](<https
 
 # Presentation
 
-[Download Link](<https://macmule.com/downloads/SecurelyManagingIdentitiesAcrossMacAndGSuite%20WithJumpCloudAndJamf.pdf>)
+[Download Link](<https://github.com/macmule/talks/blob/main/jnuc2017/SecurelyManagingIdentitiesAcrossMacAndGSuite%20WithJumpCloudAndJamf.pdf>)

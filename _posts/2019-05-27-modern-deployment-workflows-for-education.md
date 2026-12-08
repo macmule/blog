@@ -38,7 +38,7 @@ This Video shows slides only, & not myself:
 
 # Slides
 
-A PDF of the slides can be downloaded [here.](<https://macmule.com/Ben%20Toms%20-%20Modern%20deployment%20workflows%20for%20education.pdf>)
+A PDF of the slides can be downloaded [here.](<https://github.com/macmule/talks/blob/main/macaduk2019/Ben%20Toms%20-%20Modern%20deployment%20workflows%20for%20education.pdf>)
 
 # Links
 

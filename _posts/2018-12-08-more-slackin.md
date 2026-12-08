@@ -30,7 +30,7 @@ Sadly video of this talk is not available, but the below is the example shown at
 
 # Slides
 
-A PDF of the slides can be downloaded [here.](<https://macmule.com/More%20Slackin'.pdf>)
+A PDF of the slides can be downloaded [here.](<https://github.com/macmule/talks/blob/main/laa-dec-2018/More%20Slackin'.pdf>)
 
 # Links
 

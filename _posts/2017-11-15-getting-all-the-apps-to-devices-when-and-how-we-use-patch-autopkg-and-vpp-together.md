@@ -74,4 +74,4 @@ The full video can be found below: https://youtu.be/6VtlaX9CD5g
 
 # Presentation
 
-[Download Link](<https://macmule.com/downloads/GettingAllTheAppsToDevices.pdf>)
+[Download Link](<https://github.com/macmule/talks/blob/main/jnuc2017/GettingAllTheAppsToDevices.pdf>)

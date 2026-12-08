@@ -28,7 +28,7 @@ Below can be found the video for the talk & a link to the slides.
 
 # Slides
 
-A PDF of the slides can be downloaded [here.](<https://macmule.com/DoYouHaveWhatItTakes.pdf>)
+A PDF of the slides can be downloaded [here.](<https://github.com/macmule/talks/blob/main/macaduk2018/DoYouHaveWhatItTakes.pdf>)
 
 # All Talks
 

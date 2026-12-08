@@ -43,7 +43,7 @@ So, as mentioned, a pretty challenging start to the year. But not all bad.
 
 In July I attended & [spoke at PSU](<https://macmule.com/2015/08/08/im-with-stupid-%f0%9f%91%89/>), (self-funded via a credit card because budgets). That was a really awesome event, very much good for my soul at the time & great to finally meet so many people that had become friends online.
 
-Incidentally, [the feedback was amazing!](<https://macmule.com/psumac2015-91-Banks-Toms-OpenClosedSource.pdf>) As were the queues outside the room before the session started.
+Incidentally, [the feedback was amazing!](<https://github.com/macmule/talks/blob/main/psumac2015/psumac2015-91-Banks-Toms-OpenClosedSource.pdf>) As were the queues outside the room before the session started.
 
 Anyways, in paying for PSU myself & because of the aforementioned budgets, I was not looking to attend any other conferences this year (well not any that involved flying somewhere, I had always planned to be at the [JAMF Roadshow London](<http://www.jamfsoftware.com/events/jamf-nation-roadshow/london/>)).
 

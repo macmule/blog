@@ -32,7 +32,7 @@ Below are some links to the content that was covered, as well as some links from
 
 ## **Session Content**
 
-[Session Slides - PDF](<https://macmule.com/downloads/JNUC2014-AutoCasperNBI+CNIC.pdf>)
+[Session Slides - PDF](<https://github.com/macmule/talks/blob/main/jnuc2014/JNUC2014-AutoCasperNBI%2BCNIC.pdf>)
 
 [AutoCasperNBI](<https://macmule.com/autocaspernbi/>)
 

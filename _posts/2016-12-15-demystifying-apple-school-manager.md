@@ -26,7 +26,7 @@ The talks video, the presentation & the links mentioned can be found below.
 
 # The Presentation
 
-[Presentation](<https://macmule.com/downloads/LondonAppleAdmins091116.pdf>)
+[Presentation](<https://github.com/macmule/talks/blob/main/laa-nov-2016/LondonAppleAdmins091116.pdf>)
 
 # The Links
 

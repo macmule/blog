@@ -31,7 +31,7 @@ See below for a link to the video, a PDF of the slides and a link to the JNUC 20
 
 ## PDF of the slides
 
-The slides can be downloaded form, [here.](<https://macmule.com/JNUC%202025%20-%20Kentucky%20Fried%20Patching.pdf>)
+The slides can be downloaded form, [here.](<https://github.com/macmule/talks/blob/main/jnuc2025/JNUC%202025%20-%20Kentucky%20Fried%20Patching.pdf>)
 
 ## JNUC 2025 playlist
 
