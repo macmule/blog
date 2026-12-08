@@ -28,6 +28,9 @@ author:
     - label: "MacAdmins Slack"
       icon: "fab fa-fw fa-slack"
       url: "https://macadmins.enterprise.slack.com/team/U053CF85G"
+    - label: "Email"
+      icon: "fas fa-fw fa-envelope"
+      url: "mailto:blog@macmule.com"
 
 # Comments
 comments:
