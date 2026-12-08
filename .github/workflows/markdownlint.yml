@@ -13,7 +13,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - uses: DavidAnson/markdownlint-cli2-action@v16
+      - uses: DavidAnson/markdownlint-cli2-action@v25
         with:
           globs: "_posts/**/*.md _pages/**/*.md"
           config: ".markdownlint.json"
