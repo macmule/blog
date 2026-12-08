@@ -9,6 +9,14 @@ repos:
       - id: check-yaml
       - id: check-merge-conflict
 
+  - repo: local
+    hooks:
+      - id: remove-typora-root-url
+        name: Remove typora-root-url from front matter
+        language: system
+        entry: sed -i '' '/^typora-root-url:/d'
+        types: [markdown]
+
   - repo: https://github.com/DavidAnson/markdownlint-cli2
     rev: v0.17.2
     hooks:
