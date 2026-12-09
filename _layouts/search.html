@@ -11,21 +11,13 @@ layout: default
 
     {{ content }}
 
-    <input type="text" id="search" class="search-input" placeholder="Enter your search term..." />
-    <div id="results" class="results"></div>
+    <form onsubmit="return googleCustomSearchExecute();" id="cse-search-box-form-id">
+      <input type="text" id="cse-search-input-box-id" class="search-input" placeholder="Enter your search term..." />
+    </form>
+    <div id="results" class="results">
+      <gcse:searchresults-only></gcse:searchresults-only>
+    </div>
   </div>
 </div>
 
-<script>
-  document.addEventListener("DOMContentLoaded", function () {
-    var q = new URLSearchParams(window.location.search).get("q");
-    if (q) {
-      var input = document.getElementById("search");
-      if (input) {
-        input.value = q;
-        input.dispatchEvent(new Event("input", { bubbles: true }));
-        input.dispatchEvent(new KeyboardEvent("keyup", { bubbles: true }));
-      }
-    }
-  });
-</script>
+{% include search/google-search-scripts.html %}
