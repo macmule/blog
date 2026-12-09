@@ -4,7 +4,7 @@
 $link-color: #444;
 
 // Sidebar width overrides (defaults: 200/300/400px)
-$right-sidebar-width-narrow: 160px;
+$right-sidebar-width-narrow: 200px;
 $right-sidebar-width:        220px;
 $right-sidebar-width-wide:   260px;
 
@@ -142,7 +142,7 @@ h2 { margin: 0 !important; }
 
 // Remove top margin/padding from sidebar and main content
 .sidebar > *:first-child { margin-top: 0 !important; }
-.sidebar { padding-right: 5px; min-width: 195px; }
+.sidebar { padding-right: 5px; }
 .page { padding-top: 0.5em !important; }
 
 // Author avatar — left-aligned with defined border
