@@ -45,11 +45,9 @@ comments:
 
 # Search
 search: true
-search_provider: algolia
-algolia:
-  application_id: "CKBYVWDZ4H"
-  index_name: "macmule_com_ckbyvwdz4h_articles"
-  search_only_api_key: "20d5c0745a719f76c1a6cb48a6986d7c"
+search_provider: google
+google:
+  search_engine_id: "208c4b12e6db54b04"
 
 # Suppress Sass deprecation warnings from theme gem
 sass:
