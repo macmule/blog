@@ -351,6 +351,19 @@ a:has(> img) {
   }
 }
 
+// Google CSE search widget — full width
+.gsc-search-box,
+.gsc-search-box-tools,
+.gsc-input-box,
+.gsc-search-box table {
+  width: 100% !important;
+}
+
+.gcse-search,
+form.gsc-search-box {
+  width: 100% !important;
+}
+
 // Archive list — full-width teaser above title
 .list__item .archive__item-teaser {
   margin-top: 0.5em;
