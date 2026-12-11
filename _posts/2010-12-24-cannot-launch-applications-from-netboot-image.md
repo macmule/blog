@@ -1,15 +1,15 @@
 ---
 layout: single
 title: "Cannot Launch Applications From NetBoot Image"
-date: 2010-12-24 11:25:30 
+date: 2010-12-24 11:25:30
 header:
   teaser: /assets/images/2015/04/NetBoot-e1430747651408.png
 categories:
-  - "Errors"
+- "Errors"
 tags:
-  - "10.6"
-  - "Casper Imaging"
-  - "NetBoot"
+- "10.6"
+- "Casper Imaging"
+- "NetBoot"
 ---
 
 [![](/assets/images/2015/04/NetBoot-e1430747651408.png)](</assets/images/2015/04/NetBoot-e1430747651408.png>)

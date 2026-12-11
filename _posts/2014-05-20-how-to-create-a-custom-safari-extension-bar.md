@@ -1,14 +1,14 @@
 ---
 layout: single
 title: "How To Create A Custom Safari Extension Bar"
-date: 2014-05-20 00:03:30 
+date: 2014-05-20 00:03:30
 header:
   teaser: /assets/images/2015/09/Safari-extension-e1447527487287.png
 categories:
-  - "How to"
+- "How to"
 tags:
-  - "Safari"
-  - "Safari Extensions"
+- "Safari"
+- "Safari Extensions"
 ---
 
 ![Safari-extension](/assets/images/2015/09/Safari-extension-e1447527487287.png)
@@ -21,20 +21,16 @@ We use the Extension Bar to deploy links to company websites & resources. As it 
 
 I hope the below helps you to create your own.
 
-
-
 <!--more-->
 
- 
 
-# Prerequisites
+
+## Prerequisites
 
 To begin, you'll need to follow the below  steps:
 
   1. Follow the steps [here](<https://developer.apple.com/library/safari/documentation/tools/conceptual/safariextensionguide/UsingExtensionBuilder/UsingExtensionBuilder.html>) to create a Safari Developer account & enable Safari's Developer Tools
   2. Download the [macmule Toolbar](<http://macmule.com/downloads/macmule_Toolbar.safariextension.zip>) example.
-
-
 
 Once downloaded, the folder should contain:
 
@@ -44,11 +40,11 @@ To install, open Extension Builder, click the + button. Then select "Add New Ext
 
 [![macmuleToolbar](/assets/images/2014/05/macmuleToolbar-1024x119.png)](</assets/images/2014/05/macmuleToolbar.png>)
 
-# **What does what?**
+## **What does what?**
 
 As mentioned I am not particularly literate with the technologies used, so I'm going to explain in a luddite-esque manner which bit relates to what.
 
-## **Toolbar Button**
+### **Toolbar Button**
 
 [![macmuleToolbar copy](/assets/images/2014/05/macmuleToolbar-copy-1024x119.png)](</assets/images/2014/05/macmuleToolbar-copy.png>)
 
@@ -62,7 +58,7 @@ If you press the Toolbar button, it should toggle showing/hiding the example Ext
 
 This is actually JavaScript, & the file "toolbar_button.js" found within the examples .safariextension folder is what is controlling this behaviour. It's also shown below for reference:
 
-## **Extension Bar**
+### **Extension Bar**
 
 ![macmuleToolbar copy 3](/assets/images/2014/05/macmuleToolbar-copy-3-1024x119.png)
 
@@ -84,13 +80,13 @@ The below is our current toolbar, just being shown to give an example of what yo
 
 [![macmuleToolbar v2](/assets/images/2014/05/macmuleToolbar-v2-1024x105.png)](</assets/images/2014/05/macmuleToolbar-v2.png>)
 
-## **Editing & Viewing Changes **
+### **Editing & Viewing Changes **
 
 I make the needed changes within [TextWrangler](<http://www.barebones.com/products/textwrangler/>) to the html & css files directly, then make any changes within Extension Builder (for Tooltips, css files to use etc). But work in whatever way suits you best.
 
 Then within Extension Builder click "Reload," this affectively refreshes the Extension Bar with the changes made.
 
-# **Deployment**
+## **Deployment**
 
 Once you are happy with your Extension Bar, click "Build Package." This will create a complied version of the Extension Bar, then you'll need to deploy it to your Macs using your favourite packaging too to the ~/Library/Safari/Extensions/ folder for any account you'd like to deploy to.
 

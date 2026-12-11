@@ -1,16 +1,16 @@
 ---
 layout: single
 title: "dataJAR Tech Series: What’s new with macOS Big Sur and Apple Silicon?"
-date: 2021-04-17 10:22:50 
+date: 2021-04-17 10:22:50
 header:
   teaser: /assets/images/2021/04/Event-image-1024x575.png
 categories:
-  - "Talks"
+- "Talks"
 tags:
-  - "Apple Silicon"
-  - "dataJAR"
-  - "macOS Big Sur"
-  - "Tech Series"
+- "Apple Silicon"
+- "dataJAR"
+- "macOS Big Sur"
+- "Tech Series"
 ---
 
 ![](/assets/images/2021/04/Event-image-1024x575.png)

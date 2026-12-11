@@ -1,15 +1,15 @@
 ---
 layout: single
 title: "Jamf Pro 10.28.0 and Apple APNs changes"
-date: 2021-03-17 22:43:25 
+date: 2021-03-17 22:43:25
 header:
   teaser: /assets/images/2021/03/notifications-128x128_2x.png
 categories:
-  - "Info"
+- "Info"
 tags:
-  - "APNs"
-  - "Apple"
-  - "Jamf Pro"
+- "APNs"
+- "Apple"
+- "Jamf Pro"
 ---
 
 ![](/assets/images/2021/03/notifications-128x128_2x.png)
@@ -18,7 +18,7 @@ As forewarned by [Apple](<https://developer.apple.com/news/?id=c88acm2b>), [Rich
 
 As detailed within the [dataJAR blog post](<https://datajar.co.uk/upcoming-changes-to-apple-push-notification-service-apns-protocol/>), this change is between MDM servers and Apple and not managed devices.
 
-Since [Jamf Pro 10.23.0](<https://docs.jamf.com/10.23.0/jamf-pro/release-notes/What's_New.html>), there has been a toggle to enable this change to HTTP/2 for APNs communication. 
+Since [Jamf Pro 10.23.0](<https://docs.jamf.com/10.23.0/jamf-pro/release-notes/What's_New.html>), there has been a toggle to enable this change to HTTP/2 for APNs communication.
 
 However with [Jamf Pro 10.28.0](<https://docs.jamf.com/10.28.0/jamf-pro/release-notes/What's_New.html>) release earlier this week, Jamf Pro will default to HTTP/2 and if you're self hosting Jamf Pro this release will flip over the APNs communication to use HTTP/2.
 

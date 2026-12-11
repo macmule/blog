@@ -1,15 +1,15 @@
 ---
 layout: single
 title: "Adobe Admin Console Packages - 2.0"
-date: 2024-06-17 13:45:30 
+date: 2024-06-17 13:45:30
 header:
   teaser: /assets/images/2024/06/adminconsole2.0.png
 categories:
-  - "Info"
+- "Info"
 tags:
-  - "Adobe"
-  - "AutoPKG"
-  - "munki"
+- "Adobe"
+- "AutoPKG"
+- "munki"
 ---
 
 [![](/assets/images/2024/06/adminconsole2.0.png)](</assets/images/2024/06/adminconsole2.0.png>)

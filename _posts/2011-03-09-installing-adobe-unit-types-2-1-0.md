@@ -1,20 +1,20 @@
 ---
 layout: single
 title: "Installing Adobe Unit Types 2.1.0"
-date: 2011-03-09 10:59:37 
+date: 2011-03-09 10:59:37
 header:
   teaser: /assets/images/2021/11/osax-300x300.png
 categories:
-  - "How to"
+- "How to"
 tags:
-  - "10.6"
-  - "Casper Admin"
-  - "Composer"
-  - "Extension Attribute"
-  - "JSS"
-  - "OSX"
-  - "Policy"
-  - "Scripting"
+- "10.6"
+- "Casper Admin"
+- "Composer"
+- "Extension Attribute"
+- "JSS"
+- "OSX"
+- "Policy"
+- "Scripting"
 ---
 
 [![](/assets/images/2021/11/osax-300x300.png)](</assets/images/2021/11/osax.png>)
@@ -25,19 +25,17 @@ The Adobe Unit Types.osax file that shipped with Photoshop CS4 and CS3 is a 32-b
 
 This file is placed in /Library/ScriptingAdditions/ & can cause Applescripts to fail to run.
 
-Both [Adobe](<http://kb2.adobe.com/cps/516/cpsid_51615.html> "Adobe") & [JAMF](<http://jamfsoftware.com/kb/article.php?id=291> "JAMF") have posted help docs on how to fix this & this post is to advise how I've deployed to corrected osax file to affected machines. 
-
-
+Both [Adobe](<http://kb2.adobe.com/cps/516/cpsid_51615.html> "Adobe") & [JAMF](<http://jamfsoftware.com/kb/article.php?id=291> "JAMF") have posted help docs on how to fix this & this post is to advise how I've deployed to corrected osax file to affected machines.
 
 <!--more-->
 
- 
 
-# Guides
+
+## Guides
 
 If your already a competent Casper User follow the Short Guide, if not follow the Step By Step Guide.
 
-# Short Guide
+## Short Guide
 
   1. Download Adobe Unit Types.osax 2.1.0 from [here.](<http://kb2.adobe.com/cps/516/cpsid_51615/attachments/Adobe_Unit_Types.osax.zip> "here.")
   2. Copy the downloaded Adobe Unit Types.osax file to /Library/ScriptingAdditions/
@@ -49,11 +47,9 @@ If your already a competent Casper User follow the Short Guide, if not follow th
   8. Login to JSS.
   9. Create an Extension Attribute called "Adobe Unit Types" with the contents of the Extension Attribute at the end of this post.
   10. Create two smart groups, one scoped to "Operating System" is like "10.6," Extension Attribute "Adobe Unit Type" is "2.0.0" & named "Adobe Unit Types 2.0.0 Installed 10.6" the other group scoped to "Operating System" is like "10.6," Extension Attribute "Adobe Unit Type" is "2.1.0" & named "Adobe Unit Types 2.1.0 Installed 10.6."
-  11. Create a policy triggered by the "every15" trigger, executed "Ongoing" scoped to the "Adobe Unit Types 2.0.0 Installed 10.6" installing the "Adobe Unit Types 2.1.0.osax 2.1.0.dmg" & updating inventory afterwards. 
+  11. Create a policy triggered by the "every15" trigger, executed "Ongoing" scoped to the "Adobe Unit Types 2.0.0 Installed 10.6" installing the "Adobe Unit Types 2.1.0.osax 2.1.0.dmg" & updating inventory afterwards.
 
-
-
-## Step by Step Guide
+### Step by Step Guide
 
   1. Download Adobe Unit Types.osax 2.1.0 from [here.](<http://kb2.adobe.com/cps/516/cpsid_51615/attachments/Adobe_Unit_Types.osax.zip> "here.")
   2. Copy the downloaded Adobe Unit Types.osax file to /Library/ScriptingAdditions/
@@ -115,12 +111,10 @@ If your already a competent Casper User follow the Short Guide, if not follow th
   58. Click "Add Package(s)" at the bottom of the web page.
   59. Select "Advanced" from the row of icons.
   60. Tick "Update Inventory"
-  61. Click "Save" 
-
-
+  61. Click "Save"
 
 Phew..
 
 The policy will now install "Adobe Unit Types 2.1.0.osax.dmg" on all macs that have Adobe Unit Types 2.0.0.osax installed & are 10.6. once installed the last update inventory command will remove them from the "Adobe Unit Types 2.0.0 Installed 10.6" smart group & add them too the "Adobe Unit Types 2.1.0 Installed 10.6" group.
 
-# Extension Attribute
+## Extension Attribute

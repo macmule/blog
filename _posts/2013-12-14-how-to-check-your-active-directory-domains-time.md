@@ -5,11 +5,11 @@ date: 2013-12-14 23:39:14
 header:
   teaser: /assets/images/2013/12/win98-1-1.png
 categories:
-  - "How to"
+- "How to"
 tags:
-  - "Active Directory"
-  - "NTP"
-  - "Windows Server"
+- "Active Directory"
+- "NTP"
+- "Windows Server"
 ---
 
 ![win98-1-1](/assets/images/2013/12/win98-1-1.png) So far I have posted 2 blog posts on [How To: Set a Macs Time Server](<http://macmule.com/2013/12/14/how-to-set-a-macs-time-server/> "How To: Set a Macs Time Server") & [How To: Sync Time With NTP via Script](<http://macmule.com/2013/11/30/how-to-sync-time-with-ntp-via-script/> "How To: Sync Time With NTP via Script"). Well, why am I posting this?  Well, in almost all Mac environments i've supported the Macs have been bound to Active Directory & as the following quote from says: <http://blogs.technet.com/b/nepapfe/archive/2013/03/01/it-s-simple-time-configuration-in-active-directory.aspx>

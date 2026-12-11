@@ -1,15 +1,15 @@
 ---
 layout: single
 title: "Apple Platform Deployment - Now available in a locale near you!"
-date: 2022-11-08 20:51:28 
+date: 2022-11-08 20:51:28
 header:
   teaser: /assets/images/2022/11/Screenshot-2022-11-08-at-20.00.23-1024x896.png
 categories:
-  - "Info"
+- "Info"
 tags:
-  - "Apple"
-  - "documentation"
-  - "Ventura"
+- "Apple"
+- "documentation"
+- "Ventura"
 ---
 
 [![](/assets/images/2022/11/Screenshot-2022-11-08-at-20.00.23-1024x896.png)](</assets/images/2022/11/Screenshot-2022-11-08-at-20.00.23.png>)
@@ -27,6 +27,6 @@ The one exception was is the en-CA locale (<https://support.apple.com/en-ca/guid
 Regardless, its welcome to have the documentation available to all.
 
 And, if so inclined, why not file feedback with Apple along the lines of what I filed below. So those of us outside Canada and the US are not left out in the cold for a couple of weeks next time (maybe):
-    
-    
+
+
     FB11718598 (When a locales documentation isn’t available, redirect to en-US)

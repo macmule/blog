@@ -1,13 +1,13 @@
 ---
 layout: single
 title: "How To Increase The Memory Allocation For Extensis Portfolio Server"
-date: 2015-04-10 15:41:57 
+date: 2015-04-10 15:41:57
 header:
   teaser: /assets/images/2015/04/Portfolio-Admin-300x300.jpg
 categories:
-  - "How to"
+- "How to"
 tags:
-  - "Portfolio"
+- "Portfolio"
 ---
 
 ![Portfolio Admin](/assets/images/2015/04/Portfolio-Admin-300x300.jpg)
@@ -20,17 +20,15 @@ With the release of the most recent version, we moved from a Windows 2008r2 VM w
 
 However, a few months in & not all data had been cataloged & the Mac Pro was pretty much idling. So I had a hunt through Portfolio's various files with Extensis support on the phone & came up with the below locations in which the memory allocation can be amended from the defaults to improve performance by utilising more resources.
 
-
-
 <!--more-->
 
- 
 
-# **Breadcrumbs**
+
+## **Breadcrumbs**
 
 As there aren't any options in the GUI, I started looking at the LaunchDaemons that run start the services for Portfolio.
-    
-    
+
+
     /Library/LaunchDaemons/com.edb.launchd.portfoliodb.plist
     /Library/LaunchDaemons/com.extensis.dam-server.web.admin.launchd.plist
     /Library/LaunchDaemons/com.extensis.portfolio.server.media.delegate.plist
@@ -44,46 +42,46 @@ Once found & armed with [this link](<http://www.extensis.com/support/knowledge-b
 
 Also, I'm running Portfolio on OSX Server. But similar locations & settings can be set if you're running Portfolio on a Windows Server.
 
-# **Elastic Search:**
+## **Elastic Search:**
 
 Location:
-    
-    
+
+
     /Applications/Extensis/Portfolio\ Server/applications/elasticsearch/bin/elasticsearch.in.sh
 
 Section to edit:
 
 Change the ES_MAX_MEM setting, the default as shown above is 4GB.
 
-# **Media Delegate:**
+## **Media Delegate:**
 
-Location: 
-    
-    
+Location:
+
+
     /Applications/Extensis/Portfolio\ Server/applications/tomcat/bin/setenv.sh
 
 Section to edit:
 
 Change the -Xmx setting, the default as shown above is 1.5GB in MB, the change also needs to be in MB.
 
-# **Web App:**
+## **Web App:**
 
-Location: 
-    
-    
+Location:
+
+
     /Applications/Extensis/Portfolio\ Server/applications/jboss/bin/standalone.conf
 
 Section to edit:
 
 Change the -Xmx setting, the default as shown above is 4GB.
 
-# **How Much?**
+## **How Much?**
 
 [![Screen Shot 2015-04-10 at 12.20.38 PM](/assets/images/2015/04/Screen-Shot-2015-04-10-at-12.20.38-PM.png)](</assets/images/2015/04/Screen-Shot-2015-04-10-at-12.20.38-PM.png>)
 
 As all 3 of the above work in conjunction with PostgreSQL I allocated each 1/4 of my Mac Pro's 64GB RAM & soon after Activity Monitor reported:
 
-# **Restarting Portfolio**
+## **Restarting Portfolio**
 
 Once changes have been made you'll need to restart Portfolio for the changes to be applied. Restarting via the Admin portal is not enough to pick up all of the above changes.
 

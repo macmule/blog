@@ -1,18 +1,18 @@
 ---
 layout: single
 title: "Slow Login For AD Mobile Accounts when off the Office LAN"
-date: 2011-03-11 14:05:54 
+date: 2011-03-11 14:05:54
 header:
   teaser: /assets/images/2011/09/DirectoryUtility-300x300.png
 categories:
-  - "Errors"
+- "Errors"
 tags:
-  - "10.4"
-  - "10.5"
-  - "10.6"
-  - "JSS"
-  - "OSX"
-  - "Scripting"
+- "10.4"
+- "10.5"
+- "10.6"
+- "JSS"
+- "OSX"
+- "Scripting"
 ---
 
 [![](/assets/images/2011/09/DirectoryUtility-300x300.png)](</assets/images/2011/09/DirectoryUtility.png>)
@@ -25,19 +25,15 @@ In all of these environments, the AD Domain was not resolvable outside the LAN.
 
 There are three solutions for this:
 
-
-
 <!--more-->
 
- 
+
 
   1. Allow one of your domain controllers & DNS servers to be accessible across from the cloud.
   2. Have an External DNS entry created for the AD Domain Name.
   3. Turn off the Airport card at logout.
 
-
-
-The 2nd option only really works with Domain Names like mycompany.com, as you'll have a website with a DNS name of http://mycompany.com. (Also, if you have this already in place you'll not have the issue). But it's not possible in all circumstances.
+The 2nd option only really works with Domain Names like mycompany.com, as you'll have a website with a DNS name of <http://mycompany.com>. (Also, if you have this already in place you'll not have the issue). But it's not possible in all circumstances.
 
 The 3rd option is the easiest to test & is the only real option in any environment with strict compliance polices.
 

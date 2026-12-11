@@ -1,14 +1,14 @@
 ---
 layout: single
 title: "Munki Catalog Browser"
-date: 2020-03-27 18:00:00 
+date: 2020-03-27 18:00:00
 header:
   teaser: /assets/images/2020/03/MunkiCatalogBrowserx1024-1024x1024.png
 categories:
-  - "Project"
+- "Project"
 tags:
-  - "JNUC 2019"
-  - "Munki Catalog Browser"
+- "JNUC 2019"
+- "Munki Catalog Browser"
 ---
 
 ![](/assets/images/2020/03/MunkiCatalogBrowserx1024-1024x1024.png)

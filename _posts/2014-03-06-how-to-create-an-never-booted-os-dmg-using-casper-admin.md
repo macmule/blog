@@ -1,14 +1,14 @@
 ---
 layout: single
 title: "How To Create An Never Booted OS.dmg Using Casper Admin"
-date: 2014-03-06 22:34:53 
+date: 2014-03-06 22:34:53
 header:
   teaser: /assets/images/2014/03/Casper-Admin.png
 categories:
-  - "How to"
+- "How to"
 tags:
-  - "Casper Admin"
-  - "NetBoot"
+- "Casper Admin"
+- "NetBoot"
 ---
 
 **UPDATE:**  [AutoDMG](<https://github.com/MagerValp/AutoDMG>) makes this process, "stupid easy" so I'm going to move away from the below to using that tool. Also, if you're master distribution point is a JDS you cannot compile configurations. Again [AutoDMG](<https://github.com/MagerValp/AutoDMG>) to the rescue.
@@ -21,13 +21,11 @@ The end result is an DMG of the OS that has never been booted & is an [asr](<htt
 
 I'm not sure why I seem to be the only one doing this, but below is the how;
 
-
-
 <!--more-->
 
- 
-    
-    
+
+
+
     **NOTE:**  The below example is when using Casper Admin v9.x & the "Install Mac OS Mavericks.app." The steps will be similar when using one of the new OS's delivered via the App Store. If using an older OS the method will be a little different... But I've sadly forgotten those steps.
     Also, the install app needs to support the Hardware/OS you'll be creating the OS.DMG on (so if the Build mac is on 10.9, then 10.8 will not install).
     It is advised that you perform the below actions on a Mac that is located on the same VLAN as the JSS, due to speed as you'll be installing the OS to a DMG across the network.
@@ -41,7 +39,7 @@ I'm not sure why I seem to be the only one doing this, but below is the how;
   6. Next enter the Management account details, (these are required but the account is not created via this method).[![Untitled 4](/assets/images/2014/03/Untitled-4.png)](</assets/images/2014/03/Untitled-4.png>)
   7. Drag the previously upload DMG into the Configuration. (If wanted, you could add other packages.. but i'd advise to create a Vanilla Base OS.dmg & to add the other packages to a configuration later).[![2](/assets/images/2014/03/2.png)](</assets/images/2014/03/2.png>)
   8. Once the DMG is in the Configuration, click the Compile button to the lower left of the Casper Admin window.[![3](/assets/images/2014/03/3.png)](</assets/images/2014/03/3.png>)
-  9. At the "Create a compressed disk image?" prompt, read the wording & select the most prudent option for your deployment method.  
+  9. At the "Create a compressed disk image?" prompt, read the wording & select the most prudent option for your deployment method.
 [![4](/assets/images/2014/03/4.png)](</assets/images/2014/03/4.png>)
   10. Casper Admin will prompt you to enter Administrator credentials twice during this process, & one more time per additional package you add. This can be avoided by running Casper Admin as root.[![5](/assets/images/2014/03/5.png)](</assets/images/2014/03/5.png>)
   11. Casper Admin will now start compiling the configuration. This will create a DMG under /CasperShare/CompiliedConfigurations/<configuration name.dmg>[![Untitled 9](/assets/images/2014/03/Untitled-9.png)](</assets/images/2014/03/Untitled-9.png>)
@@ -50,8 +48,6 @@ I'm not sure why I seem to be the only one doing this, but below is the how;
   14. Quit Casper Admin & relaunch, the dmg should then appear in the packages pane as unknown.[![Untitled 14](/assets/images/2014/03/Untitled-14.png)](</assets/images/2014/03/Untitled-14.png>)
   15. Double click the dmg, & in the information window change the package priority to 1.[![Screen Shot 2014-02-27 at 9.05.49 AM](/assets/images/2014/03/Screen-Shot-2014-02-27-at-9.05.49-AM-1024x726.png)](</assets/images/2014/03/Screen-Shot-2014-02-27-at-9.05.49-AM.png>)
   16. That's it. The DMG is now ready to be used as your OS.dmg in your configurations as per your setup. For me, as you can see in the above screen shots, we have a 10.9 Base Standard Configuration & Smart Configurations under that. Whenever we create a new OS.dmg we replace the previous version with the newly created.
-
-
 
 I hope someone else finds this useful. If you use the Casper Suite & only need an vanilla OS.dmg, i'd suggest giving this ago.
 

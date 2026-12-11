@@ -5,10 +5,10 @@ date: 2021-10-28 19:02:12
 header:
   teaser: /assets/images/2021/10/Screenshot-2021-10-28-at-10.46.02.png
 categories:
-  - "Errors"
+- "Errors"
 tags:
-  - "monterey"
-  - "notifier"
+- "monterey"
+- "notifier"
 ---
 
 ![](/assets/images/2021/10/Screenshot-2021-10-28-at-10.46.02.png)

@@ -1,15 +1,15 @@
 ---
 layout: single
 title: "SharePoint Newsfeed iOS App Crashing When Signing In"
-date: 2014-01-18 21:47:48 
+date: 2014-01-18 21:47:48
 header:
   teaser: /assets/images/2014/01/5ff19f00-b766-47c1-86a0-db3638446eccimageTypews_icon_large.png
 categories:
-  - "Errors"
+- "Errors"
 tags:
-  - "ios"
-  - "Kerberos"
-  - "SharePoint 2013"
+- "ios"
+- "Kerberos"
+- "SharePoint 2013"
 ---
 
 [![5ff19f00-b766-47c1-86a0-db3638446ecc?imageType=ws_icon_large](/assets/images/2014/01/5ff19f00-b766-47c1-86a0-db3638446eccimageTypews_icon_large.png)](</assets/images/2014/01/5ff19f00-b766-47c1-86a0-db3638446eccimageTypews_icon_large.png>)
@@ -20,11 +20,9 @@ However, before go live we noticed an issue where under some circumstances the S
 
 After a period of troubleshooting, we found that the app only crashed when connecting directly to some of our SharePoint 2013 sites. But those same sites would work fine when connecting externally via our TMG.
 
-
-
 <!--more-->
 
- 
+
 
 We enabled Kerberos on the same troublesome sites to allow for Single Sign On (SSO) for both our Mac & PC clients, it appears that by enabling SSO we inadvertently caused the Newsfeed App to crash (but as the primary site compromised various SharePoint sites, SSO was needed for both Mac & PC - leading to being stuck between a rock  & a hard place).
 

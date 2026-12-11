@@ -1,15 +1,15 @@
 ---
 layout: single
 title: "Canon imageRUNNER ADVANCE C5240i B2 Printing Duplex"
-date: 2013-07-16 16:02:48 
+date: 2013-07-16 16:02:48
 header:
   teaser: /assets/images/2021/11/071_C5255-EU-AS-Front-1PDS-FIN_Default_tcm13-964053.jpg
 categories:
-  - "How to"
+- "How to"
 tags:
-  - "Applescript"
-  - "Printing"
-  - "Scripting"
+- "Applescript"
+- "Printing"
+- "Scripting"
 ---
 
 [![](/assets/images/2021/11/071_C5255-EU-AS-Front-1PDS-FIN_Default_tcm13-964053.jpg)](</assets/images/2021/11/071_C5255-EU-AS-Front-1PDS-FIN_Default_tcm13-964053.jpg>)
@@ -24,25 +24,23 @@ After checking the on board B2 Fiery, we saw this setting was enabled.. so we di
 
 Below is how we overcome this
 
-
-
 <!--more-->
 
- 
 
-# What was happening?
+
+## What was happening?
 
 After some further digging, it appeared that the printers driver was itself defaulting to duplex.
 
-A quick lesson in "_lpoptions"_ & I ran the below command against a locally mapped instance of the printer:  
+A quick lesson in "_lpoptions"_ & I ran the below command against a locally mapped instance of the printer:
 
-    
-    
+
+
     lpoptions -p <insert_printer_name> -l
 
 This give's a massive list of options;
-    
-    
+
+
     EFFinisher/Sorter and stapler: *False Finisher Finisher2 Finisher3 Finisher4 Booklet
     EFPaperDeckOpt/Paper source option: *False True Option1 Option2
     EFPunchOpt/Puncher unit option: *False 2Even 3Even 4Even 4Grouped
@@ -138,25 +136,25 @@ This give's a massive list of options;
     PageSize/Document size: A3 B4 *A4 B5 A5 Tabloid Legal Letter Statement SRA3 TabloidExtra Executive A4Tab 9x11 Env10 EnvMonarch EnvC5 EnvDL Custom.WIDTHxHEIGHT
 
 The bit that we're concerned with is;
-    
-    
+
+
     EFDuplex/2-sided printing: False *LongEdge ShortEdge
 
 That's the duplex setting.
 
 So in order to turn off duplex I needed to disable it when mapping the printer in the 1st instance the below will suffice in being added to the mapping when mapping via the _lpadmin_ command:
-    
-    
+
+
     -o EFDuplex=False
 
 Below is the code i used in the context of my AppleScript:
 
 With the old queue deleted & the script re-run, I then ran the below again:
-    
-    
-    lpoptions -p <insert_printer_name> -l 
+
+
+    lpoptions -p <insert_printer_name> -l
 
 This time duplex is showing as being set to false.
-    
-    
+
+
     EFDuplex/2-sided printing: *False LongEdge ShortEdge

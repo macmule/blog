@@ -5,12 +5,12 @@ date: 2011-09-08 16:12:56
 header:
   teaser: /assets/images/2011/09/DirectoryUtility-300x300.png
 categories:
-  - "How to"
+- "How to"
 tags:
-  - "10.6"
-  - "10.7"
-  - "Active Directory"
-  - "OSX"
+- "10.6"
+- "10.7"
+- "Active Directory"
+- "OSX"
 ---
 
 **UPDATE:** Now works with Lion as it reads the correct node name as seen in Directory Utility.
@@ -29,19 +29,13 @@ This solution actually has 3 parts;
   2. LaunchAgent
   3. Postflight Script
 
-
-
 And below, I'll piece it all together.
-
-
 
 <!--more-->
 
+## **AppleScript App**
 
-
-# **AppleScript App**
-
-## User Information
+### User Information
 
 1st thing, we need to get the users name:
 
@@ -83,7 +77,7 @@ end if
 
 Now we've got all the user information we need it's time to start mapping the drives & printers.. with the drives 1st:
 
-## Shares
+### Shares
 
 The below will map the users home/profile folder, is nothing is set for the users home profile the app continues. This method instead of mounting the users profile allows for the user to login even if there is an issue with the user profiles share, unlike when using the AD Plugin.
 
@@ -107,7 +101,7 @@ if ADGroups contains "GROUPNAME" then
 end if
 ```
 
-## **Printers**
+### **Printers**
 
 Now if we just go a head & install printers that already exist, you'll get an error. So we need to grab a list of all installed printers & pass to a variable.
 
@@ -139,7 +133,7 @@ if ADGroups contains "GROUPNAME" then
 end if
 ```
 
-# All together
+## All together
 
 Once you've added all the drives & printers you wish to map, save the AppleScript as an Application. Below is all the above cobbled together with some comment lines too.
 
@@ -210,7 +204,7 @@ if ADGroups contains "GROUPNAME" then
 end if
 ```
 
-# **LaunchAgent**
+## **LaunchAgent**
 
 All the above will only work when run as the user you wish to mount the drives & printers as, for this I created a LaunchAgent.
 
@@ -235,7 +229,7 @@ To create the LaunchAgent, copy the below. Replace APPLICATIONNAME with the name
 
 You should be able to test this now, by logging out then in on a mac that has the app & this LaunchAgent, but you may run into an issue or 2. The below will help with that.
 
-# **Postflight Script**
+## **Postflight Script**
 
 You may come across a couple of issues at login:
 
@@ -252,7 +246,7 @@ So with the above, your script should look something like:
 #!/bin/sh
 #############
 #
-# Add all users to lpadmin
+## Add all users to lpadmin
 #
 #############
 
@@ -260,8 +254,8 @@ sudo dseditgroup -o edit -n /Local/Default -a everyone -t group lpadmin
 
 #############
 #
-# Mac OS X v10.6: Generating a Kerberos Ticket Granting Ticket (TGT) during an Active Directory user's initial login
-# http://support.apple.com/kb/HT4100
+## Mac OS X v10.6: Generating a Kerberos Ticket Granting Ticket (TGT) during an Active Directory user's initial login
+## http://support.apple.com/kb/HT4100
 #
 #############
 
@@ -270,7 +264,7 @@ sudo cp /etc/authorization /etc/authorization.bak
 sudo /usr/libexec/PlistBuddy -c "Add :rights:system.login.console:mechanisms:11 string builtin:krb5store,privileged" /etc/authorization
 ```
 
-# **Packaging**
+## **Packaging**
 
 Now we're got all the components, you'll need to package them in whatever app you prefer.
 

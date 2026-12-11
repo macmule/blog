@@ -1,13 +1,13 @@
 ---
 layout: single
 title: "AirWatch Self Service Portal Not Showing All Enrolled Devices For A User"
-date: 2014-05-23 23:58:46 
+date: 2014-05-23 23:58:46
 header:
   teaser: /assets/images/2014/05/SELFSERVICE2-1024x855.png
 categories:
-  - "Errors"
+- "Errors"
 tags:
-  - "Airwatch"
+- "Airwatch"
 ---
 
 ![](/assets/images/2014/05/SELFSERVICE2-1024x855.png)
@@ -18,13 +18,11 @@ However, we hit an issue where only a few devices were available within the "Sel
 
 Below is what we found, and how we resolved this issue.
 
-
-
 <!--more-->
 
- 
 
-# Cause and effect
+
+## Cause and effect
 
 This issue coincided with restructuring our AirWatch SaaS instance, after which we noticed that devices could only be seen that we enrolled into the new organisation group.
 
@@ -32,7 +30,7 @@ But we only had 20 devices in this new structure, with 500 enrolled on the old. 
 
 [![](/assets/images/2014/05/SELFSERVICE22-1024x587.png)](</assets/images/2014/05/SELFSERVICE22.png>)
 
-# The resolution
+## The resolution
 
 After a couple of weeks of troubleshooting, which verified that we had all setup correctly, AirWatch support pointed us to a simple solution.
 

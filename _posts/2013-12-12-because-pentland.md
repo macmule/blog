@@ -1,11 +1,11 @@
 ---
 layout: single
 title: "Because Pentland"
-date: 2013-12-12 22:21:09 
+date: 2013-12-12 22:21:09
 header:
   teaser: /assets/images/2013/12/pentland.com_-1024x645.png
 categories:
-  - "Because"
+- "Because"
 ---
 
 [![pentland.com](/assets/images/2013/12/pentland.com_-1024x645.png)](<http://www.pentland.com>)
@@ -14,11 +14,9 @@ A few weeks ago I posted "[Because MacMule](<http://macmule.com/2013/11/24/becau
 
 That company is [Pentland Brands](<http://www.pentland.com>) & you've probably never heard of us. But please take a moment to look at our recently re-launched site to get a real flavour of the company & it's values.
 
-
-
 <!--more-->
 
- 
+
 
 You should be familiar with a few of our Brands, & I hope you watched the video to really get a feel for Pentland. If you've met me you'll know that the values & culture hinted at in the video are very much alive & well within Pentland's walls.
 
@@ -40,8 +38,6 @@ So, how does this all equate to this blog? Well, this is my 58th post to date. B
 
   1. Bring in Casper to manage the Macs
   2. Allow me to keep posting here.
-
-
 
 Pentland delivered on both, & I think i've just got some validation that I've delivered too.
 

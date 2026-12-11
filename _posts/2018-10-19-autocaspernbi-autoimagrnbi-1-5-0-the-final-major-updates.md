@@ -1,17 +1,17 @@
 ---
 layout: single
 title: "AutoCasperNBI & AutoImagrNBI 1.5.0 - the final major updates"
-date: 2018-10-19 23:58:25 
+date: 2018-10-19 23:58:25
 header:
   teaser: /assets/images/2018/10/Auto-Mojave-NBI.png
 categories:
-  - "Application"
-  - "Project"
+- "Application"
+- "Project"
 tags:
-  - "AutoCasperNBI"
-  - "AutoImagrNBI"
-  - "macOS mojave"
-  - "NetBoot"
+- "AutoCasperNBI"
+- "AutoImagrNBI"
+- "macOS mojave"
+- "NetBoot"
 ---
 
 ![](/assets/images/2018/10/Auto-Mojave-NBI.png)
@@ -20,7 +20,7 @@ Today I have released my seemingly annual pre-JNUC post-new macOS updates to bot
 
 Below is why I have updated the apps, & why this is likely to be their last update.
 
-# Mojave Support
+## Mojave Support
 
 Well, AutoCasperNBI & AutoImagrNBI have always allowed for creating NetBoot Images (read:NBI's in this context) which are not tied to the OS of the Mac running AutoCasperNBI & AutoImagrNBI.
 
@@ -38,7 +38,7 @@ These changes mean that you can still run AutoCasperNBI & AutoImagrNBI on Mojave
 
 So there is a little want there.
 
-# ~~#~~ darnkmode
+## ~~#~~ darnkmode
 
 ![](/assets/images/2018/10/Screenshot-2018-10-19-22.02.54-966x1024.png)
 
@@ -52,7 +52,7 @@ Which both AutoCasperNBI & AutoImagrNBI do:
 
 ![](/assets/images/2018/10/auto-dark.png)
 
-# But NetBoot is dead?
+## But NetBoot is dead?
 
 Pretty much!
 
@@ -64,7 +64,7 @@ The first alternative, [BSDPy](<https://github.com/bruienne/bsdpy>), was created
 
 The second alternative is [NetSUS](<https://github.com/jamf/NetSUS>). I'm a "maintainer" of [NetSUS](<https://github.com/jamf/NetSUS>). I say "maintainer" (in  quotes), as I've not contributed a line of code & instead the awesome [Duncan McCraken](<https://github.com/duncan-mccracken>) has taken NetSUS from strength to strength.
 
-# So, I can still NetBoot Macs?
+## So, I can still NetBoot Macs?
 
 Ish...
 
@@ -76,13 +76,13 @@ And with all the extra security features that the T2 chip brings, it's only a ma
 
 So, there might be some Macs available at the time of writing which can NetBoot, but I'd be surprised if there was NetBootable Macs being sold in 1-2 years.
 
-# Ok, restorable DMG?
+## Ok, restorable DMG?
 
 Whilst both AutoCasperNBI & AutoImagrNBI can create a [restorable DMG](<https://macmule.com/projects/AutoCasperNBI/#Create_a_Restorable_DMG>) for restoring to a USB stick etc, these DMG's are HFS as this is the file system supported by NetBoot.
 
 HFS is not the default file system for Mojave. Mojave's default file system is APFS. So use the [restorable DMG](<https://macmule.com/projects/AutoCasperNBI/#Create_a_Restorable_DMG>) feature with caution.
 
-# Ohhh, so imaging is not dead?
+## Ohhh, so imaging is not dead?
 
 Well... Since High Sierra's move to APFS, imaging hasn't really been a thing for APFS compatible Macs.
 
@@ -93,26 +93,22 @@ So, imaging is only viable if deploying a HFS OS.
 If looking to deploy High Sierra (to a APFS compatible Mac) or Mojave you need to move to away from Imaging to Installing.
 
 Apple also doesn't recommend imaging, with all their recommended methods are based on [installing the OS.](<https://support.apple.com/en-gb/HT208020>)
-    
-    
+
+
     Apple doesn't recommend or support monolithic system imaging as an installation method. The system image might not include model-specific information such as firmware updates.
 
-# Ok, what do I need to Install the OS?
+## Ok, what do I need to Install the OS?
 
 Apple has some steps listed [here.](<https://support.apple.com/en-gb/HT208020>)
 
 If you're looking to NetBoot to install an OS, you need a couple of things:
 
-  * The app which deploys the installer needs to support [startosinstall](<https://support.apple.com/en-gb/HT208020>)
-  * Your booted OS needs to have [SIP](<https://support.apple.com/en-gb/HT204899>) disabled
-
-
+- The app which deploys the installer needs to support [startosinstall](<https://support.apple.com/en-gb/HT208020>)
+- Your booted OS needs to have [SIP](<https://support.apple.com/en-gb/HT204899>) disabled
 
 Sadly, as NBI's created with AutoCasperNBI & AutoImagrNBI are NetBoot images. They cannot be used for installation based workflows due to:
 
-  * [SIP](<https://support.apple.com/en-gb/HT204899>) is enabled (this might be a possible change, but I have yet to have found a working method)
-
-
+- [SIP](<https://support.apple.com/en-gb/HT204899>) is enabled (this might be a possible change, but I have yet to have found a working method)
 
 The resultant [restorable DMG](<https://macmule.com/projects/AutoCasperNBI/#Create_a_Restorable_DMG>) is a copy of these NBI's & so has the same restrictions.
 
@@ -120,7 +116,7 @@ Also, as mentioned, the app which deploys the installer needs to support [starto
 
 If you're wishing to NetBoot then install an OS, I'd recommend [Imagr](<https://github.com/grahamgilbert/imagr/wiki/startosinstall-Notes>) & the NetInstall creation workflow detailed [here.](<https://github.com/grahamgilbert/imagr/wiki/Automatic-Creation>)
 
-# Why not kill the apps off?
+## Why not kill the apps off?
 
 It's been a helluva ride since [releasing AutoCasperNBI some 4 years ago.](<https://macmule.com/2014/10/25/jnuc-2014-autocaspernbi-and-the-casper-netinstall-creator-session-slides-links/>)
 

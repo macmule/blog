@@ -1,18 +1,18 @@
 ---
 layout: single
 title: "Outlook for iOS and Android & Exchanges Allow/Block/Quarantine List"
-date: 2015-02-04 23:39:57 
+date: 2015-02-04 23:39:57
 header:
   teaser: /assets/images/2015/02/Screen-Shot-2015-02-04-at-22.00.08-300x276.png
 categories:
-  - "How to"
+- "How to"
 tags:
-  - "Airwatch"
-  - "Android"
-  - "Exhange"
-  - "ios"
-  - "Outlook"
-  - "PowerShell"
+- "Airwatch"
+- "Android"
+- "Exhange"
+- "ios"
+- "Outlook"
+- "PowerShell"
 ---
 
 [![Screen Shot 2015-02-04 at 22.00.08](/assets/images/2015/02/Screen-Shot-2015-02-04-at-22.00.08-300x276.png)](</assets/images/2015/02/Screen-Shot-2015-02-04-at-22.00.08.png>)
@@ -27,32 +27,28 @@ This point was: "Shared Exchange ActiveSync ID and device type"
 
 This post will explain why the concern, my findings & how to block "Outlook for iOS and Android" via [Exchanges Allow/Block/Quarantine List](<http://blogs.technet.com/b/exchange/archive/2010/11/15/3411539.aspx>).
 
-
-
 <!--more-->
 
- 
 
-# Exchanges Allow/Block/Quarantine List
+
+## Exchanges Allow/Block/Quarantine List
 
 Since Exchange 2010 (& into O365), Exchange has supported an Allow/Block/Quarantine list (READ: ABQ), this allows you to choose what devices connect to your exchange as you can by default block all devices & manually allow.
 
 We automate this process via PowerShell commands which are triggered when a device is enrolled in our MDM ([Airwatch](<http://www.air-watch.com>)) & our MDM advises that the device is compliant. That for us means:
 
-  * The device is enrolled on our MDM,
-  * The device is not jailbroken or rooted
-  * The device has a device passcode enforced.
-
-
+- The device is enrolled on our MDM,
+- The device is not jailbroken or rooted
+- The device has a device passcode enforced.
 
 Once a device passes the above, our MDM will run a command like the below on all of our Exchange endpoints to allow the device:
-    
-    
+
+
     Set-CASMailbox -Identity: "EmailAlias" -ActiveSyncAllowedDeviceIDs: "<DeviceID_1>"
 
 If a device becomes non-compliant, is unenrolled or a user account is disabled in AD the following is run to block the device:
-    
-    
+
+
     Set-CASMailbox -Identity: "EmailAlias" -ActiveSyncBlockedDeviceIDs: "<DeviceID_1>"
 
 What I really like about the ABQ is that it's user specific, so a device that is allowed for a user in your environment is not then allowed for all. If another user wishes to access their email on the device, they need to enrol the device as themselves. This then blocks the device on the user it was enrolled under before.
@@ -61,7 +57,7 @@ For an example of this, look at the AD attributes msExchMobileAllowedDeviceIDs &
 
 [![deviceIDs](/assets/images/2015/02/deviceIDs-1024x470.png)](</assets/images/2015/02/deviceIDs.png>)
 
-# Quarantined Devices
+## Quarantined Devices
 
 If someone enters our Exchange details on a ActiveSync client that is not enrolled into our MDM, the device is automatically put onto the  list, & on the device they will receive an email like the below:
 
@@ -71,9 +67,9 @@ If you login to you [Exchange Control Panel](<http://www.exchangeinbox.com/artic
 
 You can manually allow devices in ECP to grant access, the end result is the same as the allow PowerShell command given above, the device is now allowed for the user that requested access to their email.
 
-# [![ECP](/assets/images/2015/02/ECP-1024x728.png)](</assets/images/2015/02/ECP.png>)
+## [![ECP](/assets/images/2015/02/ECP-1024x728.png)](</assets/images/2015/02/ECP.png>)
 
-# The Device ID
+## The Device ID
 
 The Device ID is the value that is written to the users msExchMobileAllowedDeviceIDs & msExchMobileBlockedDeviceIDs AD attributes & is used to identify devices by Exchange. As such, this ID should be different per client that connects to your Exchange via ActiveSync.
 
@@ -95,11 +91,11 @@ Ideally as 2 devices are quarantined, we should see 2 devices the ECP's quaranti
 
 Allowing that device will allow both to connect via ActiveSync even if one of them was not enrolled onto our MDM & found to be compliant.
 
-# Blocking "Outlook for iOS and Android"
+## Blocking "Outlook for iOS and Android"
 
 Blocking "Outlook for iOS and Android" can be achieved by adding a [Device Access Rule via ECP](<http://blogs.technet.com/b/exchange/archive/2010/11/15/3411539.aspx>) (search for Device Access Rule), or if you have an MDM that supports Exchange ABQ Powershell then that method should work. Lastly, manually allowing devices may also be an option.
 
-# More Information
+## More Information
 
 The following is on Exchanges Allow/Block/Quarantine list & how it works with Exchange: <http://blogs.technet.com/b/exchange/archive/2010/11/15/3411539.aspx>
 

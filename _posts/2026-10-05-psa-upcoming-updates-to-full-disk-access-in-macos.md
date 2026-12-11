@@ -1,13 +1,13 @@
 ---
 layout: single
 title: "PSA: Upcoming Updates to Full Disk Access in macOS"
-date: 2026-10-05 21:42:10 
+date: 2026-10-05 21:42:10
 header:
   teaser: /assets/images/2026/10/full-disk-access-256x256_2x.png
 categories:
-  - "Info"
+- "Info"
 tags:
-  - "PPPC"
+- "PPPC"
 ---
 
 [![](/assets/images/2026/10/full-disk-access-256x256_2x.png)](</assets/images/2026/10/full-disk-access-256x256_2x.png>)
@@ -18,7 +18,7 @@ On October 2nd, [Apple posted a news article on developer.apple.com](<https://de
 
 And:
 
-> Going forward, we will introduce additional controls to ensure that users who genuinely wish to grant an app this extraordinary level of access can only do so with very explicit user action. 
+> Going forward, we will introduce additional controls to ensure that users who genuinely wish to grant an app this extraordinary level of access can only do so with very explicit user action.
 
 This has been posted on a [few](<https://magicthatworks.net/blog/full-disk-access-changes/>) [places](<https://arstechnica.com/security/2026/10/apple-changes-full-disk-access-permissions-to-curb-abuse-from-ai-agents/>), but I just wanted to post in case folks have missed it.
 

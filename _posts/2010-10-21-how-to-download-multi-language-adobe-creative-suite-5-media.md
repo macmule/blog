@@ -1,13 +1,13 @@
 ---
 layout: single
 title: "How To Download Multi Language Adobe Creative Suite 5 Media"
-date: 2010-10-21 13:53:34 
+date: 2010-10-21 13:53:34
 header:
   teaser: /assets/images/2010/10/Adobe_old.png
 categories:
-  - "How to"
+- "How to"
 tags:
-  - "Creative Suite"
+- "Creative Suite"
 ---
 
 ![Adobe_old](/assets/images/2010/10/Adobe_old.png)
@@ -16,11 +16,9 @@ In our environment, our JSS looks after macs across Europe. Meaning we need to p
 
 Here's how I got the media:
 
-
-
 <!--more-->
 
- 
+
 
   1. Launch Safari.
   2. Turn off the inbuilt pop-up blocker if on, by clicking "Safari" > then clicking "Block Pop Up Windows" if it's ticked

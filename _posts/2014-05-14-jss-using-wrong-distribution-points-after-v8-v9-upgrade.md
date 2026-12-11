@@ -1,14 +1,14 @@
 ---
 layout: single
 title: "JSS Using Wrong Distribution Points After v8 - v9 Upgrade"
-date: 2014-05-14 21:58:02 
+date: 2014-05-14 21:58:02
 header:
   teaser: /assets/images/2021/11/JSS.png
 categories:
-  - "Errors"
+- "Errors"
 tags:
-  - "JSS"
-  - "mysql"
+- "JSS"
+- "mysql"
 ---
 
 [![](/assets/images/2021/11/JSS.png)](</assets/images/2021/11/JSS.png>)
@@ -19,31 +19,29 @@ This lead to our network guys not being to happy as Mac clients were downloading
 
 Below are more details on the issue, and the fix
 
-
-
 <!--more-->
 
- 
 
-# What was it?
+
+## What was it?
 
 After a few calls with JAMF support we discovered that the issue was due to the v8-v9 upgrade not updating a MySQL table, below is the how to check if your affected & what to do to fix.
 
-# The fix
+## The fix
 
 Our JSS is hosting on  a 10.9 server, so we need enter the below path to access MySQL. Please change your path accordingly & enter your MySQL root password when prompted.
-    
-    
+
+
     /usr/local/mysql/bin/mysql -u root
 
 Now select the jamfsoftware DB:
-    
-    
+
+
     mysql> USE jamfsoftware;
 
 Once selected, run the below command to view the distribution points assigned to your clients:
-    
-    
+
+
     mysql> select computer_id,default_distribution_point_id from computers where default_distribution_point_id != '';
 
 In JSS v8, the distribution points assigned was kept in the DB in this table. As such the output of the above will look like that below:
@@ -57,8 +55,8 @@ In v9 the JSS uses -1 for anything that is unset, this includes distribution poi
 If your clients are using the wrong distribution points & you have updated from v8-v9, then first MAKE SURE YOU HAVE A GOOD & RECENT BACKUP.
 
 Once that's done, you can run the below to change the tables values to -1 for all default_distribution_point_id so the clients use the correct distribution points based on their network segment.
-    
-    
+
+
     mysql> update computers set default_distribution_point_id=-1;
 
 After running the above, our clients started using the correct  distribution points immediately.

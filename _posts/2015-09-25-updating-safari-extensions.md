@@ -5,10 +5,10 @@ date: 2015-09-25 22:32:08
 header:
   teaser: /assets/images/2015/09/Extension-300x300.png
 categories:
-  - "How to"
+- "How to"
 tags:
-  - "Safari Extensions"
-  - "Scripting"
+- "Safari Extensions"
+- "Scripting"
 ---
 
 ![Extension](/assets/images/2015/09/Extension-300x300.png)
@@ -23,20 +23,15 @@ Many thanks to [Peter Bukowinski](https://macadmins.enterprise.slack.com/team/U0
 
 See below for the script
 
-
-
 <!--more-->
 
-
-
-# Overview
+## Overview
 
 This script will search /Users/*/Library/Safari/Extensions/ for an Extension matching the regex specified at $4 & then replace with the Extension specified at $5.
 
 This below is to be run as root & as mentioned, all that is needed is to replace the existing Extension with the new. However this Extension may be suffixed with a number, (this may have been due to my [deployment methods though](<https://macmule.com/2014/10/15/deploying-installing-safari-extensions-on-safari-6-1-7-2/>)).
 
 Below is example output & the script is below that:
-
 
     Script result: Replacing extensions with a name matching: macmule Toolbar with extension located at /private/var/tmp/macmule Toolbar.safariextz...
     /private/var/tmp/macmule Toolbar.safariextz -> /Users/Administrator/Library/Safari/Extensions/macmule Toolbar-2.safariextz
@@ -46,4 +41,4 @@ Below is example output & the script is below that:
     /private/var/tmp/macmule Toolbar.safariextz -> /Users/jbloggs/Library/Safari/Extensions/macmule Toolbar.safariextz
     Extensions updated in 4 Home folders...
 
-# The script
+## The script

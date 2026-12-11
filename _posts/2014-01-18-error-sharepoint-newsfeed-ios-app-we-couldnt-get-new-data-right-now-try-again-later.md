@@ -1,14 +1,14 @@
 ---
 layout: single
 title: "SharePoint Newsfeed iOS App \"We couldn't get new data right now, try again later.\""
-date: 2014-01-18 22:25:05 
+date: 2014-01-18 22:25:05
 header:
   teaser: /assets/images/2014/01/5ff19f00-b766-47c1-86a0-db3638446eccimageTypews_icon_large.png
 categories:
-  - "Errors"
+- "Errors"
 tags:
-  - "ios"
-  - "SharePoint 2013"
+- "ios"
+- "SharePoint 2013"
 ---
 
 ![5ff19f00-b766-47c1-86a0-db3638446ecc?imageType=ws_icon_large](/assets/images/2014/01/5ff19f00-b766-47c1-86a0-db3638446eccimageTypews_icon_large.png)
@@ -17,16 +17,13 @@ Shortly after we resolved the an issue where the [SharePoint Newsfeed iOS App wa
 
 There are actually 2 solutions to this error, the 2nd is below & more than a little bit of hair pulling was involved!
 
-
-
 <!--more-->
 
- 
+
 
 The 1st solution is to make sure that in the username field, you prefix the username with the domain, like;
 
-  * 
-
+  *
 
 If that still doesn't work, then please proceed!!
 

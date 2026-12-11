@@ -1,14 +1,14 @@
 ---
 layout: single
 title: "Jamf Switcher - 1.1"
-date: 2020-04-15 20:42:55 
+date: 2020-04-15 20:42:55
 header:
   teaser: /assets/images/2020/01/Jamf-Switcher-512x512-1-e1586979497608.png
 categories:
-  - "Application"
-  - "Project"
+- "Application"
+- "Project"
 tags:
-  - "Jamf Switcher"
+- "Jamf Switcher"
 ---
 
 ![](/assets/images/2020/01/Jamf-Switcher-512x512-1-e1586979497608.png)

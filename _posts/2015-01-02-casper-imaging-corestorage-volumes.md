@@ -1,15 +1,15 @@
 ---
 layout: single
 title: "Casper Imaging & CoreStorage Volumes"
-date: 2015-01-02 23:18:33 
+date: 2015-01-02 23:18:33
 header:
   teaser: /assets/images/2015/01/Casper-Imaging-300x300.png
 categories:
-  - "Musing"
+- "Musing"
 tags:
-  - "10.10"
-  - "Casper Imaging"
-  - "CoreStorage"
+- "10.10"
+- "Casper Imaging"
+- "CoreStorage"
 ---
 
 **NOTE:  **Casper Imaging 9.65 addresses this & as such the workaround is no longer needed.
@@ -26,26 +26,24 @@ The PKG is meant to be added to an [AutoCasperNBI](<https://macmule.com/autocasp
 
 For more details on the app, the why & some rambling findings, see below.
 
-
-
 <!--more-->
 
- 
 
-# **The Defect**
+
+## **The Defect**
 
 When attempting to partition a CoreStorage volume via Casper Imaging, you'll receive the below error:
 
 [![Screen Shot 2014-12-11 at 11.33.04 AM](/assets/images/2014/12/Screen-Shot-2014-12-11-at-11.33.04-AM.png)](</assets/images/2014/12/Screen-Shot-2014-12-11-at-11.33.04-AM.png>)
 
 My guess is that Casper Imaging is trying to try & partition the CoreStorage volume. Whilst Disk Utility.app allows you to add a second partition to a CoreStorage volume, via diskutil from Terminal errors with:
-    
-    
+
+
     Error creating partition map: Placing a partition map on a Core Storage logical volume is not supported (-69671)
 
 Oddly with Casper Imaging 9.32, the imaging workflow wouldn't error but wouldn't partition the drive either. However, the above error appears in Casper Imaging 9.6 - 9.6.2 (current version as time of post).
 
-# **Attempts via Casper Imaging**
+## **Attempts via Casper Imaging**
 
 My original attempts to workaround this defect involved adding a script to Casper Imaging. Scripts run via the Casper Suite have various [parameters available](<https://jamfnation.jamfsoftware.com/article.html?id=146>), & $1 was my parameter of choice.
 
@@ -69,11 +67,11 @@ But, if I created 2 Logical Volume Groups each with a volume which was named the
 
 This also wasn't great for us, as when we image we erase the "Macintosh HD" & not the "Users HD" as this preserves the users data. But the above was destructive unless more logic was added.
 
-# **What would Yosemite do?**
+## **What would Yosemite do?**
 
 If you've spent some time playing around with CoreStorage volumes, your probably asking why I faffed around so much & didn't just run the below. (This command is non-destructive to the existing data & can be done on the fly).
-    
-    
+
+
     /usr/sbin/diskutil corestorage revert $1
 
 Well, I thought that CoreStorage was the new de facto that Yosemite required. Hence all the effort.
@@ -81,15 +79,15 @@ Well, I thought that CoreStorage was the new de facto that Yosemite required. He
 Turns out that not only did running the above command in a script via Casper Imaging have the same issue as mentioned above due to the disk identifier changing, it's also not needed.
 
 Also, if a Logical Volume Group contains more than one CoreStorage volume, then the revert commands fails with:
-    
-    
+
+
     Error: -69745: This operation can only be performed if there is exactly one Core Storage logical volume present in the group
 
 In taking this back a bit,  I updated an already partitioned 10.9 Mac to 10.10. After which the partitions were preserved in the original volume format.
 
 So what would Yosemite to do non-CoreStroage enabled partitioned volumes? Nowt.
 
-# **CoreStorage Revert.app**
+## **CoreStorage Revert.app**
 
 So all the above lead me to realise that I do not need to keep the volume as a CoreStorage volume & that I needed to make any changes to the target drive outside of Casper Imaging. Hence "[CoreStorage Revert.app](<https://macmule.com/downloads/CoreStorage%20Revert.pkg.zip>)".
 
@@ -107,7 +105,7 @@ If no CoreStorage volumes are found, or if  "Skip" is pressed then Casper Imagin
 
 For completeness sake, the app is below:
 
-# **Going Forward**
+## **Going Forward**
 
 It's obvious that this non-standard setup we're plodding along with is going to need to stop. With projects looking at both FV2 encryption & user backups, I figure we'll go to a standard setup once those are landed.
 

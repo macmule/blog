@@ -1,15 +1,15 @@
 ---
 layout: single
 title: "Turning not-HomeKit stuff into kinda-HomeKit stuff with Homebridge"
-date: 2026-09-02 17:00:00 
+date: 2026-09-02 17:00:00
 header:
   teaser: /assets/images/2026/09/homebridge-color-round-stylized-300x300.png
 categories:
-  - "Talks"
+- "Talks"
 tags:
-  - "Homebridge"
-  - "HomeKit"
-  - "LondonAppleAdmins"
+- "Homebridge"
+- "HomeKit"
+- "LondonAppleAdmins"
 ---
 
 ![](/assets/images/2026/09/homebridge-color-round-stylized-300x300.png)
@@ -20,11 +20,9 @@ Below is a link to the talk, and a link to the video for the whole event. I seem
 
 See below for a link to the video, the GitHub repo with a PDF of the slides.. as well as a link to video for all talks from there meet-up.
 
-
-
 <!--more-->
 
- 
+
 
 ## Talk Video
 

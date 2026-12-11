@@ -1,15 +1,15 @@
 ---
 layout: single
 title: "How To: Change Lions Scroll Direction"
-date: 2011-07-20 16:11:38 
+date: 2011-07-20 16:11:38
 header:
   teaser: /assets/images/2011/07/scroll1.jpg
 categories:
-  - "How to"
+- "How to"
 tags:
-  - "10.6"
-  - "10.7"
-  - "OSX"
+- "10.6"
+- "10.7"
+- "OSX"
 ---
 
 [![](/assets/images/2011/07/scroll1.jpg)](</assets/images/2011/07/scroll1.jpg>)

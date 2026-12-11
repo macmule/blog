@@ -5,11 +5,11 @@ date: 2026-12-08 16:26:10
 header:
   teaser: /assets/images/2026-12-08-new-look-who-dis/newdis-6765943.gif
 categories:
-  - "Blog"
+- "Blog"
 tags:
-  - "Jekyll"
-  - "GitHub Pages"
-  - "WordPress"
+- "Jekyll"
+- "GitHub Pages"
+- "WordPress"
 ---
 
 ![newdis](/assets/images/2026-12-08-new-look-who-dis/newdis-6765943.gif)

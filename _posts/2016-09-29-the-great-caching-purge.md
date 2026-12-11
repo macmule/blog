@@ -1,13 +1,13 @@
 ---
 layout: single
 title: "The Great (caching) Purge"
-date: 2016-09-29 22:14:15 
+date: 2016-09-29 22:14:15
 header:
   teaser: /assets/images/2016/09/Caching-purge-300x300.png
 categories:
-  - "Errors"
+- "Errors"
 tags:
-  - "Caching Server"
+- "Caching Server"
 ---
 
 ![caching-purge](/assets/images/2016/09/Caching-purge-300x300.png)
@@ -16,13 +16,11 @@ Earlier tonight, myself & a few others on the #osx-server channel in the [macadm
 
 Sadly, it was not just the harmless "Caching service unavailable" alerts that you see at times.
 
-
-
 <!--more-->
 
- 
 
-# So what happened?
+
+## So what happened?
 
 Well, after getting the error. I checked my home server.
 
@@ -30,22 +28,21 @@ Well, after getting the error. I checked my home server.
 
 Yep nothing much to see there.. Next I checked the service.
 
-# Oh, nothing really to see there either..
+## Oh, nothing really to see there either
 
 ![screen-shot-2016-09-29-at-9-15-10-pm](/assets/images/2016/09/Screen-Shot-2016-09-29-at-9.15.10-PM-1024x678.png)
 
-# Whaaat?
+## Whaaat?
 
 ![screen-shot-2016-09-29-at-9-16-16-pm](/assets/images/2016/09/Screen-Shot-2016-09-29-at-9.16.16-PM-1024x678.png)
 
-Ok, maybe the log helps clarifies:  
+Ok, maybe the log helps clarifies:
 
-
-# **ಠ_ಠ**
+## **ಠ_ಠ**
 
 Oh noes..
-    
-    
+
+
     Sep 29 19:49:46 macmini AssetCache[216]: Request for establishment from https://lcdn-registration.apple.com/lcdn/session failed: HTTP response 400, body "SIGNATURE_VERIFICATION_FAILURE"
     Sep 29 19:49:46 macmini AssetCache[216]: Registration rejected.
     Sep 29 19:52:02 macmini AssetCache[216]: **Removed all 247.93 GB in 14627 assets (including 99.14 GB in 13177 personal [icloud] assets) from the cache because registration failed**
@@ -60,7 +57,7 @@ Oh noes..
 
 So, not only has the Caching service had an issue connecting to Apple, it's also shut down & deleted all content from the cache.
 
-# What's next?
+## What's next?
 
 At the time of writing, the Caching service cannot be re-enabled.
 
@@ -69,8 +66,8 @@ Attempts to do so, error like the below:
 ![screen-shot-2016-09-29-at-9-47-31-pm](/assets/images/2016/09/Screen-Shot-2016-09-29-at-9.47.31-PM-1024x665.png)
 
 With the following in the Caching service log:
-    
-    
+
+
     Sep 29 21:47:45 macmini AssetCache[16314]: Caching Server started
     Sep 29 21:47:46 macmini AssetCache[16314]: Request for establishment from https://lcdn-registration.apple.com/lcdn/session failed: HTTP response 400, body "SIGNATURE_VERIFICATION_FAILURE"
     Sep 29 21:47:46 macmini AssetCache[16314]: Registration rejected.
@@ -86,6 +83,6 @@ For now, [this](<https://www.apple.com/uk/support/systemstatus/>) is all green.
 
 I have logged a bug report, & posted on [open radar.](<http://openradar.appspot.com/radar?id=4573538841264128>)
 
-# Update
+## Update
 
 See: <https://jamfnation.jamfsoftware.com/discussion.html?id=21469#respond>

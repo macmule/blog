@@ -1,25 +1,23 @@
 ---
 layout: single
 title: "Find the latest Jamf product documentation, with this one simple trick"
-date: 2020-08-29 23:14:25 
+date: 2020-08-29 23:14:25
 header:
   teaser: /assets/images/2020/08/2062092-1024x1024.png
 categories:
-  - "How to"
+- "How to"
 tags:
-  - "documentation"
-  - "jamf"
+- "documentation"
+- "jamf"
 ---
 
 ![](/assets/images/2020/08/2062092-1024x1024.png)
 
 Jamf has a wealth of documentation available for its various products, below is a little tip on how to access the most current documentation, with 99% less click bait.
 
-
-
 <!--more-->
 
- 
+
 
 ## How?
 
@@ -33,14 +31,12 @@ These URL's also redirect you to the latest version of the documentation too.
 
 Below are some examples:
 
-  * Jamf ADCS Connector - <https://docs.jamf.com/ad-cs-connector/>
-  * Jamf Connect - <https://docs.jamf.com/jamf-connect>
-  * Jamf Infrastructure Manager - <https://docs.jamf.com/infrastructure-manager/>
-  * Jamf Pro - <https://docs.jamf.com/jamf-pro>
-  * Jamf Protect - <https://docs.jamf.com/jamf-protect>
-  * Jamf School - <https://docs.jamf.com/jamf-school>
-
-
+- Jamf ADCS Connector - <https://docs.jamf.com/ad-cs-connector/>
+- Jamf Connect - <https://docs.jamf.com/jamf-connect>
+- Jamf Infrastructure Manager - <https://docs.jamf.com/infrastructure-manager/>
+- Jamf Pro - <https://docs.jamf.com/jamf-pro>
+- Jamf Protect - <https://docs.jamf.com/jamf-protect>
+- Jamf School - <https://docs.jamf.com/jamf-school>
 
 Sure there are more too!
 

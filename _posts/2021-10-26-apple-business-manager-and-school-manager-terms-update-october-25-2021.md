@@ -5,12 +5,12 @@ date: 2021-10-26 17:05:46
 header:
   teaser: /assets/images/2021/10/Screenshot-2021-10-26-at-16.59.23-999x1024.png
 categories:
-  - "Tips"
+- "Tips"
 tags:
-  - "ABM"
-  - "ASM"
-  - "AxM"
-  - "Terms"
+- "ABM"
+- "ASM"
+- "AxM"
+- "Terms"
 ---
 
 ![](/assets/images/2021/10/Screenshot-2021-10-26-at-16.59.23-999x1024.png)

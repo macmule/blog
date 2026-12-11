@@ -5,9 +5,9 @@ date: 2015-10-17 23:08:16
 header:
   teaser: /assets/images/2015/10/Screenshot-2015-10-17-15.36.00-1024x773.png
 categories:
-  - "How to"
+- "How to"
 tags:
-  - "SelfService"
+- "SelfService"
 ---
 
 ![Screenshot 2015-10-17 15.36.00](/assets/images/2015/10/Screenshot-2015-10-17-15.36.00-1024x773.png)
@@ -18,13 +18,9 @@ I thought it was common practice to use them, but after a few conversations at J
 
 So the below is a quick write up on them.
 
-
-
 <!--more-->
 
-
-
-# Location
+## Location
 
 The CoreTypes bundle is located at: "/System/Library/CoreServices/CoreTypes.bundle"
 
@@ -44,7 +40,7 @@ You should then find a plethora of .icns files, many of which you'll recognise..
 
 I hope you're already getting some inspiration from the above.
 
-# AppleScript Dialogs
+## AppleScript Dialogs
 
 AppleScript dialogs have 3 inbuilt icons, these are in the image above, & the images below show how to call them (this also applies to AppleScript calls from Bash via osascript):
 
@@ -65,7 +61,7 @@ What's cool about this is if an app icon is being called by it's path & that pat
 
 Incidentally, there is a great AppleScript in the second post of the thread [here](<http://macscripter.net/viewtopic.php?pid=107331>) showing this.
 
-# Application Icons
+## Application Icons
 
 As aluded to above, an apps icon can normally be found by right clicking the app bundle then clicking "Show Package Contents", then expand the "Contents" folder & then the "Resources" folder.
 
@@ -91,7 +87,7 @@ Preview should now open a new file with the copied icon.
 
 ![Screenshot 2015-10-17 17.59.24](/assets/images/2015/10/Screenshot-2015-10-17-17.59.24-1024x867.png)
 
-# Preference Panes
+## Preference Panes
 
 Preference Panes icons can often be found in the same way that an app's icon can be found.
 
@@ -99,7 +95,7 @@ So navigate to the Preference Panes location, right click, choose "Show Package 
 
 ![Screenshot 2015-10-17 16.36.29](/assets/images/2015/10/Screenshot-2015-10-17-16.36.29-1024x598.png)
 
-# Slides, Self Service & Munki Managed Software Center
+## Slides, Self Service & Munki Managed Software Center
 
 Both Keynote & PowerPoint for Mac will accept the icons as is. However, be mindful when using with PowerPoint as your PC colleagues will not be able to see the file & so it may need to be converted to another format.
 
@@ -111,7 +107,7 @@ Munki Managed Software Centre, like Self Service, also needs the files to be con
 
 Opening the icons files & exporting via Preview is what I do, when needed. I'm sure that there are other means to do that.
 
-# Legality
+## Legality
 
 I am not a lawyer, but would like to add a note of caution when using these icons as they are Apples.
 
