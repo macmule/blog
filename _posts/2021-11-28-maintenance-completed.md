@@ -1,7 +1,7 @@
 ---
 layout: single
 title: "Maintenance completed!"
-date: 2021-11-28 22:55:02 
+date: 2021-11-28 22:55:02
 header:
   teaser: /assets/images/2021/11/success-great-job-2.gif
 categories:
@@ -12,7 +12,7 @@ categories:
 
 Hopefully, all 229 posts from the past eleven years and two months have all been sorted.
 
-All the code examples have been moved to gists from repos, and they will now show inline natively. 
+All the code examples have been moved to gists from repos, and they will now show inline natively.
 
 There was also still some http:// items from way back when this blog was just http://, which have been moved to https.
 
@@ -22,4 +22,4 @@ I've also rejigged some backend stuff and removed some older plugins.
 
 So, a fair bit or maintenance over the past 11 days. Let me know if any issues encountered.
 
-Lastly, once more, thanks to [@SudarMuthu](<https://twitter.com/SudarMuthu>) for the [WP Github Gist](<https://wordpress.org/plugins/wp-github-gist/>) plugin which served this blog so well.
+Lastly, once more, thanks to [@SudarMuthu](https://github.com/sudar) for the [WP Github Gist](<https://wordpress.org/plugins/wp-github-gist/>) plugin which served this blog so well.

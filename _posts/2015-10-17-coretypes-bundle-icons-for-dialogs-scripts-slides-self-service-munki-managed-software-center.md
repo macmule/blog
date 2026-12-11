@@ -1,7 +1,7 @@
 ---
 layout: single
 title: "CoreTypes.bundle & icons for dialogs, scripts, slides, Self Service & Munki Managed Software Center"
-date: 2015-10-17 23:08:16 
+date: 2015-10-17 23:08:16
 header:
   teaser: /assets/images/2015/10/Screenshot-2015-10-17-15.36.00-1024x773.png
 categories:
@@ -22,7 +22,7 @@ So the below is a quick write up on them.
 
 <!--more-->
 
- 
+
 
 # Location
 
@@ -54,7 +54,7 @@ AppleScript dialogs have 3 inbuilt icons, these are in the image above, & the im
 
 ![Screenshot 2015-10-17 15.40.43](/assets/images/2015/10/Screenshot-2015-10-17-15.40.43.png)
 
-[  
+[
 ](</assets/images/2015/10/Screenshot-2015-10-17-15.42.23.png>)
 
 However, you can also specify a particular apps icon (as shown below).
@@ -77,7 +77,7 @@ You'll notice that icons used by the app can often be found there.
 
 If you're unsure what is the apps icon, you can look at the value of the CFBundleIconFile key found within the Info.plist which is in turn found within the apps "Contents" folder.
 
-Another method, as I was reminded by [@peineke](<https://macadmins.slack.com/team/peineke>) on the #jamfnation channel on the [MacAdmins.org](<http://macadmins.org>) Slack, you can get the app icon by selecting the app you wish to grab the icon from then pressing cmd+i or in Finder selecting File > Get Info.
+Another method, as I was reminded by [@peineke](https://macadmins.enterprise.slack.com/team/U07H96SJ1) on the #jamfnation channel on the [MacAdmins.org](<http://macadmins.org>) Slack, you can get the app icon by selecting the app you wish to grab the icon from then pressing cmd+i or in Finder selecting File > Get Info.
 
 With the "Get Info" window open select the icon then press cmd+c.
 

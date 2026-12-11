@@ -1,7 +1,7 @@
 ---
 layout: single
 title: "Blocking macOS Catalina with Jamf Pro"
-date: 2019-10-07 21:32:21 
+date: 2019-10-07 21:32:21
 header:
   teaser: /assets/images/2019/10/Block-catalina-e1570477877149.png
 categories:
@@ -22,16 +22,16 @@ See below on how to block this upgrade with Jamf Pro.
 
 <!--more-->
 
- 
+
 
 ## Why block?
 
 As with any new OS release, you might have some required software titles which are not compatible with the new OS & especially some of the more security focused changes.
 
-For example, today [Adobe released a KB](<https://helpx.adobe.com/enterprise/kb/known-issues-macos-1015-catalina.html>) with some details around issues with Creative Cloud Packages & macOS Catalina, below is an excerpt.  
+For example, today [Adobe released a KB](<https://helpx.adobe.com/enterprise/kb/known-issues-macos-1015-catalina.html>) with some details around issues with Creative Cloud Packages & macOS Catalina, below is an excerpt.
 
 
-![](/assets/images/2019/10/Screenshot-2019-10-07-21.02.17.png<https://helpx.adobe.com/enterprise/kb/known-issues-macos-1015-catalina.html>  
+![](/assets/images/2019/10/Screenshot-2019-10-07-21.02.17.png<https://helpx.adobe.com/enterprise/kb/known-issues-macos-1015-catalina.html>
 
 
 The writing has been on the wall for [32-bit apps since 10.13.4,](<https://support.apple.com/en-gb/HT208436>) & at WWDC this year it was mentioned that Catalina would not support 32-bit apps.
@@ -65,10 +65,10 @@ Also, wildcards might not work currently as their appears to be a Jamf Pro PI ar
 Actually there is, the [Restricted Software](<https://docs.jamf.com/10.15.0/jamf-pro/administrator-guide/Restricted_Software.html>) setting will only apply to devices within scope one their Management Framework has refreshed.
 
 This happens periodically on macOS devices, but you can force this via the below when ran as sudo:
-    
-    
-    /usr/local/bin/jamf manage  
-    
+
+
+    /usr/local/bin/jamf manage
+
 
 The above is handy for running locally when testing the [Restricted Software](<https://docs.jamf.com/10.15.0/jamf-pro/administrator-guide/Restricted_Software.html>) setting, & once happy you can wait for the clients to perform their periodic Management Framework or push a policy that runs the above once per computer on your check-in interval.
 
@@ -76,21 +76,21 @@ The above is handy for running locally when testing the [Restricted Software](<h
 
 There is an optional step, as per:
 
-https://twitter.com/hammen/status/1181295216600338432 
+<https://twitter.com/hammen/status/1181295216600338432>
 
 With more steps:
 
-https://twitter.com/hammen/status/1181303814726410240 
+<https://twitter.com/hammen/status/1181303814726410240>
 
 When ready to release Catalina, you can then revert this via:
-    
-    
+
+
     /usr/sbin/softwareupdate --reset-ignored
 
 ## Is that it?
 
 Well, not really.
 
-As mentioned, there are ways that folks can circumvent the [Restricted Software](<https://docs.jamf.com/10.15.0/jamf-pro/administrator-guide/Restricted_Software.html>) setting. (But come to the [MacAdmins Slack](<https://www.macadmins.org>) to ask about that). 
+As mentioned, there are ways that folks can circumvent the [Restricted Software](<https://docs.jamf.com/10.15.0/jamf-pro/administrator-guide/Restricted_Software.html>) setting. (But come to the [MacAdmins Slack](<https://www.macadmins.org>) to ask about that).
 
 Let alone methods outside of the booted OS, so you might want to look at [setting a firmware password](<https://docs.jamf.com/10.15.0/jamf-pro/administrator-guide/Administering_Open_Firmware_EFI_Passwords.html>) too.

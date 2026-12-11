@@ -1,7 +1,7 @@
 ---
 layout: single
 title: "Getting All the Apps to Devices: When and How We Use Patch, AutoPkg, and VPP Together"
-date: 2017-11-15 23:14:56 
+date: 2017-11-15 23:14:56
 header:
   teaser: /assets/images/2017/11/maxresdefault-1024x576.jpg
 categories:
@@ -13,13 +13,13 @@ tags:
   - "VPP"
 ---
 
-![](/assets/images/2017/11/maxresdefault-1024x576.jpg) At this years JNUC I presented alongside a long time Jamf buddy of mine, John Miller. My part of the talk detailed the various application deployment methods currently available to the Jamf admin (VPP & AutoPkg). With some nuances detailed & some pitfalls mentioned. John expanded upon the subject by opening up the discussion to Patch & the forthcoming 3rd party integrations. Below is a link to the video, & links to each section with some more links as pertinent. 
+![](/assets/images/2017/11/maxresdefault-1024x576.jpg) At this years JNUC I presented alongside a long time Jamf buddy of mine, John Miller. My part of the talk detailed the various application deployment methods currently available to the Jamf admin (VPP & AutoPkg). With some nuances detailed & some pitfalls mentioned. John expanded upon the subject by opening up the discussion to Patch & the forthcoming 3rd party integrations. Below is a link to the video, & links to each section with some more links as pertinent.
 
 # Full Video
 
 ## Direct Link
 
-The full video can be found below: https://youtu.be/6VtlaX9CD5g 
+The full video can be found below: <https://youtu.be/6VtlaX9CD5g>
 
 ## All JNUC 2017 Videos
 
@@ -33,12 +33,12 @@ The full video can be found below: https://youtu.be/6VtlaX9CD5g
 
 ## Links
 
-  * Get Apple apps through the Volume Purchase Program:<https://support.apple.com/en-gb/HT207713>
-  * The Volume Purchase Program for OS X and Jamf Pro: <https://www.jamf.com/resources/the-volume-purchase-program-for-os-x-and-the-casper-suite/>
-  * Carl Ashley Apple Loops: <https://github.com/carlashley/appleLoops>
-  * Richard Purves Xcode Scripts: <https://github.com/franton/Xcode-Scripts>
-  * Enabling MDM for Local User Accounts: <https://www.jamf.com/jamf-nation/articles/372/enabling-mdm-for-local-user-accounts>
-  * Add VPP Installed Applications To Main Application Table Post-Installation: <https://www.jamf.com/jamf-nation/feature-requests/6346/add-vpp-installed-applications-to-main-application-table-post-installation>
+- Get Apple apps through the Volume Purchase Program:<https://support.apple.com/en-gb/HT207713>
+- The Volume Purchase Program for OS X and Jamf Pro: <https://www.jamf.com/resources/the-volume-purchase-program-for-os-x-and-the-casper-suite/>
+- Carl Ashley Apple Loops: <https://github.com/carlashley/appleLoops>
+- Richard Purves Xcode Scripts: <https://github.com/franton/Xcode-Scripts>
+- Enabling MDM for Local User Accounts: <https://www.jamf.com/jamf-nation/articles/372/enabling-mdm-for-local-user-accounts>
+- Add VPP Installed Applications To Main Application Table Post-Installation: <https://www.jamf.com/jamf-nation/feature-requests/6346/add-vpp-installed-applications-to-main-application-table-post-installation>
 
 
 
@@ -50,12 +50,12 @@ The full video can be found below: https://youtu.be/6VtlaX9CD5g
 
 ## Links
 
-  * AutoPkgr for Dummies: <http://www.modtitan.com/2016/06/autopkgr-for-dummies.html>
-  * AutoPkgr for Dummies vol 2: <http://www.modtitan.com/2017/11/autopkgr-for-dummies-2-trust-your.html>
-  * AutoPkg GitHub: <https://github.com/autopkg/autopkg>
-  * AutoPkgr GitHub: <https://github.com/lindegroup/autopkgr>
-  * Auto-Update Magic: <https://github.com/homebysix/auto-update-magic>
-  * jamJAR: <https://github.com/Jamf-Concepts/jamJAR>
+- AutoPkgr for Dummies: <http://www.modtitan.com/2016/06/autopkgr-for-dummies.html>
+- AutoPkgr for Dummies vol 2: <http://www.modtitan.com/2017/11/autopkgr-for-dummies-2-trust-your.html>
+- AutoPkg GitHub: <https://github.com/autopkg/autopkg>
+- AutoPkgr GitHub: <https://github.com/lindegroup/autopkgr>
+- Auto-Update Magic: <https://github.com/homebysix/auto-update-magic>
+- jamJAR: <https://github.com/Jamf-Concepts/jamJAR>
 
 
 
@@ -67,8 +67,8 @@ The full video can be found below: https://youtu.be/6VtlaX9CD5g
 
 ## Links
 
-  * Patch Software Title Definition Examples: <https://github.com/CoreyHonadel/jamf-software-title-defs>
-  * An Implementation Of An External Patch Source For Jamf Pro For Custom Patch Title Definitions: <https://github.com/brysontyrrell/PatchServer>
+- Patch Software Title Definition Examples: <https://github.com/CoreyHonadel/jamf-software-title-defs>
+- An Implementation Of An External Patch Source For Jamf Pro For Custom Patch Title Definitions: <https://github.com/brysontyrrell/PatchServer>
 
 
 
