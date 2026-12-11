@@ -1,7 +1,7 @@
 ---
 layout: single
 title: "AD users losing Admin rights when off the Domain"
-date: 2015-11-06 15:58:03 
+date: 2015-11-06 15:58:03
 header:
   teaser: /assets/images/2015/11/Screenshot-2015-11-04-08.36.04-300x264.png
 categories:
@@ -23,7 +23,7 @@ The script, an explanation of the script & the issue itself are detailed below.
 
 <!--more-->
 
- 
+
 
 # The Issue
 
@@ -32,8 +32,8 @@ When Directory Utilities AD plugin is configured like that shown above, all user
 Except, they are not really.
 
 If you check the users membership whilst connected to AD using:
-    
-    
+
+
     dsmemberutil checkmembership -U "$loggedInUser" -G admin
 
 This will return "user is a member of the group"
@@ -41,20 +41,20 @@ This will return "user is a member of the group"
 Run the above again when disconnected from AD & you'll get: "user is not a member of the group"
 
 Now this membership can sometimes "stick". So to test run the below, then the above again:
-    
-    
+
+
     dsmemberutil flushcache
 
 The "stickiness" comes from the cache, which with cache being cache is somewhat volatile & can be cleared at times.
 
 To verify the above statement, on a Mac that when able to contact your AD is showing a user as being an Admin via the above through Directory Utilities AD plugin but not once the cache has been flushed. Run the below:
-    
-    
+
+
     dscl . -read /Groups/admin | awk '/GroupMembership:/{for(i=2;i<=NF;i++){out=out" "$i}; print out}'
 
 The above should return a list of users whom are Admins due to the users being a part of the Mac's local Admin group, with the user(s) whom were showing as admins when able to contact the domain not being in that list.
-    
-    
+
+
     **UPDATE:** As requested by ooshnoo in the comments, I have opened a bug report on this issue: [23438116](<https://openradar.appspot.com/23438116>). Updates to come.
 
 # The Script
@@ -85,7 +85,7 @@ This will also run whenever a Recon is ran, so can check at multiple intervals w
 
 ## Logging
 
-Well, as @daz_wallace pointed in the #london channel on the [MacAdmins.org Slack](<http://macadmins.org>), you cannot have an EA show as fail where a policy can report as failed.
+Well, as [@daz_wallace](https://macadmins.enterprise.slack.com/team/U056NHBLD) pointed in the #london channel on the [MacAdmins.org Slack](<http://macadmins.org>), you cannot have an EA show as fail where a policy can report as failed.
 
 For me, we add "Domain Users" to the admins group & have no compliance requirements for otherwise... _yet._
 

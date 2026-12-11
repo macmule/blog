@@ -1,7 +1,7 @@
 ---
 layout: single
 title: "dataJAR’s New Product Focus"
-date: 2022-01-16 16:33:52 
+date: 2022-01-16 16:33:52
 header:
   teaser: /assets/images/2022/01/243.png.webp
 categories:
@@ -20,11 +20,11 @@ The details on this episode can be found below.
 
 <!--more-->
 
- 
+
 
 # Link to the Episode
 
-https://podcast.macadmins.org/2021/11/22/episode-243-datajars-new-product-focus/ 
+<https://podcast.macadmins.org/2021/11/22/episode-243-datajars-new-product-focus/>
 
 # About the MacAdmins.org Podcast
 

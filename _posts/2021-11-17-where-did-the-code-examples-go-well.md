@@ -1,7 +1,7 @@
 ---
 layout: single
 title: "Where did the code examples go? Well..."
-date: 2021-11-17 22:54:48 
+date: 2021-11-17 22:54:48
 header:
   teaser: /assets/images/2021/11/giphy-2.gif
 categories:
@@ -26,4 +26,4 @@ If you're looking at a post, and are missing the content, please message me on [
 
 No SLA mind, but I'll look to update the posts requested over the older ones.
 
-And lastly, thanks to [@SudarMuthu](<https://twitter.com/SudarMuthu>) for the [WP Github Gist](<https://wordpress.org/plugins/wp-github-gist/>) plugin which served this blog so well.
+And lastly, thanks to [@SudarMuthu](https://github.com/sudar) for the [WP Github Gist](<https://wordpress.org/plugins/wp-github-gist/>) plugin which served this blog so well.

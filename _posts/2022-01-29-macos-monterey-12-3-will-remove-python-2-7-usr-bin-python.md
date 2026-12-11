@@ -1,7 +1,7 @@
 ---
 layout: single
 title: "macOS Monterey 12.3 will remove Python 2.7 (/usr/bin/python)"
-date: 2022-01-29 22:33:21 
+date: 2022-01-29 22:33:21
 header:
   teaser: /assets/images/2022/01/Screenshot-2022-01-29-at-17.28.25-1024x423.png
 categories:
@@ -13,9 +13,9 @@ tags:
 
 [![](/assets/images/2022/01/Screenshot-2022-01-29-at-17.28.25-1024x423.png)](</assets/images/2022/01/Screenshot-2022-01-29-at-17.28.25.png>)
 
-Hot on the heels of [macOS Monterey 12.2](<https://www.macrumors.com/2022/01/26/apple-releases-macos-monterey-12-2/>), Apple have publicly released the [macOS Monterey 12.3 Beta Release Notes](<https://developer.apple.com/documentation/macos-release-notes/macos-12_3-release-notes>). 
+Hot on the heels of [macOS Monterey 12.2](<https://www.macrumors.com/2022/01/26/apple-releases-macos-monterey-12-2/>), Apple have publicly released the [macOS Monterey 12.3 Beta Release Notes](<https://developer.apple.com/documentation/macos-release-notes/macos-12_3-release-notes>).
 
-Despite this being a point release, there are a few breaking changes. 
+Despite this being a point release, there are a few breaking changes.
 
 The kernels for both the [Dropbox Desktop Application](<https://help.dropbox.com/installs-integrations/desktop/macos-12-monterey-support>) and [Microsoft OneDrive](<https://techcommunity.microsoft.com/t5/microsoft-onedrive-blog/inside-the-new-files-on-demand-experience-on-macos/ba-p/3058922>) are called out as deprecated in the release notes, and as such both have updates and/or changes coming to overcome this change.
 
@@ -29,7 +29,7 @@ See below for more details on this, and how it will likely affect every Mac Admi
 
 <!--more-->
 
- 
+
 
 # Why is this happening?
 
@@ -86,13 +86,13 @@ This is the same as calling #!/usr/bin/env python, and as such as the same cavea
 # What errors will we see?
 
 It really depends on how the Python 2 was being invoked, but directly you'll likely see something like:
-    
-    
+
+
     /usr/bin/python: bad interpreter: No such file or directory
 
 Ands maybe:
-    
-    
+
+
     /usr/bin/python: command not found
 
 # So, now what?
@@ -103,7 +103,7 @@ Below is some more specific guidance:
 
 ## Jamf Pro
 
-[I'd once again recommend running Jamf Migrator ](<https://macmule.com/2021/10/25/macos-monterey-prompt-needs-to-be-updated/#Is_there_anything_that_can_help_us_to_track_down_Python_2_triggering_items_in_Jamf_Pro>)against your Jamf Pro instance to download any scripts and Extension Attributes to check. 
+[I'd once again recommend running Jamf Migrator ](<https://macmule.com/2021/10/25/macos-monterey-prompt-needs-to-be-updated/#Is_there_anything_that_can_help_us_to_track_down_Python_2_triggering_items_in_Jamf_Pro>)against your Jamf Pro instance to download any scripts and Extension Attributes to check.
 
 ## Munki
 
@@ -115,13 +115,13 @@ Check your recipes and overrides for occurrences to /usr/bin/python or /usr/bin/
 
 ## General guidance:
 
-Armin Briegel, aka [scriptingosx](<https://scriptingosx.com>), has a great script called [pkgcheck](<https://github.com/scriptingosx/pkgcheck>) which can traverse a directory looking for packages (of various formats, and even packages in DMG's) and will advise if a packages preinstall or postinstall starts with a shebang of #!/usr/bin/python (amongst many other things). 
+Armin Briegel, aka [scriptingosx](<https://scriptingosx.com>), has a great script called [pkgcheck](<https://github.com/scriptingosx/pkgcheck>) which can traverse a directory looking for packages (of various formats, and even packages in DMG's) and will advise if a packages preinstall or postinstall starts with a shebang of #!/usr/bin/python (amongst many other things).
 
 So, [pkgcheck](<https://github.com/scriptingosx/pkgcheck>) is well worth running against your Munki Repo or Jamf Distribution Point (if you have a JCDS, you'll need to replicate locally first).
 
 Below is the output for Microsoft Teams 1.00.434557:
-    
-    
+
+
     MSTeams-1.4.00.34557-434557
     /Volumes/distribution/pkgs/Applications/Microsoft/MicrosoftTeams/MSTeams-1.4.00.34557-434557.pkg
     Signature:      Developer ID Installer: Microsoft Corporation (UBF8T346G9)
@@ -129,8 +129,8 @@ Below is the output for Microsoft Teams 1.00.434557:
     Type:           Flat Distribution PKG
     Version:        1.00.434557
     Contains 1 component pkgs
-    
-        
+
+
         Type:           Flat Component PKG
         Identifier:     com.microsoft.teams
         Version:        1.00.434557
@@ -148,25 +148,25 @@ Below is the output for Microsoft Teams 1.00.434557:
 If you're not running Monterey in production yet, spin up a VM on Monterey or update a Mac and run it through your deployment. Installing as many items as possible and running them too.
 
 Make a note of [any prompts](<https://macmule.com/2021/10/25/macos-monterey-prompt-needs-to-be-updated/#Is_there_anything_that_can_help_us_to_track_down_Python_2_triggering_items_in_Jamf_Pro>) you receive, and if you're already running Monterey it might be worth deleting the below from your account to see if any prompts appear:
-    
-    
+
+
     ~/Library/PythonWrapper/promptedapps.plist
 
 Next, update a few devices to 12.3 via Apple's various beta programs.
 
 Use this as your daily driver, there may be some surprises despite all the above checks:
 
-https://twitter.com/nwstrauss_/status/1487167976168165379?s=20&t=IJmK0mZDLR6COVd5jI6QWw 
+<https://twitter.com/nwstrauss_/status/1487167976168165379?s=20&t=IJmK0mZDLR6COVd5jI6QWw>
 
 It appears that the code binary is a simple bash script, with the below contents:
-    
-    
+
+
     cat /usr/local/bin/code
     #!/usr/bin/env bash
     #
     # Copyright (c) Microsoft Corporation. All rights reserved.
     # Licensed under the MIT License. See License.txt in the project root for license information.
-    
+
     function realpath() { python -c "import os,sys; print(os.path.realpath(sys.argv[1]))" "$0"; }
     CONTENTS="$(dirname "$(dirname "$(dirname "$(dirname "$(realpath "$0")")")")")"
     ELECTRON="$CONTENTS/MacOS/Electron"

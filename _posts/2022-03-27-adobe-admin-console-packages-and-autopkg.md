@@ -1,7 +1,7 @@
 ---
 layout: single
 title: "Adobe Admin Console Packages and AutoPkg"
-date: 2022-03-27 21:38:32 
+date: 2022-03-27 21:38:32
 header:
   teaser: /assets/images/2021/10/AdobeCreativeCloudDesktopApp-300x300.png
 categories:
@@ -23,7 +23,7 @@ Details on this method can be found below, as well as a history of the various m
 
 <!--more-->
 
- 
+
 
 # New method?
 
@@ -45,10 +45,10 @@ If you are looking for .munki recipes, then the recipes in [Adobe Admin Console 
 
 Other than the installs array, these included recipes auto-populate the below items. With values from either the [AdobeAutoPkgApplicationData.json](<https://github.com/autopkg/dataJAR-recipes/blob/master/Adobe%20Admin%20Console%20Packages/AdobeAutoPkgApplicationData.json>) and the PKG's `optionXML.xml` and `Application.json` files
 
-• blocking_applications  
-• description  
-• display_name  
-• installer_type  
+• blocking_applications
+• description
+• display_name
+• installer_type
 • minimum_os_version
 
 If you don't want the above to be set as mentioned, then you'll need to create your own .munki recipes.
@@ -65,7 +65,7 @@ Soon after, both [mosen](<https://github.com/mosen/ccp-recipes/commit/b030c95d49
 
 Another three years passed, and in 2019 Adobe killed off CCP for the [Adobe Admin Console](<https://helpx.adobe.com/enterprise/using/admin-console.html>).
 
-https://twitter.com/foigus/status/1051891516287975424 
+<https://twitter.com/foigus/status/1051891516287975424>
 
 So in 2019, at [dataJAR](<https://datajar.co.uk>) we created [Adobe CC 2019 recipes](<https://github.com/autopkg/dataJAR-recipes/tree/master/Adobe%20CC%202019>), these were based on the [adobe-ccp-recipes](<https://github.com/autopkg/adobe-ccp-recipes>) but rejigged to deal with locally downloaded pkg's.
 

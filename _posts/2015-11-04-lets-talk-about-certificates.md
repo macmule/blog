@@ -1,7 +1,7 @@
 ---
 layout: single
 title: "Let's Talk About Certificates"
-date: 2015-11-04 16:30:16 
+date: 2015-11-04 16:30:16
 header:
   teaser: /assets/images/2015/11/lets-talk-about-certificates_1500_844_70_s_1444845395-1024x576.jpg
 categories:
@@ -27,7 +27,7 @@ I'd urge you to spend 30 minutes watching the video. I had a lot of fun putting 
 
 <!--more-->
 
- 
+
 
 # The Video
 
@@ -39,7 +39,7 @@ A PDF export of the Keynote can be found [here.](</assets/images/2015/11/Lets-Ta
 
 # Links From The Talk
 
-https://cabforum.org/internal-names/ 
+<https://cabforum.org/internal-names/>
 
 [#httpseverywhere](<https://twitter.com/hashtag/httpseverywhere>)
 
