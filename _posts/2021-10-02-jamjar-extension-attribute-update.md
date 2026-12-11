@@ -1,14 +1,14 @@
 ---
 layout: single
 title: "jamJAR - Extension Attribute Update"
-date: 2021-10-02 16:10:26 
+date: 2021-10-02 16:10:26
 header:
   teaser: /assets/images/2017/04/jamJAR.png
 categories:
-  - "Extension Attribute"
+- "Extension Attribute"
 tags:
-  - "bash"
-  - "jamjar"
+- "bash"
+- "jamjar"
 ---
 
 ![](/assets/images/2017/04/jamJAR.png)

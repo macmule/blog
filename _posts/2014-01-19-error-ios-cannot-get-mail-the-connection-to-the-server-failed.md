@@ -1,15 +1,15 @@
 ---
 layout: single
 title: "iOS \"Cannot Get Mail. The connection to the server failed.\""
-date: 2014-01-19 11:20:28 
+date: 2014-01-19 11:20:28
 header:
   teaser: /assets/images/2014/01/20140119-111459.jpg
 categories:
-  - "Errors"
+- "Errors"
 tags:
-  - "DNS"
-  - "Exhange"
-  - "ios"
+- "DNS"
+- "Exhange"
+- "ios"
 ---
 
 [![20140119-111459.jpg](/assets/images/2014/01/20140119-111459.jpg)](</assets/images/2014/01/20140119-111459.jpg>)
@@ -20,21 +20,17 @@ They would fail with an error like that shown in the image above.
 
 See below for more details on this issue.
 
-
-
 <!--more-->
 
- 
+
 
 Frustratingly, this only seemed to affect people sporadically, with reports coming in from locations such as;
 
-  * London
-  * Hong Kong
-  * Bangkok
-  * Greece
-  * A Caribbean Island
-
-
+- London
+- Hong Kong
+- Bangkok
+- Greece
+- A Caribbean Island
 
 Even more frustrating, was that whilst it affected one location one day, the following it may not or a site that previously was connecting fine would fail at some other time.
 
@@ -42,11 +38,9 @@ One test we managed to perform was connecting to the Exchange Web Services (EWS)
 
 For example (not these are illustrative & your Exchange admin should be able to supply your correct URLs);
 
-  * https://server.fqdn/EWS/xxx
-  * https://server.fqdn/OAB/xxx
-  * https://server.fqdn/ActiveSync/xxx
-
-
+- <https://server.fqdn/EWS/xxx>
+- <https://server.fqdn/OAB/xxx>
+- <https://server.fqdn/ActiveSync>/xxx
 
 This would invariably work, which showed that the clients could contact our mail server from their location. & over the correct ports.
 

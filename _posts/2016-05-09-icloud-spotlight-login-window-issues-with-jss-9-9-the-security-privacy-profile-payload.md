@@ -1,14 +1,14 @@
 ---
 layout: single
 title: "iCloud, Spotlight & Login Window issues with JSS 9.9+ & the Security & Privacy profile payload"
-date: 2016-05-09 15:56:28 
+date: 2016-05-09 15:56:28
 header:
   teaser: /assets/images/2015/11/configProfile.png
 categories:
-  - "Errors"
+- "Errors"
 tags:
-  - "Configuration Profile"
-  - "JSS"
+- "Configuration Profile"
+- "JSS"
 ---
 
 ![configProfile](/assets/images/2015/11/configProfile.png)
@@ -19,17 +19,15 @@ Kitzy has a workaround for the issues affecting 9.82 & screen savers asking for 
 
 This was seemingly fixed in 9.9, but other issues have since cropped up & I've detailed them below.
 
-
-
 <!--more-->
 
- 
 
-# Derangeable
+
+## Derangeable
 
 Well, as per the title there is actually 3 issues.
 
-## iCloud
+### iCloud
 
 With JSS 9.9, a new payload was made available which allowed restrictions to things such as iCloud drive.
 
@@ -37,7 +35,7 @@ Sadly, you might see this restriction being enforced as per this from the iCloud
 
 ![Screenshot 2016-05-09 11.53.13](/assets/images/2016/05/Screenshot-2016-05-09-11.53.13.png)
 
-## Spotlight
+### Spotlight
 
 ![Screenshot 2016-05-06 14.19.26](/assets/images/2016/05/Screenshot-2016-05-06-14.19.26.png)
 
@@ -49,11 +47,11 @@ This seems to be caused by the following key being set for com.apple.Spotlight.
 
 You can see if you're affected by going to /Library/Managed Preferences/ & seeing it the com.apple.Spotlight.plist exists either in the root of that directory or under any of the user directories.
 
-## Login Window
+### Login Window
 
 There has also been [some reports](<https://jamfnation.jamfsoftware.com/discussion.html?id=19657#respond>) of Macs not being response after wake from sleep, with some clicks working but not all & no keyboard interaction.
 
-# Find Where You Hide
+## Find Where You Hide
 
 In an attempt to track down these issues, I enrolled a VM into a JSS & started to slowly apply profiles.
 
@@ -77,7 +75,7 @@ Downloading the "Security & Privacy" profile, then unsigning & converting to XML
 
 This is really pretty awful, there are payloads being managed with no content & others being managed that are not in the UI for the payload at all.
 
-# Uncontrollable Desires
+## Uncontrollable Desires
 
 With the above in mind, you might think that a second set of profiles to set the keys as wanted may well be the solution.
 
@@ -91,7 +89,7 @@ And:
 
 "Undefined", helpful no?
 
-# Untangled Minds
+## Untangled Minds
 
 Again, [Apple have a document](<https://help.apple.com/profilemanager/mac/5.1/#/apdE3493-C50A-4E9E-A1B6-CBCBC8C73507>) on some payload best practices . This includes which payloads can have multiple values & are denoted as such by (*).
 
@@ -99,7 +97,7 @@ Looking at that document for the Restrictions & Login Window payloads reveals th
 
 ![Screenshot 2016-05-09 11.54.10](/assets/images/2016/05/Screenshot-2016-05-09-11.54.10.png)
 
-# Back To The Start
+## Back To The Start
 
 So, how do we get things back to a correct state?
 
@@ -125,7 +123,7 @@ As well as iCloud drive being accessible again (unless blocking it intentionally
 
 I also believe that having a for com.apple.loginwindow with no data was not helping, so should hopefully resolve the issue[ mentioned here.](<https://jamfnation.jamfsoftware.com/discussion.html?id=19657#respond>) (Which does remind me of [this issue](<https://macmule.com/2013/12/20/beachball-when-coming-out-of-sleep-or-when-deactivating-the-screen-saver/>)).
 
-# Acknowledgements
+## Acknowledgements
 
 Thanks to owen.pragel & rderewianko on [macadmins.org Slack](<http://macadmins.org>), (& a number of other folks), for breaking this down.
 

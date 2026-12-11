@@ -1,15 +1,15 @@
 ---
 layout: single
 title: "Application icon changes via NSWorkspace.setIcon no longer being reflected in Notification Center in macOS 26.4+"
-date: 2026-10-19 17:10:24 
+date: 2026-10-19 17:10:24
 header:
   teaser: /assets/images/2026/10/workflow.png
 categories:
-  - "Errors"
+- "Errors"
 tags:
-  - "Jamf Auto Update"
-  - "Notifications"
-  - "notifier"
+- "Jamf Auto Update"
+- "Notifications"
+- "notifier"
 ---
 
 ![](/assets/images/2026/10/workflow.png)<https://xkcd.com/1172/>
@@ -20,11 +20,9 @@ This post's [header comic](<https://xkcd.com/1172/>) nods to the fact that I'm n
 
 Below, the method and madness are detailed, along with what’s broken and the ID of the feedback I logged with Apple.
 
-
-
 <!--more-->
 
- 
+
 
 ## Workflow
 
@@ -37,8 +35,6 @@ What's happening in the above is:
   1. An image is parsed, and its contents are returned as an [NSImage](<https://developer.apple.com/documentation/appkit/nsimage/init\(contentsoffile:\)>).
   2. This is passed to [NSWorkspace's setIcon](<https://developer.apple.com/documentation/appkit/nsworkspace/seticon\(_:forfile:options:\)>) method, which in turn creates a hidden file in the root of the application bundle named: `Icon?` (sort of, more below).
   3. Notification Center is restarted. This is the step shown in the gifs where the notifications are seemingly reposted, but with a different icon.
-
-
 
 That's it! Pretty simple.
 
@@ -55,8 +51,8 @@ Things do [get funkier with helper applications within app bundles](<https://dev
 This in turn led to a [PR for Munki](<https://github.com/munki/munki/pull/1203>), which made similar changes (and mutated into this [PR](<https://github.com/munki/munki/pull/1207>), and eventually led to an early version of what is now [installhelper](<https://github.com/munki/munki/blob/d39bedbf27d37ebcbe322ed2701a7166d248da5e/code/cli/munki/installhelper/main.swift>)).
 
 As per the below, changing the icons of the Helper applications within Munki without the above changes did indeed lead to code signing issues:
-    
-    
+
+
     /usr/bin/codesign --verify --deep --verbose=4 /Applications/Managed\ Software\ Center.app
     --prepared:/Applications/Managed Software Center.app/Contents/PlugIns/MSCDockTilePlugin.docktileplugin
     --validated:/Applications/Managed Software Center.app/Contents/PlugIns/MSCDockTilePlugin.docktileplugin
@@ -99,20 +95,20 @@ But once the `munki-notifier.app` and `MunkiStatus.app` were moved from: `/Conte
 ## What is this "Icon?" file?
 
 This file is a bit interesting, it's an empty file with a hidden flag set.
-    
-    
+
+
     /bin/ls -lO /Applications/Utilities/Notifier.app/Icon?
     -rw-r--r--@ 1 root  wheel  hidden 0 16 Oct 17:42 /Applications/Utilities/Notifier.app/Icon?
 
 The path itself is somewhat interesting too, as multiple can be used in Terminal, both `Icon?` and `Icon$'\r'`
-    
-    
+
+
     /bin/ls /Applications/Utilities/Notifier.app/Icon$'\r'
     /Applications/Utilities/Notifier.app/Icon?
 
 And if you check the name with `mdls`, you get a slightly different name:
-    
-    
+
+
     /usr/bin/mdls -name kMDItemFSName /Applications/Utilities/Notifier.app/Icon?
     kMDItemFSName = "Icon "
 
@@ -142,6 +138,6 @@ I have filed feedback with Apple, and the ID is: FB22387725
 
 I'm going to link to this blog, in the hope it explains the issue more clearly and hoping that by posting this others can also raise feedback too.
 
-A fix would be great, or at least a: "Please use this method...". 
+A fix would be great, or at least a: "Please use this method...".
 
 However, as I said at the start of this post: _I'm not 100% sure that the way I have been using[NSWorkspace's setIcon](<https://developer.apple.com/documentation/appkit/nsworkspace/seticon\(_:forfile:options:\)>) to update an application's icon (and then its notifications), is an Apple approved workflow or just a happy accident._

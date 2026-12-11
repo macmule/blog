@@ -1,16 +1,16 @@
 ---
 layout: single
 title: "The \"Local Items\" Keychain In Mavericks"
-date: 2014-03-30 02:49:09 
+date: 2014-03-30 02:49:09
 header:
   teaser: /assets/images/2014/03/Screen-Shot-2014-03-29-at-11.21.15-PM.png
 categories:
-  - "Musing"
+- "Musing"
 tags:
-  - "10.9"
-  - "Active Directory"
-  - "ADPassMon"
-  - "Keychain"
+- "10.9"
+- "Active Directory"
+- "ADPassMon"
+- "Keychain"
 ---
 
 **UPDATE:** My fork of ADPassMon has now been merged with main & many changes have been made, for more information follow this [link.](<https://macmule.com/projects/adpassmon/>)
@@ -23,17 +23,15 @@ I spent some time tackling it when [forking ADPassMon ](<https://macmule.com/pro
 
 Below are my observations on the new keychain.
 
-
-
 <!--more-->
 
- 
 
-# "Local Items" Keychain? Never heard of it.
+
+## "Local Items" Keychain? Never heard of it
 
 Probably not, but I'm sure you've heard of [iCloud Keychain](<https://www.apple.com/uk/support/icloud/keychain/>), this new "Local Items" keychain appears to be where password items that can be synced via the iCloud Keychain are kept (alongside them residing in the Login Keychain if created on the Mac).
 
-# So this "Local Items" keychain is just like the login keychain?
+## So this "Local Items" keychain is just like the login keychain?
 
 Not exactly.
 
@@ -48,21 +46,21 @@ If you click the  "Local Items" keychain you may see it populated with various p
 If you navigate to ~/Library/Keychains/ you'll notice there is a sub folder which is named like: "_A8F5E7B8-CEC1-4479-A7DF-F23CB076C8B8"_
 
 This is actually the Macs UUID, which you can get via the below:
-    
-    
+
+
     system_profiler SPHardwareDataType | grep 'Hardware UUID' | awk '{print $3}
 
 [![Screen Shot 2014-03-30 at 12.05.54 AM](/assets/images/2014/03/Screen-Shot-2014-03-30-at-12.05.54-AM.png)](</assets/images/2014/03/Screen-Shot-2014-03-30-at-12.05.54-AM.png>)
 
 Within this folder you'll see keychain-2.db, this is the actual "Local Items" keychain itself. It's an SQLLite DB with contents that are obfuscated via some method.
 
-# So it just updates with the login keychain?
+## So it just updates with the login keychain?
 
 Again, not exactly.
 
 When a users password changes, if they know their old password then things will be fine. They can update both the login & the "Local Items" keychain passwords either when updating their password via the "Users & Groups" pref pane or if using a network login, they can update via the login window.
 
-# Great if a user remembers their old password. But if I had a £ for every Keychain call...
+## Great if a user remembers their old password. But if I had a £ for every Keychain call
 
 I think anyone supporting Macs in an environment with expiring/changing passwords would say the same. This is where the "Local Items" keychain becomes a pain.
 
@@ -116,7 +114,7 @@ Worse still, if the user the logs out or restarts, they are presenting with the 
 
 [![Remote Desktop Picture 29 March 2014 23.22.26 GMT](/assets/images/2014/03/Remote-Desktop-Picture-29-March-2014-23.22.26-GMT-1024x819.png)](</assets/images/2014/03/Remote-Desktop-Picture-29-March-2014-23.22.26-GMT.png>)
 
-# So what's the solution?
+## So what's the solution?
 
 Sadly, when using the security create-keychain command in on it's own to create a new keychain the issue persists. (This is probably the same method employed by Keychain Minder to create new keychains).
 
@@ -136,7 +134,5 @@ The below code snippet of from ADPassMon, in order to resolve this issue I am do
   2. Emptying the folder containing the "Local Items" keychain.
   3. Deleting the login.keychain
   4. Restarting so the daemon processes can do what they need at the next login to create new login & local items keychains.
-
-
 
 I hope this has been helpful, & please check out [ADPassMon.](<https://macmule.com/projects/adpassmon/>)

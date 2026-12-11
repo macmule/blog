@@ -1,14 +1,14 @@
 ---
 layout: single
 title: "Error: \"This account does not have privileges to use Casper Admin/Remote\""
-date: 2012-05-01 20:40:35 
+date: 2012-05-01 20:40:35
 header:
   teaser: /assets/images/2012/05/casperadminprivserror.png
 categories:
-  - "Errors"
+- "Errors"
 tags:
-  - "Casper Admin"
-  - "Casper Remote"
+- "Casper Admin"
+- "Casper Remote"
 ---
 
 ![Image](/assets/images/2012/05/casperadminprivserror.png)

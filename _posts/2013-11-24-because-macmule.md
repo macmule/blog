@@ -1,22 +1,20 @@
 ---
 layout: single
 title: "Because MacMule"
-date: 2013-11-24 11:31:00 
+date: 2013-11-24 11:31:00
 header:
   teaser: /assets/images/2015/05/MacMule-SQUARE.png
 categories:
-  - "Because"
+- "Because"
 ---
 
 [![](/assets/images/2015/05/MacMule-SQUARE.png)](</assets/images/2015/05/MacMule-SQUARE.png>)
 
 A little over a month ago I attended  the Jamf Nation User Conference 2013 (READ: JNUC) in Minneapolis, this was the 1st multi-day conference I've attended & the 1st time i've flown solo. This also led to somewhat of a watershed moment for me.
 
-
-
 <!--more-->
 
- 
+
 
 The dates for the JNUC meant I was flying out 9 years to the day that I had a serious Motorbike accident that nearly took my life & have lead to a permanent disability. Before that event,  I was only doing 1st Line Helpdesk Mac support, wasn't married to my lovely wife & didn't have the two awesome kids we have. So there have been some big changes over the past 9 years!
 

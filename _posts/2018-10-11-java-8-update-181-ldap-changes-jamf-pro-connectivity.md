@@ -1,16 +1,16 @@
 ---
 layout: single
 title: "Java 8 Update 181 LDAP Changes & Jamf Pro Connectivity"
-date: 2018-10-11 20:04:38 
+date: 2018-10-11 20:04:38
 header:
   teaser: /assets/images/2018/10/java8_logo-281x300.png
 categories:
-  - "Errors"
+- "Errors"
 tags:
-  - "Jamf Infrastructure Manager"
-  - "Jamf Pro"
-  - "Java"
-  - "LDAPS"
+- "Jamf Infrastructure Manager"
+- "Jamf Pro"
+- "Java"
+- "LDAPS"
 ---
 
 ![](/assets/images/2018/10/java8_logo-281x300.png)
@@ -23,22 +23,20 @@ Well, turns out this was a change to [Java 8 Update 181,](<https://java.com/en/d
 
 Below details these changes, & overcoming this issue.
 
-
-
 <!--more-->
 
- 
 
-# The errors
+
+## The errors
 
 With the update to [Java 8 Update 181,](<https://java.com/en/download/faq/release_changes.xml>) we started to seeing entries like the following in the [Jamf Infrastructure Manager](<http://docs.jamf.com/infrastructure-manager/1.3.2/Jamf_Infrastructure_Manager_Overview.html>) logs:
-    
-    
+
+
     2018-10-03 14:54:32,364 INFO c.j.j.l.LpsTransferThread [JSS->LDAP for [/185.119.173.84:60020](25)] Closing connection because of SSL problem: Received fatal alert: certificate_unknown.
 
 And, the occasional stack trace:
-    
-    
+
+
     2018-10-03 11:22:28,266 INFO c.j.j.l.LpsTransferThread [JSS->LDAP for [/185.119.173.84:40084](719)] Transfer thread started
     2018-10-03 11:22:28,266 INFO c.j.j.l.LpsTransferThread [LDAP->JSS for [/185.119.173.84:40084](719)] Transfer thread started
     2018-10-03 11:22:28,266 ERROR c.j.j.l.LpsTransferThread [JSS->LDAP for [/185.119.173.84:40084](719)] Error occurred transferring bytes
@@ -63,7 +61,7 @@ And, the occasional stack trace:
     2018-10-03 11:22:28,266 INFO c.j.j.l.LpsTransferThread [LDAP->JSS for [/185.119.173.84:40084](719)] Input Socket (LDAP), end-of-stream
     2018-10-03 11:22:28,266 INFO c.j.j.l.LpsTransferThread [LDAP->JSS for [/185.119.173.84:40084](719)] Transfer thread stopped
 
-# What changed?
+## What changed?
 
 If you have a nose that the [Java 8 Update 181 release changes](<https://java.com/en/download/faq/release_changes.xml>), you'll see the below change:
 
@@ -75,20 +73,20 @@ We've not seen issues with the above with either direct LDAPS (on-prem or [Azure
 
 YMMV, however, as this could affect over LDAPS connections.
 
-# The fix
+## The fix
 
 Why, downgrade to Java 8u171 of course!!
 
 ಠ_ಠ
 
 Ok, ok, the real fix is pretty much listed above, we appended the following to [datajar.mobi](<https://datajar.co.uk/datajar-mobi/>) instances [JAVA_OPTS](<https://www.jamf.com/jamf-nation/articles/139/allocating-additional-memory-to-tomcat>):
-    
-    
+
+
     -Dcom.sun.jndi.ldap.object.disableEndpointIdentification=true
 
 The [JAVA_OPTS](<https://www.jamf.com/jamf-nation/articles/139/allocating-additional-memory-to-tomcat>), will differ here your installation. Best check your build documentation or with Jamf Support on this.
 
-# The PI
+## The PI
 
 Jamf do have a PI on this: PI-006168.
 

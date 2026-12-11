@@ -1,14 +1,14 @@
 ---
 layout: single
 title: "JNUC 2022: Patch Management Solutions Panel"
-date: 2022-12-10 17:19:25 
+date: 2022-12-10 17:19:25
 header:
   teaser: /assets/images/2022/12/Patch-Management-Solutions-Panel.001-1024x576.png
 categories:
-  - "Talks"
+- "Talks"
 tags:
-  - "JNUC2022"
-  - "Patch"
+- "JNUC2022"
+- "Patch"
 ---
 
 [![](/assets/images/2022/12/Patch-Management-Solutions-Panel.001-1024x576.png)](</assets/images/2022/12/Patch-Management-Solutions-Panel.001.png>)
@@ -21,11 +21,9 @@ Sadly, for the recording, I was a little unwell and the following day tested pos
 
 See below for a link to the panels video, as well as links to the [JNUC 2022](<https://www.jamf.com/events/jamf-nation-user-conference/2022/>) YouTube playlist.
 
-
-
 <!--more-->
 
- 
+
 
 ## The Video
 

@@ -1,14 +1,14 @@
 ---
 layout: single
 title: "How To Get The LocationGroupId For An Organisation Group For AirWatch API Calls"
-date: 2015-12-13 10:06:33 
+date: 2015-12-13 10:06:33
 header:
   teaser: /assets/images/2015/12/post_airwatch.jpg
 categories:
-  - "How to"
+- "How to"
 tags:
-  - "Airwatch"
-  - "API"
+- "Airwatch"
+- "API"
 ---
 
 ![post_airwatch](/assets/images/2015/12/post_airwatch.jpg)
@@ -17,13 +17,11 @@ I've recently been doing some work with AirWatch's REST API.
 
 One call required me to pass the LocationGroupId for an Organization Group, this is not readily available & the below are some methods that can be used to get the LocationGroupId for an Organization Group.
 
-
-
 <!--more-->
 
- 
 
-# LocationGroupId for an Organization Group?
+
+## LocationGroupId for an Organization Group?
 
 If you've been administering AirWatch for some time, you'll possibly remember that Organization Group's were once called Location Group's.
 
@@ -33,7 +31,7 @@ Within the AirWatch REST API documentation you'll find various mentions of the L
 
 ![Screenshot 2015-12-11 11.54.29](/assets/images/2015/12/Screenshot-2015-12-11-11.54.29.png)
 
-# Via the Console
+## Via the Console
 
 My first guess was to look within the console for this as Organization Group details can be found under "Groups & Settings" > "Groups" > "Organization Groups" > "Organization Group Details", as shown below.
 
@@ -46,11 +44,9 @@ After logging a ticket with AirWatch support they advised that there are 2 place
   1. Right click the "Organization Group Details" tab & copy the link. Paste that into something & you'll find the LocationGroupId at the end of the URL.
   2. Via the CSS. (!!), this is shown below with the Orange rectangle being where the LocationGroupId is shown.
 
-
-
 ![Screenshot 2015-12-11 13.57.41](/assets/images/2015/12/Screenshot-2015-12-11-13.57.41.png)
 
-# Via the API
+## Via the API
 
 So the above is what I was advised by AirWatch support as the location to find the LocationGroupId.
 

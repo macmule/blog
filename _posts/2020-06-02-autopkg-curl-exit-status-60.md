@@ -1,15 +1,15 @@
 ---
 layout: single
 title: "AutoPkg, curl & exit status 60"
-date: 2020-06-02 22:57:23 
+date: 2020-06-02 22:57:23
 header:
   teaser: /assets/images/2020/06/Screenshot-2020-06-02-22.04.13-1024x132.png
 categories:
-  - "Errors"
+- "Errors"
 tags:
-  - "AutoPKG"
-  - "Certficates"
-  - "curl"
+- "AutoPKG"
+- "Certficates"
+- "curl"
 ---
 
 ![](/assets/images/2020/06/Screenshot-2020-06-02-22.04.13-1024x132.png)
@@ -20,18 +20,16 @@ At [dataJAR](<https://datajar.co.uk/>) we only run our [AutoPkg](<https://github
 
 Below is some more details, as well as a proposed fix for at least the short term.
 
-
-
 <!--more-->
 
- 
+
 
 ## What happened?
 
 Well...
 
 > The AddTrust root CA expired May 30 2020 and now OpenSSL libraries used in tools like `curl` are struggling to recognise intermediate certs that are cross-signed to get around expiring root issues
-> 
+>
 > From [this blog post from Aaron Polley](<https://www.aarondavidpolley.com/addtrust-root-ca-expiry-and-macos/>)
 
 For more details on cross-signing please see [this blog post from Sectigo.](<https://support.sectigo.com/articles/Knowledge/Sectigo-AddTrust-External-CA-Root-Expiring-May-30-2020>)
@@ -45,9 +43,9 @@ Below is an example.
 ![](/assets/images/2020/06/Screenshot-2020-06-02-10.15.23-1024x697.png)
 
 But, if we try to curl that site:
-    
-    
-    curl https://fael-downloads-prod.focusrite.com  
+
+
+    curl https://fael-downloads-prod.focusrite.com
     curl: (60) SSL certificate problem: Invalid certificate chain
 
 As [Aaron Polley](<https://www.aarondavidpolley.com/addtrust-root-ca-expiry-and-macos/>) mentions, curl is using a different store for certificate trust than browser.
@@ -61,9 +59,9 @@ This was originally found [in this Stack Overflow post](<https://security.stacke
 I don't recommend running scripts on endpoints to curl to bash items & therefore do not recommend this across a fleet.
 
 But, details below:
-    
-    
-    sudo cp /etc/ssl/cert.pem /etc/ssl/cert.pem.orig  
+
+
+    sudo cp /etc/ssl/cert.pem /etc/ssl/cert.pem.orig
     sudo nano -c /etc/ssl/cert.pem
 
 Once in the file, look for the AddTrust AB cert & delete the entry, then save & exit.

@@ -1,13 +1,13 @@
 ---
 layout: single
 title: "Live at JNUC!"
-date: 2016-12-13 12:53:23 
+date: 2016-12-13 12:53:23
 header:
   teaser: /assets/images/2016/12/macadminsorg-podcast-icon-300dpi-300x300.png
 categories:
-  - "Talks"
+- "Talks"
 tags:
-  - "Podcast"
+- "Podcast"
 ---
 
 ![macadminsorg-podcast-icon-300dpi](/assets/images/2016/12/macadminsorg-podcast-icon-300dpi-300x300.png)
@@ -18,20 +18,18 @@ It was a fun experience, & I hope to return on a more structured episode one day
 
 Links to that episode can be found below, as well details on the [MacAdmins.org Podcast](<http://podcast.macadmins.org>).
 
-
-
 <!--more-->
 
- 
 
-# Link to the Episode
+
+## Link to the Episode
 
 [ Episode 13.5: Live at JNUC!](<http://podcast.macadmins.org/2016/11/08/episode-13-5-live-at-jnuc/>)
 
-# About the MacAdmins.org Podcast
+## About the MacAdmins.org Podcast
 
 [About](<http://podcast.macadmins.org/about-the-macadmins-org-podcast/>)
 
-# MacAdmins.org Podcast Site
+## MacAdmins.org Podcast Site
 
 <http://podcast.macadmins.org/>

@@ -5,10 +5,10 @@ date: 2015-11-12 22:40:50
 header:
   teaser: /assets/images/2015/11/AppStore-300x300.png
 categories:
-  - "Errors"
+- "Errors"
 tags:
-  - "certificates"
-  - "Mac App Store"
+- "certificates"
+- "Mac App Store"
 ---
 
 ![AppStore](/assets/images/2015/11/AppStore-300x300.png)
@@ -17,13 +17,9 @@ Early today people launching some Mac App Store purchased apps where greeted wit
 
 This has been pretty [widely reported](<http://www.macrumors.com/2015/11/12/mac-app-store-apps-damaged-expired-receipts-issue/>), & after reading a few other articles I started to panic. After which I wanted to try see how this would affect us Mac admins & if I could help detect affected apps.
 
-
-
 <!--more-->
 
-
-
-# Finding Affected Apps
+## Finding Affected Apps
 
 The below tweet brought the issue to many people's attention & gave me something I could use to try & detect affected apps:
 
@@ -32,7 +28,6 @@ The below tweet brought the issue to many people's attention & gave me something
 From which I've written the below Extension Attribute that will look for .apps within /Applications/, check to see if they have a Mac App Store receipt & then report back the expiration date of the App Store certificate (which is the first certificate returned from the command above):
 
 This will report back something like this:
-
 
     <result>/Applications/AppIcon.app : Nov 11 21:58:01 2015 GMT
      /Applications/Clear.app : Nov 11 21:58:01 2015 GMT
@@ -47,10 +42,9 @@ This will report back something like this:
      /Applications/iMovie.app : Nov 11 21:58:01 2015 GMT
     </result>
 
-# The Issue
+## The Issue
 
 The issue is that the "App Store Certificate" within some applications expired at:
-
 
     Nov 11 21:58:01 2015 GMT
 
@@ -68,9 +62,9 @@ Not all Mac App Store apps do, but those that are showing error messages like th
 
 It's interesting to note that of the Apple apps I've found to have an expired cert **NONE** have displayed errors like shown above, & so one can assume that in this instance Apple's all about the "do as we say, not as we do".
 
-# Fixing Affected Apps
+## Fixing Affected Apps
 
-## One by one
+### One by one
 
 Affected apps can be fixed as advised in the error messages shown above.
 
@@ -82,15 +76,13 @@ This may download a newer version of the app or download an updated receipt.
 
 After either, re-run the EA & the apps should report a new expiration date:
 
-
     Oct 23 19:09:31 2017 GMT
 
 Some people have advise that running the below command has worked for them, then launching the affected apps without having to sign in. I've personally not had much luck.
 
-
     killall -KILL storeaccountd
 
-## Turn it off & on again
+### Turn it off & on again
 
 It seems like another fix people are advising is restarting.
 
@@ -102,7 +94,7 @@ Those that are working post restart I'm presuming are using Network based valida
 
 Any apps that require re-download are probably using Local receipts & therefore requires re-downloading the app to get the new receipt.
 
-## Institutional Apple ID's
+### Institutional Apple ID's
 
 If you've used an "Institutional Apple ID" due to reasons such as those that I posted [here](<https://macmule.com/2014/01/23/vpp-2-0-a-question-of-morality/>), & if a restart doesn't resolve this sake then you'll need to get newer versions of the apps & redeploy.
 
@@ -112,16 +104,16 @@ Otherwise, your users will be prompted to sign in to the Mac App Store as your "
 
 [AutoPKGr](<https://github.com/lindegroup/autopkgr>) & the App Store recipes from [Nick McSpadden](<https://github.com/autopkg/nmcspadden-recipes/blob/master/AppStoreApp/AppStoreApp.pkg.recipe>) can greatly speed up the process of packaging the newer version(s) of those Apps & then uploading to your JSS to deploy.
 
-## Uninstalling
+### Uninstalling
 
 One other option, which might be applicable if the apps are not required anymore or you have moved to other deployment methods & can communicate affectively to those affected, that is a bit drastic is to uninstall the App Store apps as per [this guide.](<https://derflounder.wordpress.com/2014/08/17/uninstalling-app-store-apps-from-the-command-line/>)
 
 Any re-installation via the Mac App Store would then have a valid receipt.
 
-## Programatically?
+### Programatically?
 
 Sadly, I've not found a method to programatically update the receipts.
 
-# Thanks
+## Thanks
 
 Thanks to [@bmike](https://macadmins.enterprise.slack.com/team/U04RJLCCK), [@bruienne](https://macadmins.enterprise.slack.com/team/U06A19QQ4), [@ctdawe](https://macadmins.enterprise.slack.com/team/U0533G1MC), [@frogor](https://macadmins.enterprise.slack.com/team/U04QZ64HC) & @mario on the [macadmins.org Slack](<http://macadmins.org>) for helping test & figure the above.

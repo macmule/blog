@@ -1,14 +1,14 @@
 ---
 layout: single
 title: "JSS Database Utility: Change MySQL Settings greyed out"
-date: 2013-12-13 22:35:22 
+date: 2013-12-13 22:35:22
 header:
   teaser: /assets/images/2021/11/mysql-greyed-out.png
 categories:
-  - "Errors"
+- "Errors"
 tags:
-  - "jss database utility"
-  - "mysql"
+- "jss database utility"
+- "mysql"
 ---
 
 [![](/assets/images/2021/11/mysql-greyed-out.png)](</assets/images/2021/11/mysql-greyed-out.png>)
@@ -17,27 +17,24 @@ When creating test JSS instances,  I often stumble over this issue where the "Ch
 
 [](</assets/images/2013/12/mysql-greyed-out.png>)This often leads to me having to contact JAMF Support for a refresher. Well hopefully this post will remind me!
 
-
-
 <!--more-->
 
- 
 
-# What's the issue?
+
+## What's the issue?
 
 The issue is that there is no my.cnf file in /etc/.
 
-# What's the solution?
+## What's the solution?
 
 To resolve;
 
   1. Quit JSS Database Utility.
-  2. Run the following commands in Terminal: 
+  2. Run the following commands in Terminal:
 
 
-    
-    
-    sudo cp -r /usr/local/mysql/support-files/my-huge.cnf /private/etc/my.cnf  
+
+    sudo cp -r /usr/local/mysql/support-files/my-huge.cnf /private/etc/my.cnf
     sudo chown root /etc/my.cnf
 
 3\. Restart MySQL.

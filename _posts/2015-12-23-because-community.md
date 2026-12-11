@@ -1,11 +1,11 @@
 ---
 layout: single
 title: "Because Community"
-date: 2015-12-23 16:45:19 
+date: 2015-12-23 16:45:19
 header:
   teaser: /assets/images/2015/12/community.jpg
 categories:
-  - "Because"
+- "Because"
 ---
 
 ![community](/assets/images/2015/12/community.jpg)
@@ -16,13 +16,11 @@ Throughout, the Apple Admin community has been there. Either helping to make lig
 
 As such, it seemed a pertinent time to collate some various thoughts on why I blog, help out on JAMFNation, give talks & setup [London Apple Admins](<http://www.londonappleadmins.org.uk>).
 
-
-
 <!--more-->
 
- 
 
-# Education
+
+## Education
 
 The why's can't really be explained without some back story.
 
@@ -42,13 +40,13 @@ I had a 2 hour commute to college, the train would pass through London's financi
 
 Even at music college though, the technical side drew me in. Mic placement, sample rates, bit depth etc..
 
-# Employment
+## Employment
 
 I've worked since my teens, started with the obligatory paper round at about 13/14. I then moved to working in a local newsagents.
 
 Below is a rough rundown of some of the other jobs I have had up to my current role, this shows the journey from nerdy rock star wannabe to nerdy admin.
 
-### Security Guard/Bouncer
+#### Security Guard/Bouncer
 
 Whilst attending my music colleges I was a security guard/bouncer at a [Progressive Synagogue](<http://www.jewishgen.org/jcr-uk/London/wembley_lib/index.htm>). Which was amusing as at the time I was 6' 2" & about 14 stone!
 
@@ -56,13 +54,13 @@ The Synagogue would be hired by the local Asian community for events. I'd be the
 
 There were periods of downtime, which meant I could work on my college work on the iBook.
 
-### Brownsea Island
+#### Brownsea Island
 
 After finishing my music colleges, I became the barman at [Brownsea Castle](<https://en.wikipedia.org/wiki/Brownsea_Castle>).
 
 It was lovely living on an island, but I was the only member of staff on my shift pattern so after 6 weeks I came back home.
 
-### Studio Engineer
+#### Studio Engineer
 
 During my time on [Brownsea Island](<https://en.wikipedia.org/wiki/Brownsea_Island>) I was still writing music on the iBook & soon after returning home I became an engineer at a studio in [Camden.](<http://www.visitlondon.com/discover-london/london-areas/central/camden-town>)
 
@@ -70,35 +68,35 @@ That was an interesting time. But towards the end I spent more time fixing Macs 
 
 There are many stories but not many to commit to this blog!
 
-### The King Stag
+#### The King Stag
 
 Sadly, the music thing didn't work out & I then started working behind [at a local pub.](<http://www.thekingstag.com>)
 
 Working at the King Stag was great, many friends made & that was where I met my wife.
 
-### Care Home
+#### Care Home
 
 After a time I then took a role at a [local care home](<http://www.barchester.com/home/bushey-house-beaumont-care-home>), working out of the kitchens as a sort of waiter.
 
 I was there for a few months before a friends brother whom was in recruitment got me a role working in a local [outsourced call centre](<http://www.sitel.com>). The role was dialup support for some UK ISP's, (virgin.net & ntl freedom).
 
-### Call Centre
+#### Call Centre
 
 It was there that my Mac experience started to show, & towards the end of my time there I was given all the Mac calls. Even from the company that had outsourced the work.
 
-### Renault
+#### Renault
 
 My next role was another step into IT, this time working for [Renault](<https://www.renault.co.uk>), providing support for dealers & mechanics via the renault.net Single Access Portal that required a certificate installed in NetScape Navigator. As the diagnostic machines were running OS9, I also had some more exposure to supporting Macs.
 
-### Motor Bike Accident
+#### Motor Bike Accident
 
 Then in 2004, I had a motorbike accident on the way to work. This lead to 4 weeks in hospital, & over the next 5 years I would have various operations, leading to around 3 of those 5 years being on crutches. These operations were in an attempt to resolve the foot drop from the [common peroneal nerve palsy](<https://en.wikipedia.org/wiki/Zenker%27s_paralysis>) inflicted during the accident.
 
-### Local Reseller
+#### Local Reseller
 
 It was about a year after the accident before I could work again, & I started to help out at a local reseller. During which time I passed the exam for "10.4 Help Desk Specialist"
 
-### Tower Hamlets Council
+#### Tower Hamlets Council
 
 Once able, I started looking for IT & Mac jobs within London & managed to get a role working as a contractor for [Tower Hamlets Council](<http://www.towerhamlets.gov.uk/Home.aspx>).
 
@@ -114,13 +112,13 @@ As a contractor I was able to work from home whilst recovering from an operation
 
 However, it was the "Magic Triangle" that lead me to the Apple Admin community, & at this time it was both the [MacEnterprise Mailing List](<http://www.macenterprise.org/mailing-list>) & [AFP548.com](<https://www.afp548.com>).
 
-### Contractor Roles
+#### Contractor Roles
 
 After [Tower Hamlets Council](<http://www.towerhamlets.gov.uk/Home.aspx>), I took on various contract roles that greatly expanded my Mac knowledge.
 
 This included a brief stint working for a London Apple reseller & service provider, [Colyer](<http://www.colyer.co.uk>). It was there that I found out that I'm terrible at hardware repairs & a little about the Casper Suite.
 
-### Grey London
+#### Grey London
 
 6 years in & I finally take a permanent role. [Grey London](<http://www.grey.co.uk>) was based up the road from Colyer. This was my 1st hands-on exposure to the [Casper Suite](<http://www.jamfsoftware.com/products/casper-suite/>).
 
@@ -134,7 +132,7 @@ I attained a [CCA](<http://www.jamfsoftware.com/training/certified-casper-admini
 
 It was also my exposure to the JAMFNation Mailing List that urged me to start this blog.
 
-### Pentland
+#### Pentland
 
 In March 2016 I'll have been at Pentland for 5 years. It's been a great experience, with [10.7-10.10 ACTC certifications](<http://training.apple.com/certification/osxyosemite>) passed, [AirWatch Mobile Associate](<http://www.air-watch.com/services/training/>) & [Casper Certified Expert](<http://www.jamfsoftware.com/training/certified-casper-expert-cce/>).
 
@@ -142,11 +140,11 @@ Pentland have been supportive in this blog, the tools i've released, the talks I
 
 Whilst at Pentland I also received JAMFNation Deanships for the past 3 years, joined [##osx-server IRC](<http://webchat.freenode.net/?channels=#%23osx-server>) & the [MacAdmins.org Slack](<http://macadmins.org>) as well as becoming an admin for both.
 
-# Community Resources
+## Community Resources
 
 So, the above shows my employment history & touches on some of the community resources used. These are many of the things that I still used today.
 
-### AFP548.com
+#### AFP548.com
 
 Frantic Googling when at [Tower Hamlets Council](<http://www.towerhamlets.gov.uk/Home.aspx>) lead me to stumble across [AFP548.com](<https://www.afp548.com>).
 
@@ -158,13 +156,13 @@ The help & advice I received from people like "mactroll" or "macshome" was inval
 
 Incidentally, visiting [AFP548.com](<https://www.afp548.com>) through the [internet way back machine](<https://archive.org/web/>) & scanning some articles & posts, has been really illuminating. There's a heap more names & contributors than I remembered, & am now fortunate enough to say I've hung out with.
 
-### MacEnterprise
+#### MacEnterprise
 
 Often the roles above would be myself as the sole Mac guy, the [MacEnterprise Mailing List](<http://www.macenterprise.org/mailing-list>) was another great introduction to the community.
 
 Even now you'll see a few "you're not alone" posts.
 
-### JAMFNation
+#### JAMFNation
 
 Whilst the above really helped me to gather concepts & ideas, the JAMFNation Mailing List is really where I learnt a massive amount.
 
@@ -182,7 +180,7 @@ It soon became apparent that I needed to blog the stuff I was doing, for those v
 
 As a Casper admin, I've found the more focused discussions on how to approach things within the suite to be massively helpful.
 
-### IRC
+#### IRC
 
 Internet chat is not something I've really done, I might have had an [MSN Messenger account](<https://en.wikipedia.org/wiki/Windows_Live_Messenger>) at some point, but as all the people I hang out with generally are not IT people at all.. It wasn't something I got into.
 
@@ -192,7 +190,7 @@ IRC was a massive help when building [AutoCasperNBI](<https://macmule.com/projec
 
 Any group based internet chat can seem a bit like having a conversation in a crowded bar at times. However, give yourself some time & you'll get into the flow.
 
-### Slack
+#### Slack
 
 The [MacAdmins.org Slack](<http://macadmins.org>) started around May of this year. Since then some 2825 people have signed up for it.
 
@@ -208,11 +206,11 @@ For instance, Munki question? ask in #munki. JAMF question? Ask in #jamfnation.
 
 Another great thing about IRC & Slack is the more social side of things. There is something about group based internet chat that is less serious. Leading to banter between collaborative bursts, the humour can really come through.
 
-### Blogs
+#### Blogs
 
 There are so very many excellent blogs out there that will really aid you, Googling should lead you to them. But if you're on Slack i'd urge you to also join the #blog-feed channel & add your own blog if you have one.
 
-### Conferences & Meetups
+#### Conferences & Meetups
 
 [JNUC2013 was my first conference](<https://macmule.com/2013/11/24/because-macmule/>) & also the first time I flew solo.
 
@@ -228,13 +226,13 @@ The only regret with this is that I didn't attending conferences or meet ups soo
 
 If there's not a meet up local to you, set one up! They can be anything as long as you have a more than one person attending. A conversation over food, a few drinks or even the whole streamed event. It matters not.
 
-# Other Thoughts
+## Other Thoughts
 
 So the above is my journey, & hopefully something you can draw some parallels with.
 
 However, I've also some other things I'd also like to address.
 
-### Collaboration
+#### Collaboration
 
 The collaborative spirit of the Apple Admin Community should hopefully have come through some with my experiences above, but I'm not alone in experiencing this.
 
@@ -254,7 +252,7 @@ Around some 20 or so thirsty admins & 80 minutes later, the tab was gone. :)
 
 The collaborative nature of this community really is a phenomenon.
 
-### Family
+#### Family
 
 The community is really like a family. All sorts of people involved, with differing personalities & views.
 
@@ -264,7 +262,7 @@ Debate is fine, but at some point drop it. Or at least agree to not see eye to e
 
 No one is being paid to assist you, it's all done out of their own generous spirit. So please be mindful, & listen.
 
-### Experience
+#### Experience
 
 Likewise, there is also going to be someone with more experience than you & others with less. Don't be afraid to put ideas forward.
 
@@ -272,7 +270,7 @@ Not many people will slap your ideas down for being RONG without at least follow
 
 So don't be fearful.
 
-### Celebrity
+#### Celebrity
 
 This is an oddity that I've recently come across, At some events people have been worried about approaching me because of my perceived celebrity.
 
@@ -282,11 +280,11 @@ I hope the above story of how I found myself here helps to dispel any myths, & t
 
 If someone has helped you out somewhere down the line, let them know! Reach out via Slack, Twitter, their blog etc.. if you get to meet them in person maybe thank them, shake their hand or buy them a pint? (Or in Rich Trouton's case a diet coke).
 
-# Me
+## Me
 
 To wrap up, I've put down some more of my experiences & thoughts down as well as answered some questions I get asked quite a bit.
 
-### 2015
+#### 2015
 
 2015 was a hard year for me personally. My various breakages & the passing of my Grandad took it's toll.
 
@@ -306,7 +304,7 @@ Incidentally, I tried to repay those whom helped me through 2015 in my own fashi
 
 ![IMG_8943](/assets/images/2015/12/IMG_8943.jpg)
 
-### Why do I blog?
+#### Why do I blog?
 
 In truth, I take as much from the community if not more than what I put out there.
 
@@ -316,27 +314,27 @@ So it seems only reasonable to give back, especially with all of the support fro
 
 It's great to see so many people reading the blog, it's also somewhat unnerving. I guess i'm doing something right & people have found value in my ramblings (despite numerous grammatical & spelling errors!).
 
-### How do you have time?
+#### How do you have time?
 
 I'm sure that the time I've invested in this blog has been repaid many times over from the things I've drawn from the community.
 
 Also, an understanding partner helps!
 
-### Do you make any money from the blog or projects?
+#### Do you make any money from the blog or projects?
 
 Nope. However, I've toyed with the idea of ads to finance the small cost for hosting a blog etc.
 
-### Do you take donations?
+#### Do you take donations?
 
 Nope. But find me in person & I'll take a drink & a chat :)
 
-### How can you present?
+#### How can you present?
 
 As I went to music college, the idea of standing in front of a crowd of people does not worry me.
 
 When giving a talk, it's more akin to playing in a covers band. People have an idea of what the talk might be about, & most will be there to learn.
 
-### Why be so involved in the community with being a Slack Admin & setting up London Apple Admins?
+#### Why be so involved in the community with being a Slack Admin & setting up London Apple Admins?
 
 Truth is, i'd be on Slack anyways & as I'm UK based it's handy as i'll be on at a differing time to most of the other admins.
 
@@ -348,7 +346,7 @@ Again, I learn a lot from others & really enjoy giving people the opportunity to
 
 Hopefully, this can lead them to speaking at a conference somewhere.
 
-### 2016
+#### 2016
 
 Lastly, what does 2016 hold?
 

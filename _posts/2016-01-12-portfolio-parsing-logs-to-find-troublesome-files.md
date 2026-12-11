@@ -1,14 +1,14 @@
 ---
 layout: single
 title: "Portfolio, Parsing Logs To Find Troublesome Files"
-date: 2016-01-12 16:49:23 
+date: 2016-01-12 16:49:23
 header:
   teaser: /assets/images/2015/04/Portfolio-Admin-300x300.jpg
 categories:
-  - "How to"
+- "How to"
 tags:
-  - "Portfolio"
-  - "Python"
+- "Portfolio"
+- "Python"
 ---
 
 ![Portfolio Admin](/assets/images/2015/04/Portfolio-Admin-300x300.jpg)
@@ -21,19 +21,17 @@ I've recently deep dived into Portfolio, & found some files that cause issues & 
 
 Below is the how I'm parsing the logs.
 
-
-
 <!--more-->
 
- 
 
-# Log Files
+
+## Log Files
 
 On OS X , Portfolio stores it's logs in /Applications/Extensis/Portfolio Server/logs/, however this location can be set within Portfolio Administration under "Global Settings" > "Logging Configuration".
 
 The full list of logs can be found below:
-    
-    
+
+
     admin_server_access.log
     admin_server.log
     boot.log
@@ -50,16 +48,16 @@ The full list of logs can be found below:
     usage.log
 
 The two main logs files that hold the information  we need are:
-    
-    
+
+
     media-delegate.log
     server.log
 
-## media-delegate.log
+### media-delegate.log
 
 Within media-delegate.log you'll see entries like the below for any files that Portfolio has had an issue processing:
-    
-    
+
+
     2016-01-11 04:43:28,896 [] ERROR [extensis.portfolio.mediaprocessor.BaseClassServlet] invalid json
      org.json.JSONException: A JSONArray text must start with '[' at character 1 of Error: File format error - /Volumes/Archive2/autumn research/new research/b110.gif
      [{
@@ -99,15 +97,15 @@ Within media-delegate.log you'll see entries like the below for any files that P
 You'll see multiple entries with similar for the same file whilst Portfolio tries & tries again to generate a preview for the file.
 
 The bit we need is:
-    
-    
+
+
     "SourceFile": "/Volumes/Archive2/autumn research/new research/b110.gif"
 
 And from that, just the path to the file itself.
 
 Some other entries might look like:
-    
-    
+
+
     2016-01-11 07:31:37,617 [] ERROR [extensis.portfolio.mediaprocessor.BaseClassServlet] No workfile produced from /Volumes/Archive2/A8 Q3 CL 000 HOVER.eps. Ghostscript output: Error: /configurationerror in --setpagedevice--
     Additional information: [/PageSize [0 0]]
     Operand stack:
@@ -120,14 +118,13 @@ Some other entries might look like:
     GPL Ghostscript 9.06: Unrecoverable error, exit code 1
 
 Again from that all we want is the path from the below:
-    
-    
+
+
     2016-01-11 07:31:37,617 [] ERROR [extensis.portfolio.mediaprocessor.BaseClassServlet] No workfile produced from /Volumes/Archive2/A8 Q3 CL 000 HOVER.eps. Ghostscript output: Error: /configurationerror in --setpagedevice--
 
 This log seems to pick up files that might be corrupted or damaged as well as some that are in a format that Portfolio cannot generate a preview from.
 
-Some example errors received from opening some files found via the above are shown below:  
-
+Some example errors received from opening some files found via the above are shown below:
 
 ![Screen Shot 2016-01-11 at 3.09.36 PM](/assets/images/2016/01/Screen-Shot-2016-01-11-at-3.09.36-PM.png)
 
@@ -137,11 +134,11 @@ Some example errors received from opening some files found via the above are sho
 
 ![Screen Shot 2016-01-10 at 11.36.03 AM](/assets/images/2016/01/Screen-Shot-2016-01-10-at-11.36.03-AM.png)
 
-## server.log
+### server.log
 
 Within server.log, we find entries for troublesome files like the below. The files seem to be in a "bad format" that causes Portfolio to struggle generating previews.
-    
-    
+
+
     2016-01-11 23:59:53,126 ERROR [extensis.portfolio] (Asset Processor 7) error processing file ::SERVER:Archive2:clan crest.eps: java.io.IOException: Server returned HTTP response code: 500 for URL: http://localhost:40372/portfolio-media-processor/MediaProcessor/
      at sun.net.www.protocol.http.HttpURLConnection.getInputStream(HttpURLConnection.java:1626) [rt.jar:1.7.0_71]
      at extensis.portfolio.server.mediaprocessing.MediaProcessor$FileProcessor.handleInput(MediaProcessor.java:603) [portfolio-classes.jar:]
@@ -160,8 +157,8 @@ Within server.log, we find entries for troublesome files like the below. The fil
      at java.lang.Thread.run(Thread.java:745) [rt.jar:1.7.0_71]
 
 Where the bit we're interesting in is:
-    
-    
+
+
     error processing file ::SERVER:Archive2:clan crest.eps:
 
 I've seen this will files in legacy formats (such as [.art files](<https://en.wikipedia.org/wiki/ART_image_file_format>)) as well as EPS files that are not PDF compatible (that option is shown below).
@@ -176,22 +173,20 @@ As mentioned, EPS files seem to be a big issue. On opening some of these i've ha
 
 ![Screen Shot 2016-01-11 at 2.00.55 PM](/assets/images/2016/01/Screen-Shot-2016-01-11-at-2.00.55-PM.png)
 
-## More parsing
+### More parsing
 
 More parsing can be done as Portfolio leverages several open source technologies under such as:
 
-  * [FFMpeg](<https://www.ffmpeg.org>)
-  * [GhostScript](<http://www.ghostscript.com>)
-  * [Image-Magick](<http://www.imagemagick.org/script/index.php>)
-  * [mudraw](<http://mupdf.com/doc/browse/source/tools/mudraw.c>)
-
-
+- [FFMpeg](<https://www.ffmpeg.org>)
+- [GhostScript](<http://www.ghostscript.com>)
+- [Image-Magick](<http://www.imagemagick.org/script/index.php>)
+- [mudraw](<http://mupdf.com/doc/browse/source/tools/mudraw.c>)
 
 Amongst others.
 
 Each outputs a differing error to the logs, & so you might want to change what is parsed depending on your needs.
 
-# The Script(s)
+## The Script(s)
 
 I have 2 versions of the Python scripts I'm using to parse the logs.
 
@@ -207,15 +202,15 @@ If any entries based on the above criteria are found in either script, they are 
 
 You'll need to set the values of the variables found in the "# Variables to set manually" section yourself.
 
-## Output
+### Output
 
 The scripts will write to their log file with every run, with each run overwriting it's contents.
 
 If any files found or the log files are missing, they will then email. The email will have a subject like the 1st line & content like the following.
-    
-    
+
+
     Today Bad Files.py: 6 Bad files & 5 Corrupt files found
-     
+
     ----- 6 Bad Format Files ------
     SERVER:Archive2:artwork:chav bodies.art:
     SERVER:Archive2:artwork:lines.art:
@@ -223,7 +218,7 @@ If any files found or the log files are missing, they will then email. The email
     SERVER:Archive2:artwork:mother trucker.art:
     SERVER:Archive2:artwork:pink drawing.art:
     SERVER:Archive2:scan in girls:illustration1.art:
-     
+
     ----- 5 Corrupt Files -----
     "/Volumes/Archive1/Portfolio/image ref/3752674533_3063245233_b-1.jpg"
     "/Volumes/Archive1/Portfolio/image ref/3752674533_3063245233_b.jpg"
@@ -231,10 +226,10 @@ If any files found or the log files are missing, they will then email. The email
     "/Volumes/Archive1/Portfolio/image ref/3752677315_64bdf53fd7_b.jpg"
     "/Volumes/Archive1/Portfolio/image ref/3768850119_33bfb67d2b_b.jpg"
 
-## Today
+### Today
 
 This script can be found [here](<https://github.com/macmule/Portfolio/blob/master/Today-Bad-Files.py>) or below:
 
-## Yesterday
+### Yesterday
 
 This script can be found [here](<https://github.com/macmule/Portfolio/blob/master/Yesterday-Bad-Files.py>) or below:

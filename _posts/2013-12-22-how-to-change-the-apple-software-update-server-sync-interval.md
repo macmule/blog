@@ -1,17 +1,17 @@
 ---
 layout: single
 title: "How To Change The Apple Software Update Server Sync Interval"
-date: 2013-12-22 22:54:50 
+date: 2013-12-22 22:54:50
 header:
   teaser: /assets/images/2015/11/SoftwareUpdate.png
 categories:
-  - "How to"
+- "How to"
 tags:
-  - "10.8"
-  - "10.9"
-  - "OSX Server"
-  - "Scripting"
-  - "Software Update"
+- "10.8"
+- "10.9"
+- "OSX Server"
+- "Scripting"
+- "Software Update"
 ---
 
 [![](/assets/images/2015/11/SoftwareUpdate.png)](</assets/images/2015/11/SoftwareUpdate.png>)
@@ -20,11 +20,9 @@ By default Apple Software Update Server's (READ: ASUS) sync daily with Apple at 
 
 But this can be changed, & the below script can be ran to change the interval. You can change either the time of day the sync runs or change it to once a week.
 
-
-
 <!--more-->
 
- 
+
 
 ## The Script
 

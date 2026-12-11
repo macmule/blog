@@ -1,13 +1,13 @@
 ---
 layout: single
 title: "JNUC2022 : On Bootstrap Tokens, Secure Tokens, and Volume Ownership"
-date: 2022-12-11 17:20:12 
+date: 2022-12-11 17:20:12
 header:
   teaser: /assets/images/2022/12/JNUC2022-On-Bootstrap-Tokens-Secure-Tokens-and-Volume-Ownership.001-1024x576.png
 categories:
-  - "Talks"
+- "Talks"
 tags:
-  - "JNUC2022"
+- "JNUC2022"
 ---
 
 [![](/assets/images/2022/12/JNUC2022-On-Bootstrap-Tokens-Secure-Tokens-and-Volume-Ownership.001-1024x576.png)](</assets/images/2022/12/JNUC2022-On-Bootstrap-Tokens-Secure-Tokens-and-Volume-Ownership.001.png>)
@@ -20,11 +20,9 @@ One difference between this and the [panel](<https://macmule.com/2022/12/10/jnuc
 
 See below for a link to the video, the GitHub repo with all of the links and lastly a link to the [JNUC2022](<https://www.jamf.com/events/jamf-nation-user-conference/2022/>) playlist.
 
-
-
 <!--more-->
 
- 
+
 
 ## The Video
 

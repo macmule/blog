@@ -1,13 +1,13 @@
 ---
 layout: single
 title: "Apple @ Work podcast"
-date: 2020-09-29 21:02:54 
+date: 2020-09-29 21:02:54
 header:
   teaser: /assets/images/2020/09/Apple-at-Work-1024x512.png
 categories:
-  - "Talks"
+- "Talks"
 tags:
-  - "Podcast"
+- "Podcast"
 ---
 
 ![](/assets/images/2020/09/Apple-at-Work-1024x512.png)

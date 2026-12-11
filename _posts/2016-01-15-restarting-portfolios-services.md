@@ -1,14 +1,14 @@
 ---
 layout: single
 title: "Restarting Portfolio's Services"
-date: 2016-01-15 22:43:59 
+date: 2016-01-15 22:43:59
 header:
   teaser: /assets/images/2015/04/Portfolio-Admin-300x300.jpg
 categories:
-  - "How to"
+- "How to"
 tags:
-  - "bash"
-  - "Portfolio"
+- "bash"
+- "Portfolio"
 ---
 
 ![Portfolio Admin](/assets/images/2015/04/Portfolio-Admin-300x300.jpg)
@@ -21,13 +21,11 @@ Portfolio then spawns more & more processes for the next files it finds until th
 
 To maintain the hosts uptime, we're using the below script to restart the services daily.
 
-
-
 <!--more-->
 
- 
 
-# Example
+
+## Example
 
 ![Screen Shot 2016-01-08 at 9.16.08 PM](/assets/images/2016/01/Screen-Shot-2016-01-08-at-9.16.08-PM.png)
 
@@ -35,13 +33,13 @@ Our Portfolio server is hosted on a Mac Pro (Late 2013) 6-Core Intel Xeon E5 wit
 
 By correcting troublesome files, the overhead is reduced post restarting the services as Portfolio as it doesn't trip up over the files again. But once it encounters more troublesome files, the usage soars like the above.
 
-# Portfolio Administration
+## Portfolio Administration
 
 ![Screenshot 2016-01-15 22.27.57](/assets/images/2016/01/Screenshot-2016-01-15-22.27.57.png)
 
 Sadly, whilst Portfolio has a restart option within the Portfolio Administration web page. It will not clear all the services spawned by Portfolios processes.
 
-# The Script
+## The Script
 
 So, with the above in mind & not being able to restart the whole server in hours I wrote the below script.
 
@@ -49,8 +47,8 @@ As there are a few LaunchDaemons & spawned processes, I've found the sleep comma
 
 For info, we run the restart script at 1am daily.
 
-## Restart Portfolio
+### Restart Portfolio
 
-## Stop Portfolio
+### Stop Portfolio
 
-## Start Portfolio
+### Start Portfolio

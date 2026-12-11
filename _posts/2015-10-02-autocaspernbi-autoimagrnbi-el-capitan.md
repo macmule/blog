@@ -1,17 +1,17 @@
 ---
 layout: single
 title: "AutoCasperNBI, AutoImagrNBI & El Capitan"
-date: 2015-10-02 08:30:15 
+date: 2015-10-02 08:30:15
 header:
   teaser: /assets/images/2015/10/The-Captain.png
 categories:
-  - "Musing"
+- "Musing"
 tags:
-  - "10.11"
-  - "AutoCasperNBI"
-  - "AutoImagrNBI"
-  - "csrutil"
-  - "sip"
+- "10.11"
+- "AutoCasperNBI"
+- "AutoImagrNBI"
+- "csrutil"
+- "sip"
 ---
 
 **Update 25/10/15:** The post has been updated with my findings & explains the additions in AutoCasperNBI & AutoImagrNBI where applicable.
@@ -26,13 +26,13 @@ Now, don't fret, these changes are not insurmountable. They just mean that neith
 
 This should be fine as there's no urgency for 10.11 NBIs as, at the time of writing, all current Macs can boot to 10.10.
 
-# AutoImagrNBI
+## AutoImagrNBI
 
 As [AutoImagrNBI](<https://macmule.com/projects/autoimagrnbi/>) is based off of AutoCasperNBI I have been [making some changes to AutoCasperNBI for 10.11](<https://github.com/macmule/AutoCasperNBI/milestones/1.3>) that will make their way to [AutoImagrNBI](<https://macmule.com/projects/autoimagrnbi/>) in the next release.
 
 Also, in the below where I mention [AutoCasperNBI](<https://macmule.com/projects/autocaspernbi/>) in the below, that can largely be interchanged with [AutoImagrNBI](<https://macmule.com/projects/autoimagrnbi/>)
 
-# System Integrity Protection (SIP)
+## System Integrity Protection (SIP)
 
 You're going to hear ALOT about SIP & [csrutil](<https://macmule.com/2015/09/21/faffing-about-with-csrutil/>).
 
@@ -48,13 +48,13 @@ BUT, I've seen the same with NBI's created with Apple's System Image Utility.
 
 This issue is [here](<https://github.com/macmule/AutoCasperNBI/issues/63>), tbh this may not be resolvable in a scalable or not hacky way. So this may not be resolved.
 
-## Update
+### Update
 
 As mentioned above, even NBI's created with Apple's System Image Utility have SIP enabled & adding the automator action "Bless NetBoot Server" does not add the NetBoot servers to the whitelist due to SIP being enabled.
 
 It therefore appears that that action only works in an Install or Recovery environment, I have logged a bug (23251163) to ask for better clarification within the Automator action on this limitation.
 
-# PlatformSupport.plist & NBImageInfo.plist
+## PlatformSupport.plist & NBImageInfo.plist
 
 This is actually the bigger release stopping issue.
 
@@ -72,7 +72,7 @@ I'm thinking about something along the lines of [AutoDMG's Update Profiles](<htt
 
 That's a fair amount of change however & whilst I have logged a bug with Apple about this new behaviour, (22677569). It was closed as a dupe of 22799473, so potentially this behaviour is incorrect.
 
-## Update
+### Update
 
 10.11's PlatformSupport.plist found at: /System/Library/CoreServices/PlatformSupport.plist only contains "SupportedBoardIDs" & not the "SupportedModelProperties" needed to model filter on NetBoot servers such as BSDPy.
 
@@ -94,13 +94,13 @@ If the build specific NBImageInfo.plist is found, it will be downloaded to the a
 
 Many thanks for msardes & foigus on the macadmins.org Slack for their help with the above.
 
-## Update to the Update
+### Update to the Update
 
 With 10.11.2 Apple have added the “SupportedModelProperties” array missing from the PlatformSupport.plist on 10.11-10.11.1.
 
 So I've made appropriate changes to AutoCasperNBI & soon AutoImagrNBI.
 
-# ~~Want to Help?~~
+## ~~Want to Help?~~
 
 ~~PULL REQUESTS ACCEPTED!!~~
 

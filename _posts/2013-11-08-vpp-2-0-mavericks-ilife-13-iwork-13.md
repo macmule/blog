@@ -1,11 +1,11 @@
 ---
 layout: single
 title: "VPP 2.0, Mavericks, iLife '13 &amp; iWork '13"
-date: 2013-11-08 22:10:55 
+date: 2013-11-08 22:10:55
 header:
   teaser: /assets/images/2021/11/vpp-128x128_2x.png
 categories:
-  - "Musing"
+- "Musing"
 ---
 
 [![](/assets/images/2021/11/vpp-128x128_2x.png)](</assets/images/2021/11/vpp-128x128_2x.png>)
@@ -16,15 +16,13 @@ This came as a shock, but a good one. Next thing was figuring out the licensing.
 
 Below is how we overcame this shock.
 
-
-
 <!--more-->
 
- 
+
 
 Well whilst Mavericks is free we are still bound by the license agreement which states:
-    
-    
+
+
     Mac App Store License:
     (ii) If you are a commercial enterprise or educational institution, to download, install, use and run one (1) copy of the Apple Software for use either: (a) by a single individual on each of the Mac Computer(s) that you own or control, or (b) by multiple individuals on a single shared Mac Computer that you own or control. For example, a single employee may use the Apple Software on both the employee’s desktop Mac Computer and laptop Mac Computer, or multiple students may serially use the Apple Software on a single Mac Computer
     located at a resource center or library;
@@ -34,7 +32,7 @@ Therefore no volume license agreement for Mavericks yet.
 What about the iLife '13 & iWork '13 suites?
 
 > Apple recently announced that iPhoto, iMovie, Keynote, Pages, and Numbers will be free on the App Store for qualifying iOS 7 compatible devices activated as of September 1, 2013.
-> 
+>
 > Business and Education customers that purchase qualifying devices will have the option to request an equivalent number of licenses be placed into their Volume Purchase Program account. More details about how to make this request will be provided later this Fall.
 
 Well since we received the information VPP 2.0 was released on 04/11/13 with more details [here.](<http://www.apple.com/business/vpp/>)

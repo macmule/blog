@@ -1,15 +1,15 @@
 ---
 layout: single
 title: "dataJAR Tech Series: What’s new with Ventura for Mac admins"
-date: 2023-05-18 14:47:00 
+date: 2023-05-18 14:47:00
 header:
   teaser: /assets/images/2023/05/Screenshot-2023-05-18-at-14.39.17-1024x583.png
 categories:
-  - "Talks"
+- "Talks"
 tags:
-  - "dataJAR"
-  - "Tech Series"
-  - "Ventura"
+- "dataJAR"
+- "Tech Series"
+- "Ventura"
 ---
 
 ![](/assets/images/2023/05/Screenshot-2023-05-18-at-14.39.17-1024x583.png)

@@ -5,10 +5,10 @@ date: 2022-01-29 22:33:21
 header:
   teaser: /assets/images/2022/01/Screenshot-2022-01-29-at-17.28.25-1024x423.png
 categories:
-  - "Info"
+- "Info"
 tags:
-  - "macOS Monterey"
-  - "python2"
+- "macOS Monterey"
+- "python2"
 ---
 
 [![](/assets/images/2022/01/Screenshot-2022-01-29-at-17.28.25-1024x423.png)](</assets/images/2022/01/Screenshot-2022-01-29-at-17.28.25.png>)
@@ -25,19 +25,15 @@ This has a number of ramifications, and is really a very large change to drop in
 
 See below for more details on this, and how it will likely affect every Mac Admin.
 
-
-
 <!--more-->
 
-
-
-# Why is this happening?
+## Why is this happening?
 
 The /usr/bin/python binary is Python 2, which was [sunset 2020-01-01](<https://www.python.org/doc/sunset-python-2/>).
 
 So, from a security standpoint this change makes sense but removal in a point release of macOS is going to be painful.
 
-# Well, we were warned!
+## Well, we were warned!
 
 True, there have been prior warnings.
 
@@ -53,7 +49,7 @@ So yes, we have been warned. The surprise is more this change is coming in a poi
 
 And, this change might surprise those whom have [suppressed the deprecation prompts](<https://grahamrpugh.com/2021/10/25/monterey-disable-python-2-deprecation-warnings.html>) on Monterey too.
 
-# So, we can just run Python 3 as Apple recommend, right?
+## So, we can just run Python 3 as Apple recommend, right?
 
 Nope! And for a few reasons.
 
@@ -73,54 +69,51 @@ Python 3 includes several changes which mean that [backwards compatibility with 
 
 These changes are in part why Python 2 is still being used, despite Python 3 [having been released on December 3, 2008.](<https://en.wikipedia.org/wiki/History_of_Python#Version_3>)
 
-# What about #!/usr/bin/env python?
+## What about #!/usr/bin/env python?
 
 When things are calling #!/usr/bin/env python, they are telling the OS to traverse the directories shown in $PATH for a file named "python" and to then use that.
 
 So, these will fail as they will likely not be able find a file or if they do find a file, it could be Python 3.
 
-# And, python -c?
+## And, python -c?
 
 This is the same as calling #!/usr/bin/env python, and as such as the same caveats.
 
-# What errors will we see?
+## What errors will we see?
 
 It really depends on how the Python 2 was being invoked, but directly you'll likely see something like:
-
 
     /usr/bin/python: bad interpreter: No such file or directory
 
 Ands maybe:
 
-
     /usr/bin/python: command not found
 
-# So, now what?
+## So, now what?
 
 Well, depends on what systems you're using. But to generalise, you'll want to check all your scripts and packages for occurrences of python -c , /usr/bin/python or /usr/bin/env python.
 
 Below is some more specific guidance:
 
-## Jamf Pro
+### Jamf Pro
 
 [I'd once again recommend running Jamf Migrator ](<https://macmule.com/2021/10/25/macos-monterey-prompt-needs-to-be-updated/#Is_there_anything_that_can_help_us_to_track_down_Python_2_triggering_items_in_Jamf_Pro>)against your Jamf Pro instance to download any scripts and Extension Attributes to check.
 
-## Munki
+### Munki
 
 Download the ["all"](<https://github.com/munki/munki/wiki/Using-Munki-Catalogs#catalog-naming>) catalog (or each catalog separately), and check.
 
-## AutoPkg
+### AutoPkg
 
 Check your recipes and overrides for occurrences to /usr/bin/python or /usr/bin/env python.
 
-## General guidance:
+### General guidance
 
 Armin Briegel, aka [scriptingosx](<https://scriptingosx.com>), has a great script called [pkgcheck](<https://github.com/scriptingosx/pkgcheck>) which can traverse a directory looking for packages (of various formats, and even packages in DMG's) and will advise if a packages preinstall or postinstall starts with a shebang of #!/usr/bin/python (amongst many other things).
 
 So, [pkgcheck](<https://github.com/scriptingosx/pkgcheck>) is well worth running against your Munki Repo or Jamf Distribution Point (if you have a JCDS, you'll need to replicate locally first).
 
 Below is the output for Microsoft Teams 1.00.434557:
-
 
     MSTeams-1.4.00.34557-434557
     /Volumes/distribution/pkgs/Applications/Microsoft/MicrosoftTeams/MSTeams-1.4.00.34557-434557.pkg
@@ -129,7 +122,6 @@ Below is the output for Microsoft Teams 1.00.434557:
     Type:           Flat Distribution PKG
     Version:        1.00.434557
     Contains 1 component pkgs
-
 
         Type:           Flat Component PKG
         Identifier:     com.microsoft.teams
@@ -143,12 +135,11 @@ Below is the output for Microsoft Teams 1.00.434557:
         perfScenario.py has shebang #!/usr/bin/python
         startTeams.py has shebang #!/usr/bin/python
 
-# Anything else?
+## Anything else?
 
 If you're not running Monterey in production yet, spin up a VM on Monterey or update a Mac and run it through your deployment. Installing as many items as possible and running them too.
 
 Make a note of [any prompts](<https://macmule.com/2021/10/25/macos-monterey-prompt-needs-to-be-updated/#Is_there_anything_that_can_help_us_to_track_down_Python_2_triggering_items_in_Jamf_Pro>) you receive, and if you're already running Monterey it might be worth deleting the below from your account to see if any prompts appear:
-
 
     ~/Library/PythonWrapper/promptedapps.plist
 
@@ -159,7 +150,6 @@ Use this as your daily driver, there may be some surprises despite all the above
 <https://twitter.com/nwstrauss_/status/1487167976168165379?s=20&t=IJmK0mZDLR6COVd5jI6QWw>
 
 It appears that the code binary is a simple bash script, with the below contents:
-
 
     cat /usr/local/bin/code
     #!/usr/bin/env bash
@@ -174,7 +164,7 @@ It appears that the code binary is a simple bash script, with the below contents
     ELECTRON_RUN_AS_NODE=1 "$ELECTRON" "$CLI" --ms-enable-electron-run-as-node "$@"
     exit $?
 
-# So, we found some Python 2 calls, now what?
+## So, we found some Python 2 calls, now what?
 
 This**** really depends on what and your organisations needs.
 
@@ -186,6 +176,6 @@ When it comes to vendors products, reach out ASAP. As soon as you see that they 
 
 If it's an open source project, I'd suggest raising an issue ASAP and ideally a PR soon after too.
 
-# What about Ruby and Perl?
+## What about Ruby and Perl?
 
 Whilst [macOS Catalinas release notes](<https://developer.apple.com/documentation/macos-release-notes/macos-catalina-10_15-release-notes>) state that Ruby and Perl will not be included in future macOS in the same sentence as Python, there doesn't appear to be any public timeline around their removal, but could be macOS 12.4!

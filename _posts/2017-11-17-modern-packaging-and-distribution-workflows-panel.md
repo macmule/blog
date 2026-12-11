@@ -1,13 +1,13 @@
 ---
 layout: single
 title: "Modern Packaging and Distribution Workflows Panel"
-date: 2017-11-17 23:56:56 
+date: 2017-11-17 23:56:56
 header:
   teaser: /assets/images/2017/11/maxresdefault-2-1024x576.jpg
 categories:
-  - "Talks"
+- "Talks"
 tags:
-  - "JNUC"
+- "JNUC"
 ---
 
 ![](/assets/images/2017/11/maxresdefault-2-1024x576.jpg)
@@ -20,12 +20,10 @@ But if your not a fan of  mine (erm welcome to my blog), you'll be pleased to kn
 
 Below is a link to the video.
 
-
-
 <!--more-->
 
- 
 
-# Video
+
+## Video
 
 {% include youtube.html id="ApEYUV1tG1k" %}

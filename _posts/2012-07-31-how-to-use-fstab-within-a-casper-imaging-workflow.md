@@ -1,17 +1,17 @@
 ---
 layout: single
 title: "How To: Use fstab within a Casper Imaging workflow"
-date: 2012-07-31 17:00:36 
+date: 2012-07-31 17:00:36
 header:
   teaser: /assets/images/2015/01/Casper-Imaging.png
 categories:
-  - "How to"
+- "How to"
 tags:
-  - "10.6"
-  - "10.7"
-  - "10.8"
-  - "Casper Imaging"
-  - "Scripting"
+- "10.6"
+- "10.7"
+- "10.8"
+- "Casper Imaging"
+- "Scripting"
 ---
 
 [![](/assets/images/2015/01/Casper-Imaging.png)](</assets/images/2015/01/Casper-Imaging.png>)
@@ -20,15 +20,13 @@ For my future deployments, i've decided to partition my managed Macs HD's with 3
 
 To do this i've been using [fstab](<http://en.wikipedia.org/wiki/Fstab> "fstab") to mount the "Users HD" partition to /Users. Below is how i achieve this, hope it helps.
 
-
-
 <!--more-->
 
- 
+
 
 At imaging I deploy a file located here /private/etc/fstab, with the below contents..
-    
-    
+
+
     LABEL=Users\040HD /Users hfs rw
 
 This file has root:admin 755 permissions applied & is installed @ imaging to the target drive.

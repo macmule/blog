@@ -1,14 +1,14 @@
 ---
 layout: single
 title: "JNUC 2025: Kentucky Fried Patching: Automating 1,000+ Apps Patch Management with Jamf Auto Update"
-date: 2026-09-18 17:00:00 
+date: 2026-09-18 17:00:00
 header:
   teaser: /assets/images/2026/09/JNUC-2025-Kentucky-Fried-Patching-1024x576.png
 categories:
-  - "Talks"
+- "Talks"
 tags:
-  - "Jamf Auto Update"
-  - "JNUC"
+- "Jamf Auto Update"
+- "JNUC"
 ---
 
 [![](/assets/images/2026/09/JNUC-2025-Kentucky-Fried-Patching-1024x576.png)](</assets/images/2026/09/JNUC-2025-Kentucky-Fried-Patching.png>)
@@ -19,11 +19,9 @@ On the Tuesday of JNUC 2025, I had the pleasure of sharing the stage at with [Al
 
 See below for a link to the video, a PDF of the slides and a link to the JNUC 2025 YouTube playlist.
 
-
-
 <!--more-->
 
- 
+
 
 ## The video
 

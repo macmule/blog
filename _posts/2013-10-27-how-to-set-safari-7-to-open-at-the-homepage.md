@@ -5,30 +5,26 @@ date: 2013-10-27 11:42:33
 header:
   teaser: /assets/images/2013/10/safari7-topsites.png
 categories:
-  - "How to"
+- "How to"
 tags:
-  - "MCX"
-  - "Safari"
-  - "Scripting"
+- "MCX"
+- "Safari"
+- "Scripting"
 ---
 
 ![Safari7 TopSites](/assets/images/2013/10/safari7-topsites.png)
 
 Safari 6 used to open new windows by default to the Homepage, this behaviour in Safari 7 has been changed to show the "Top Sites" window as shown above.
 
-
-
 <!--more-->
 
-
-
-# The Keys
+## The Keys
 
 Looking at Safari 6's preferences against Safari 7 you can see this change at the "New Windows Open With:" setting, also to manage this you should also enforce the above setting "Safari Opens With:" Both are shown in the image below:
 
 [![Safari6v7](/assets/images/2013/10/safari6v7.png)](</assets/images/2013/10/safari6v7.png>)
 
-## Safari Opens With
+### Safari Opens With
 
 To manage the setting "Safari Opens With:" via MCX, the settings are below:
 
@@ -40,10 +36,9 @@ To manage the setting "Safari Opens With:" via MCX, the settings are below:
 
 Via bash that will look like:
 
-
     defaults write ~/Library/Preferences/com.apple.Safari AlwaysRestoreSessionAtLaunch -bool false
 
-## New Windows Open With
+### New Windows Open With
 
 Next to manage the "New Windows Open With:" setting.
 
@@ -61,7 +56,7 @@ Via bash:
 defaults write ~/Library/Preferences/com.apple.Safari NewWindowBehavior -integer 0
 ```
 
-## HomePage
+### HomePage
 
 Via MCX:
 
@@ -79,7 +74,7 @@ defaults write ~/Library/Preferences/com.apple.Safari HomePage "https://macmule.
 
 (Obviously, replace `https://macmule.com` with the correct homepage for your org).
 
-# Finito
+## Finito
 
 Once all have been deployed, your Safari 7 should launch to the Homepage as per Safari 6.
 

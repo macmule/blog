@@ -1,14 +1,14 @@
 ---
 layout: single
 title: "Jamf Pro - No more DEP sync errors"
-date: 2020-04-10 16:04:35 
+date: 2020-04-10 16:04:35
 header:
   teaser: /assets/images/2020/04/Screenshot-2020-04-10-15.51.59-1024x164.png
 categories:
-  - "Info"
+- "Info"
 tags:
-  - "dep"
-  - "Jamf Pro"
+- "dep"
+- "Jamf Pro"
 ---
 
 ![](/assets/images/2020/04/Screenshot-2020-04-10-15.51.59-1024x164.png)

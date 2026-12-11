@@ -1,11 +1,11 @@
 ---
 layout: single
 title: "Git-ting with the program"
-date: 2012-12-22 00:30:14 
+date: 2012-12-22 00:30:14
 header:
   teaser: /assets/images/2021/11/GitHub_Logo.png
 categories:
-  - "Musing"
+- "Musing"
 ---
 
 [![](/assets/images/2021/11/GitHub_Logo.png)](</assets/images/2021/11/GitHub_Logo.png>)

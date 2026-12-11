@@ -5,10 +5,10 @@ date: 2022-03-27 21:38:32
 header:
   teaser: /assets/images/2021/10/AdobeCreativeCloudDesktopApp-300x300.png
 categories:
-  - "How to"
+- "How to"
 tags:
-  - "Adobe"
-  - "AutoPKG"
+- "Adobe"
+- "AutoPKG"
 ---
 
 [![](/assets/images/2021/10/AdobeCreativeCloudDesktopApp-300x300.png)](</assets/images/2021/10/AdobeCreativeCloudDesktopApp.png>)
@@ -19,13 +19,9 @@ Well, due to changes to the packages contents I've created yet another method (w
 
 Details on this method can be found below, as well as a history of the various methods employed over the years.
 
-
-
 <!--more-->
 
-
-
-# New method?
+## New method?
 
 Say hello to: [Adobe Admin Console Packages](<https://github.com/autopkg/dataJAR-recipes/tree/master/Adobe%20Admin%20Console%20Packages#readme>)
 
@@ -34,8 +30,6 @@ The [ReadMe](<https://github.com/autopkg/dataJAR-recipes/tree/master/Adobe%20Adm
   1. Since 2021, more and more of the [Adobe Admin Console](<https://helpx.adobe.com/enterprise/using/admin-console.html>) generated packages have had signed/encrypted payloads. Meaning that they cannot be parsed to check the payload as per normal packages are with [AutoPkg.](<https://github.com/autopkg/autopkg>)
   2. Numerous titles available via the [Adobe Admin Console](<https://helpx.adobe.com/enterprise/using/admin-console.html>) are not on an annual release cadence, so having a repo updated annually was making less sense.
   3. I wanted to create a very verbose processor that will allow folks to easily build their own recipes.
-
-
 
 So, with the changes above the [AdobeAdminConsolePackagesPkgInfoCreator](<https://github.com/autopkg/dataJAR-recipes/blob/master/Adobe%20Admin%20Console%20Packages/AdobeAdminConsolePackagesPkgInfoCreator.py>) processor, utilises the file: [AdobeAutoPkgApplicationData.json](<https://github.com/autopkg/dataJAR-recipes/blob/master/Adobe%20Admin%20Console%20Packages/AdobeAutoPkgApplicationData.json>) to generate the needed metadata.
 
@@ -57,7 +51,7 @@ Similarly, if you need .jamf recipes etc you'll need to create them.
 
 For more details on how the above items are generated, and more details on the processors etc please see the [ReadMe](<https://github.com/autopkg/dataJAR-recipes/tree/master/Adobe%20Admin%20Console%20Packages#readme>).
 
-## A Brief History
+### A Brief History
 
 Creative Cloud Packager (CCP) was released around [mid-2013,](<http://blogs.adobe.com/deployment/2013/06/creative-cloud-packager-1-1-a-big-week-for-cc-team-enterprise-customers.html>) & three years later in 2016 [Adobe published a KB](<https://helpx.adobe.com/enterprise/package/help/ccp-automation.html>) on automating CCP using some specially crafted XML.
 
@@ -85,7 +79,7 @@ Following the pattern of the [Adobe CC 2019 recipes](<https://github.com/autopkg
 
 Hope they help!
 
-# Creative Cloud Support Policy
+## Creative Cloud Support Policy
 
 In an aside the above, Adobe announced their [Creative Cloud Support Policy](<https://helpx.adobe.com/uk/support/programs/cc-support-policy.html>). Why is this important?
 

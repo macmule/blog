@@ -5,9 +5,9 @@ date: 2021-11-17 22:54:48
 header:
   teaser: /assets/images/2021/11/giphy-2.gif
 categories:
-  - "Info"
+- "Info"
 tags:
-  - "wordpress"
+- "wordpress"
 ---
 
 ![](/assets/images/2021/11/giphy-2.gif)

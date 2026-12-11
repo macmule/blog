@@ -1,35 +1,32 @@
 ---
 layout: single
 title: "Error: Package not successfully downloaded: 60"
-date: 2013-12-20 21:56:45 
+date: 2013-12-20 21:56:45
 header:
   teaser: /assets/images/2021/11/distributionPoints.png
 categories:
-  - "Errors"
+- "Errors"
 tags:
-  - "JSS"
+- "JSS"
 ---
 
 [![](/assets/images/2021/11/distributionPoints.png)](</assets/images/2021/11/distributionPoints.png>)
 
 Within our Casper environment all our distribution points are HTTPS. On occasions we'll get the emails from our JAMF Software Server containing the above error.
 
-Below are some more details.  
-
-
-
+Below are some more details.
 
 <!--more-->
 
- 
+
 
 ## The error
-    
-    
+
+
     An error occurred executing the policy “Install 010 dockutil 1.1.4″ on the computer “xxx”.
-     
+
     Event log from the policy:
-     
+
     /usr/sbin/jamf is version 8.73
     Executing Policy Install 010 dockutil 1.1.4…
     Downloading https://jss.fqdn:443/CasperShare/Packages//010 dockutil 1.1.4.dmg…

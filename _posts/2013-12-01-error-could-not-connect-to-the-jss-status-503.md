@@ -1,14 +1,14 @@
 ---
 layout: single
 title: "Error: Could not connect to the JSS. Status - 503"
-date: 2013-12-01 22:52:42 
+date: 2013-12-01 22:52:42
 header:
   teaser: /assets/images/2021/11/JSS.png
 categories:
-  - "Errors"
+- "Errors"
 tags:
-  - "JSS"
-  - "Recon"
+- "JSS"
+- "Recon"
 ---
 
 [![](/assets/images/2021/11/JSS.png)](</assets/images/2021/11/JSS.png>)
@@ -19,22 +19,18 @@ This change  required our VPN config profile to be re-pushed, it seemed to work.
 
 We have a simple cluster for our JSS with one server "cloud" accessible in the DMZ & another on our WAN that is our master JSS, post firewall change I checked:
 
-
-
 <!--more-->
 
- 
-
-  * Cluster was being seen within JSS.
-  * External JSS was contactable.
-  * Clients could enrol & get Config Profiles.
-  * DMZ could telnet Master JSS on port 3306 for MySQL.
-  * Both DMZ & Master JSS Macs could telnet the 3 addresses below on the ports given (from this [Apple Tech Note](<https://developer.apple.com/library/ios/technotes/tn2265/_index.html#//apple_ref/doc/uid/DTS40010376-CH1-TNTAG31>)).
 
 
+- Cluster was being seen within JSS.
+- External JSS was contactable.
+- Clients could enrol & get Config Profiles.
+- DMZ could telnet Master JSS on port 3306 for MySQL.
+- Both DMZ & Master JSS Macs could telnet the 3 addresses below on the ports given (from this [Apple Tech Note](<https://developer.apple.com/library/ios/technotes/tn2265/_index.html#//apple_ref/doc/uid/DTS40010376-CH1-TNTAG31>)).
 
-`telnet 1-courier.push.apple.com 5223  
-telnet gateway.sandbox.push.apple.com 2195  
+`telnet 1-courier.push.apple.com 5223
+telnet gateway.sandbox.push.apple.com 2195
 telnet gateway.push.apple.com 2195`
 
 Sadly I didn't run a Recon externally, if i had i would've stumbled over the error:

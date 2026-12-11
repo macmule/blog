@@ -1,13 +1,13 @@
 ---
 layout: single
 title: "Because crazy"
-date: 2015-08-26 09:47:28 
+date: 2015-08-26 09:47:28
 header:
   teaser: /assets/images/2015/08/go-crazy-o.gif
 categories:
-  - "Because"
+- "Because"
 tags:
-  - "JNUC"
+- "JNUC"
 ---
 
 ![go-crazy-o](/assets/images/2015/08/go-crazy-o.gif)
@@ -16,20 +16,16 @@ It's a little past 7:26 am, i'm in the office with a inane grin & holding back s
 
 Let me explain.
 
-
-
 <!--more-->
 
- 
+
 
 As many of you may have heard we going on about in person or online, this year has been one of my most challenging years for me. Here's a rundown of the lowlights:
 
-  * January, mugged in [Williamsburg](<https://en.wikipedia.org/wiki/Williamsburg,_Brooklyn>). I left a club & awoke on the sidewalk being put into an Ambulance. Wallet was taken, stitches needed to face & right ankle broken.[![B7uGT0aCcAIhz-A](/assets/images/2015/08/B7uGT0aCcAIhz-A-225x300.jpg)](</assets/images/2015/08/B7uGT0aCcAIhz-A.jpg>)
-  * April, took family on a 4 day holiday in Spain. Fell down the below & broke a bone in my left foot.[![](/assets/images/2015/08/IMG_7817-e1440571594953-225x300.jpg)](</assets/images/2015/08/IMG_7817-e1440571594953.jpg>)
-  * May, period of exhaustion & issues with throat lead to me being signed off work for the whole month.
-  * June, confirmation that I have a [Lisfranc injury](<http://orthoinfo.aaos.org/topic.cfm?topic=A00162>) to right foot with 2 metatarsal bones being dislocated (see the 2nd & 3rd bones from the left in the below). This injury came occurred during the mugging in January, (but was missed & once found was advised to see if it self-healed.. it didn't).[![11800035_10153556375694254_1084005617424089828_n](/assets/images/2015/08/11800035_10153556375694254_1084005617424089828_n-225x300.jpg)](</assets/images/2015/08/11800035_10153556375694254_1084005617424089828_n.jpg>)
-
-
+- January, mugged in [Williamsburg](<https://en.wikipedia.org/wiki/Williamsburg,_Brooklyn>). I left a club & awoke on the sidewalk being put into an Ambulance. Wallet was taken, stitches needed to face & right ankle broken.[![B7uGT0aCcAIhz-A](/assets/images/2015/08/B7uGT0aCcAIhz-A-225x300.jpg)](</assets/images/2015/08/B7uGT0aCcAIhz-A.jpg>)
+- April, took family on a 4 day holiday in Spain. Fell down the below & broke a bone in my left foot.[![](/assets/images/2015/08/IMG_7817-e1440571594953-225x300.jpg)](</assets/images/2015/08/IMG_7817-e1440571594953.jpg>)
+- May, period of exhaustion & issues with throat lead to me being signed off work for the whole month.
+- June, confirmation that I have a [Lisfranc injury](<http://orthoinfo.aaos.org/topic.cfm?topic=A00162>) to right foot with 2 metatarsal bones being dislocated (see the 2nd & 3rd bones from the left in the below). This injury came occurred during the mugging in January, (but was missed & once found was advised to see if it self-healed.. it didn't).[![11800035_10153556375694254_1084005617424089828_n](/assets/images/2015/08/11800035_10153556375694254_1084005617424089828_n-225x300.jpg)](</assets/images/2015/08/11800035_10153556375694254_1084005617424089828_n.jpg>)
 
 The response from the Mac Admin community has been amazing, from the below from cards:
 

@@ -1,13 +1,13 @@
 ---
 layout: single
 title: "Jamf Switcher - 1.3.1"
-date: 2021-10-24 11:58:39 
+date: 2021-10-24 11:58:39
 header:
   teaser: /assets/images/2020/01/Jamf-Switcher-512x512-1-e1586979497608.png
 categories:
-  - "Application"
+- "Application"
 tags:
-  - "jamfswitcher"
+- "jamfswitcher"
 ---
 
 ![](/assets/images/2020/01/Jamf-Switcher-512x512-1-e1586979497608.png)
