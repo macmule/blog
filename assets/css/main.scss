@@ -355,7 +355,9 @@ a:has(> img) {
 .gsc-search-box,
 .gsc-search-box-tools,
 .gsc-input-box,
-.gsc-search-box table {
+.gsc-search-box table,
+.gsc-search-box tbody,
+.gsc-search-box tr {
   width: 100% !important;
 }
 
