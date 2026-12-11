@@ -1,14 +1,14 @@
 ---
 layout: single
 title: "JNUC 2023: Connect, Collaborate and Communicate with Jamf Communities!"
-date: 2023-12-30 16:44:39 
+date: 2023-12-30 16:44:39
 header:
   teaser: /assets/images/2023/12/JNUC-2023-Connect-Collaborate-and-Communicate-with-Jamf-Communities.001-1024x576.jpeg
 categories:
-  - "Talks"
+- "Talks"
 tags:
-  - "JNUC2023"
-  - "PANEL"
+- "JNUC2023"
+- "PANEL"
 ---
 
 [![](/assets/images/2023/12/JNUC-2023-Connect-Collaborate-and-Communicate-with-Jamf-Communities.001-1024x576.jpeg)](</assets/images/2023/12/JNUC-2023-Connect-Collaborate-and-Communicate-with-Jamf-Communities.001.jpeg>)
@@ -19,11 +19,9 @@ Not only was I was given the opportunity to speak about my history with the [Jam
 
 See below for a link to the video and a link to the [JNUC2023](<https://www.youtube.com/playlist?list=PLlxHm_Px-Ie0FDHdVMYBW-wRZv3OnHvUn>) playlist.
 
-
-
 <!--more-->
 
- 
+
 
 ## The Video
 

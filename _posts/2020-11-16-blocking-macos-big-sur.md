@@ -1,14 +1,14 @@
 ---
 layout: single
 title: "Blocking macOS Big Sur"
-date: 2020-11-16 22:40:00 
+date: 2020-11-16 22:40:00
 header:
   teaser: /assets/images/2020/11/BigSur-1024x1024.png
 categories:
-  - "How to"
+- "How to"
 tags:
-  - "block"
-  - "macOS Big Sur"
+- "block"
+- "macOS Big Sur"
 ---
 
 ![](/assets/images/2020/11/BigSur-1024x1024.png)
@@ -19,11 +19,9 @@ In truth, the majority of this post will be rehashing items mentioned in previou
 
 But there are a couple of amendments, with most not being Jamf Pro specific.
 
-
-
 <!--more-->
 
- 
+
 
 ## Why block?
 
@@ -46,8 +44,8 @@ As macOS Big Sur is being offered via Software Update, we can defer is using [Ma
 But, this would not stop folks from downloading via the App Store and then running.
 
 At the time of writing, the ID of macOS Big Sur is 001-79699, as such when a deferral is in place you'll see messages like the below in /var/log/install.log:
-    
-    
+
+
     **2020-11-16 22:06:37+00 exampleMac softwareupdated[28044]:** Using PostDate for deferral start date
     **2020-11-16 22:06:37+00 exampleMac softwareupdated[28044]:** Product 001-79699 is deferred until 2020-12-12 18:00:08 +000
 

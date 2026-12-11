@@ -1,14 +1,14 @@
 ---
 layout: single
 title: "Mac, Dev and Ops: The calm before the storm"
-date: 2021-06-09 14:42:39 
+date: 2021-06-09 14:42:39
 header:
   teaser: /assets/images/2021/06/macdevopsyvr-podcast_500x-1-e1623246252290.png
 categories:
-  - "Talks"
+- "Talks"
 tags:
-  - "macdevopsyvr"
-  - "Podcast"
+- "macdevopsyvr"
+- "Podcast"
 ---
 
 ![](/assets/images/2021/06/macdevopsyvr-podcast_500x-1-e1623246252290.png)

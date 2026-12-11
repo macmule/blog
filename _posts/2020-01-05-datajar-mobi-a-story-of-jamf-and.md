@@ -1,14 +1,14 @@
 ---
 layout: single
 title: "datajar.mobi: A story of Jamf And…"
-date: 2020-01-05 01:07:32 
+date: 2020-01-05 01:07:32
 header:
   teaser: /assets/images/2020/01/hero-jnuc-2019-full-size_@2x-1024x238.jpg
 categories:
-  - "Talks"
+- "Talks"
 tags:
-  - "JNUC"
-  - "JNUC2019"
+- "JNUC"
+- "JNUC2019"
 ---
 
 ![](/assets/images/2020/01/hero-jnuc-2019-full-size_@2x-1024x238.jpg)
@@ -21,11 +21,9 @@ During the talk we released a few GitHub repos with items that we use day-to-day
 
 A link to the talks video can be found below, alongside the talks main GitHub repo.
 
-
-
 <!--more-->
 
- 
+
 
 ## The Video
 

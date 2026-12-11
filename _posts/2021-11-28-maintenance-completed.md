@@ -5,7 +5,7 @@ date: 2021-11-28 22:55:02
 header:
   teaser: /assets/images/2021/11/success-great-job-2.gif
 categories:
-  - "Info"
+- "Info"
 ---
 
 [![](/assets/images/2021/11/success-great-job-2.gif)](</assets/images/2021/11/success-great-job-2.gif>)

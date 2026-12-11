@@ -1,16 +1,16 @@
 ---
 layout: single
 title: "Setting the default user settings in Universal Type Server v2"
-date: 2010-12-17 18:52:18 
+date: 2010-12-17 18:52:18
 header:
   teaser: /assets/images/2010/12/uts-old.jpg
 categories:
-  - "How to"
+- "How to"
 tags:
-  - "Scripting"
-  - "SQL"
-  - "UTS"
-  - "Windows Server"
+- "Scripting"
+- "SQL"
+- "UTS"
+- "Windows Server"
 ---
 
 [![](/assets/images/2010/12/uts-old.jpg)](</assets/images/2010/12/uts-old.jpg>)
@@ -19,27 +19,23 @@ We're using Universal Type Server (UTS) for our Font Management, UTS is set to a
 
 As we've such a large AD, we're using an MS SQL Database to host all of our user records.
 
-This is all working well, except the default user settings are as per the above, the below advises what we wished to change the default setting to and how this was accomplished.  
-
-
-
+This is all working well, except the default user settings are as per the above, the below advises what we wished to change the default setting to and how this was accomplished.
 
 <!--more-->
 
- 
 
-# Wanted settings
 
-We wished to change this to the below for all users.  
+## Wanted settings
 
+We wished to change this to the below for all users.
 
 [![](/assets/images/2010/12/uts-new.jpg)](</assets/images/2010/12/uts-new.jpg>)
 
-# The solution
+## The solution
 
 Turns out this can be achieved by running the following commands on our MS SQL Server, to do so you'll need to open a DOS prompt.
-    
-    
+
+
     SQLCMD
     use UTS
     GO

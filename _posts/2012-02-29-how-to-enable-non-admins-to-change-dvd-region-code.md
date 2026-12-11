@@ -1,13 +1,13 @@
 ---
 layout: single
 title: "How to: Enable non-admins to change DVD region code"
-date: 2012-02-29 23:19:07 
+date: 2012-02-29 23:19:07
 header:
   teaser: /assets/images/2021/11/DVD-300x300.png
 categories:
-  - "How to"
+- "How to"
 tags:
-  - "Scripting"
+- "Scripting"
 ---
 
 [![](/assets/images/2021/11/DVD-300x300.png)](</assets/images/2021/11/DVD.png>)
@@ -18,8 +18,4 @@ I use the script from the Casper Resource kit titled "unlockRegionCodeSetting.sh
 
 The blog post [here](<http://themacadmin.com/?p=136> "here"), explains the situation & what is required. The below script will merely perform what is mentioned in the bottom section of that post. Therefore allowing non-admins to change region code if they are prompted too.
 
-
-
 <!--more-->
-
-

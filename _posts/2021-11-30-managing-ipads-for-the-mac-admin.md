@@ -1,15 +1,15 @@
 ---
 layout: single
 title: "Managing iPads, for the Mac Admin"
-date: 2021-11-30 21:50:49 
+date: 2021-11-30 21:50:49
 header:
   teaser: /assets/images/2021/11/Virtual-JNUC-2021-full-color_1613418727089001Gbf7.png
 categories:
-  - "Talks"
+- "Talks"
 tags:
-  - "iPad"
-  - "JNUC"
-  - "talks"
+- "iPad"
+- "JNUC"
+- "talks"
 ---
 
 [![](/assets/images/2021/11/Virtual-JNUC-2021-full-color_1613418727089001Gbf7.png)](</assets/images/2021/11/Virtual-JNUC-2021-full-color_1613418727089001Gbf7.png>)
@@ -22,20 +22,18 @@ Below you’ll find a link to the talks video and a link to the talks GitHub rep
 
 But, be warned.. I had 30 minutes to deliver over 100 slides and a little cold too.. so those that find my accent difficult at normal speed, might need to slow this one down or read the subtitles (which don't appear to have any exciting surprises this time).
 
-
-
 <!--more-->
 
- 
 
-# The Video
+
+## The Video
 
 {% include youtube.html id="EM0Mwo2R-hc" %}
 
-# JNUC2021 Playlist
+## JNUC2021 Playlist
 
 {% include youtube.html id="videoseries?list=PLlxHm_Px-Ie1EIRlDHG2lW5H7c2UYvops" %}
 
-# GitHub Repo
+## GitHub Repo
 
 <https://github.com/macmule/talks/tree/main/jnuc2021>

@@ -1,14 +1,14 @@
 ---
 layout: single
 title: "Analysing JAMFSoftwareServer.log Messages"
-date: 2020-01-12 18:03:44 
+date: 2020-01-12 18:03:44
 header:
   teaser: /assets/images/2020/01/tenor.gif
 categories:
-  - "Project"
+- "Project"
 tags:
-  - "Jamf Pro"
-  - "JNUC2019"
+- "Jamf Pro"
+- "JNUC2019"
 ---
 
 ![](/assets/images/2020/01/tenor.gif)
@@ -23,13 +23,11 @@ This repo contains a list of messages which can appear in the JAMFSoftwareServer
 
 For more details see below, else click the link & PR's are welcomed to expand the repo.
 
-
-
 <!--more-->
 
- 
 
-# Proactive Monitoring
+
+## Proactive Monitoring
 
 At [dataJAR](<https://datajar.co.uk>), we ship our JAMFSoftwareServer.log's to [Papertrail](<https://www.papertrail.com/>) & based on the content we either drop the messages or ship to [Datadog](<https://www.datadoghq.com>).
 
@@ -41,7 +39,7 @@ This is just mentioned here as an example of the type of proactive monitoring wo
 
 However for many Jamf admins reading this I'm sure just searching the JAMFSoftwareServer.log & checking entries agains those in the [JAMFSoftwareServer.log Messages](<https://github.com/dataJAR/JAMFSoftwareServer.log-Messages>) repo is sufficient.
 
-# Caveat
+## Caveat
 
 The [JAMFSoftwareServer.log Messages](<https://github.com/dataJAR/JAMFSoftwareServer.log-Messages>) repo has been populated with items we've discovered or via tickets logged with Jamf Support.
 

@@ -5,16 +5,16 @@ date: 2020-09-17 14:44:02
 header:
   teaser: /assets/images/2020/09/Screenshot-2020-09-17-at-14.22.28-1024x833.png
 categories:
-  - "Tips"
+- "Tips"
 tags:
-  - "ABM"
-  - "Apple"
-  - "apple classroom"
-  - "ASM"
-  - "AxM"
-  - "dep"
-  - "mdm"
-  - "Terms"
+- "ABM"
+- "Apple"
+- "apple classroom"
+- "ASM"
+- "AxM"
+- "dep"
+- "mdm"
+- "Terms"
 ---
 
 ![](/assets/images/2020/09/Screenshot-2020-09-17-at-14.22.28-1024x833.png)

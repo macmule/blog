@@ -1,13 +1,13 @@
 ---
 layout: single
 title: "No Password Expiry Warning At The Login Window On 10.9"
-date: 2014-03-29 21:13:11 
+date: 2014-03-29 21:13:11
 header:
   teaser: /assets/images/2014/03/10.8-Password-Expiration.png
 categories:
-  - "Errors"
+- "Errors"
 tags:
-  - "10.9"
+- "10.9"
 ---
 
 **UPDATE:** My fork of ADPassMon has now been merged with main & many changes have been made, for more information follow this [link.](<https://macmule.com/projects/adpassmon/>)
@@ -18,20 +18,18 @@ Over the past few Mac OS revisions, you've been able to alert users to impending
 
 Below are details on how I set the above, and the issue with Mavericks
 
-
-
 <!--more-->
 
- 
 
-# Setting this up
+
+## Setting this up
 
 This was set by using the following command, or converted to MCX:
-    
-    
+
+
     sudo defaults write /Library/Preferences/com.apple.loginwindow PasswordExpirationDays 10
 
-# The issue
+## The issue
 
 Sadly, this no longer seems to work in 10.9. I've a bug logged with Apple (ID: 15339885) since 29/10/13 & as of yet this issue is still outstanding.
 

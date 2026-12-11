@@ -1,28 +1,26 @@
 ---
 layout: single
 title: "Because Jamf Nation"
-date: 2019-12-31 18:06:11 
+date: 2019-12-31 18:06:11
 header:
   teaser: /assets/images/2019/12/Jamf-Nation-color.png
 categories:
-  - "Because"
+- "Because"
 tags:
-  - "jamfnation"
+- "jamfnation"
 ---
 
 ![](/assets/images/2019/12/Jamf-Nation-color.png)
 
 [Jamf Nation](<https://www.jamf.com/jamf-nation/>) is a community that is very dear to my heart, & over the past decade it’s grown from a small mailing list to over 100k accounts registered on [Jamf Nation](<https://www.jamf.com/jamf-nation/>).
 
-During [JNUC2019’s day one keynote](<https://www.jamf.com/resources/videos/jnuc-2019-celebrating-10-years-keynote-day-1/>), 10 years of [Jamf Nation](<https://www.jamf.com/jamf-nation/>) was celebrated & [Jamf Nations](<https://www.jamf.com/jamf-nation/>) Hall Of Fame was announced. 
+During [JNUC2019’s day one keynote](<https://www.jamf.com/resources/videos/jnuc-2019-celebrating-10-years-keynote-day-1/>), 10 years of [Jamf Nation](<https://www.jamf.com/jamf-nation/>) was celebrated & [Jamf Nations](<https://www.jamf.com/jamf-nation/>) Hall Of Fame was announced.
 
 I was inducted into the Hall Of Fame, alongside some fellow admins. Below is some history on why [Jamf Nation](<https://www.jamf.com/jamf-nation/>) holds a special place for me.
 
-
-
 <!--more-->
 
- 
+
 
 ## In the beginning
 
@@ -32,11 +30,11 @@ It was at Grey where I was first exposed to Casper Suite & it’s mailing list.
 
 Back then, Jamf Pro was the Casper Suite & a lime green. Also [Jamf Nation](<https://www.jamf.com/jamf-nation/>) was a mailing list with some 100 or so members.
 
-When I first joined the mailing list, I thought a shebang was a Ricky Martin song. But the [Jamf Nation](<https://www.jamf.com/jamf-nation/>) mailing list embraced & taught me as only an Apple admin focused community can. 
+When I first joined the mailing list, I thought a shebang was a Ricky Martin song. But the [Jamf Nation](<https://www.jamf.com/jamf-nation/>) mailing list embraced & taught me as only an Apple admin focused community can.
 
 ## Pay it forward
 
-Around August 2010 I started this very blog. 
+Around August 2010 I started this very blog.
 
 This came about from my ever growing confidence with the Casper Suite & the fantastic support offered by my fellow admins via the [Jamf Nation](<https://www.jamf.com/jamf-nation/>) mailing list.
 
@@ -54,7 +52,7 @@ At [dataJAR](<https://datajar.co.uk>) we offer folks a full [managed Jamf Pro](<
 
 Becoming Technical Director of a startup has meant I don't have the same amount of time for [Jamf Nation](<https://www.jamf.com/jamf-nation/>), but I have been on a great learning journey.
 
-##  Hall Of Fame
+## Hall Of Fame
 
 ![](/assets/images/2019/12/Screenshot-2019-12-31-15.13.53-1024x369.png)
 

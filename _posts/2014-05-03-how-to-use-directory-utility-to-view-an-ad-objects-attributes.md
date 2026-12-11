@@ -1,14 +1,14 @@
 ---
 layout: single
 title: "Using Directory Utility To View An AD Objects Attributes"
-date: 2014-05-03 23:58:14 
+date: 2014-05-03 23:58:14
 header:
   teaser: /assets/images/2011/09/DirectoryUtility-300x300.png
 categories:
-  - "How to"
+- "How to"
 tags:
-  - "AD"
-  - "dscl"
+- "AD"
+- "dscl"
 ---
 
 [![](/assets/images/2011/09/DirectoryUtility-300x300.png)](</assets/images/2011/09/DirectoryUtility.png>)
@@ -17,11 +17,9 @@ A number of my scripts leverage attributes found within an objects Active Direct
 
 However, since 10.7 (I think), I have more often found myself using [Directory Utility](<http://en.wikipedia.org/wiki/Directory_Utility>) to perform this task. the below is a quick run through on how to use it for this task.
 
-
-
 <!--more-->
 
- 
+
 
 You'll need to run the below on a Mac bound to an AD Domain. Directory Access needs the then be launched either via the Accounts prefpane in System Preferences or the app bundle in /System/Library/CoreServices/.
 
@@ -44,6 +42,6 @@ Once you've found the attribute you are looking for, selecting it will show it's
 Above I have selected the UniqueID attribute of an AD User object, to get this attribute via dscl you can try something like that below.
 
 Replace "Domain Node Name" with the node name in the node drop down, & username with the username of the user you would like to test with.
-    
-    
+
+
     dscl '<Domain Node Name>' -read /Users/<username> | grep "UniqueID:"

@@ -1,28 +1,26 @@
 ---
 layout: single
 title: "Customising the Adobe Creative Cloud Desktop App"
-date: 2018-12-13 22:13:59 
+date: 2018-12-13 22:13:59
 header:
   teaser: /assets/images/2018/12/CCDA-1.png
 categories:
-  - "Tips"
+- "Tips"
 tags:
-  - "Adobe Creative Cloud Desktop App"
+- "Adobe Creative Cloud Desktop App"
 ---
 
 ![](/assets/images/2018/12/CCDA-1.png)
 
 For a while now, [Adobe has had a documented method](<https://helpx.adobe.com/uk/enterprise/package/help/customize-creative-cloud-app.html>) to manage some of the options with the Adobe Creative Cloud Desktop App.
 
-At [dataJAR](<https://datajar.co.uk>), we have used this successfully for some time. I've just forgotten to post it here. 
+At [dataJAR](<https://datajar.co.uk>), we have used this successfully for some time. I've just forgotten to post it here.
 
 Until now! See below.
 
-
-
 <!--more-->
 
- 
+
 
 ## What customisations?
 
@@ -31,8 +29,8 @@ In the [Adobe article](<https://helpx.adobe.com/uk/enterprise/package/help/custo
 The settings shown within that [article](<https://helpx.adobe.com/uk/enterprise/package/help/customize-creative-cloud-app.html>) are also settable post deployment.
 
 So, if you wish to change the settings with the Adobe Creative Cloud Desktop App already installed, we can just change the contents of the below file & then restart the Adobe Creative Cloud Desktop App.
-    
-    
+
+
     /Library/Application Support/Adobe/OOBE/Configs/ServiceConfig.xml
 
 Below are the details around these two options.
@@ -46,8 +44,8 @@ This setting enables/disables the Apps Panel, with the Apps Panel disabled the A
 ![](/assets/images/2018/12/Screenshot-2018-12-11-21.39.02.png
 
 If you edit the ServiceConfig.xml:
-    
-    
+
+
     /Library/Application Support/Adobe/OOBE/Configs/ServiceConfig.xml
 
 By setting the <visible> element of Apps Panel to true to show, & relaunching the Adobe Creative Cloud Desktop App you should now see the Apps panel as the 1st tab.
@@ -71,8 +69,8 @@ You'll also want to show the AppsPanel (as shown above), else this is not going 
 Sometimes things do not need to be complicated.
 
 As mentioned, the file we're looking to change is located at:
-    
-    
+
+
     /Library/Application Support/Adobe/OOBE/Configs/ServiceConfig.xml
 
 The content of the file itself looks like the below (but on a single line):

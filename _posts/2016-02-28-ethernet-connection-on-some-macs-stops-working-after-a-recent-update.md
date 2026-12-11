@@ -1,13 +1,13 @@
 ---
 layout: single
 title: "Ethernet connection on some Macs stops working after a recent update"
-date: 2016-02-28 11:37:06 
+date: 2016-02-28 11:37:06
 header:
   teaser: /assets/images/2016/02/Extension.png
 categories:
-  - "Tips"
+- "Tips"
 tags:
-  - "10.11"
+- "10.11"
 ---
 
 ![Extension](/assets/images/2016/02/Extension.png)
@@ -18,13 +18,11 @@ This update was an exclude list of bad Kernel Extension's for 10.11 & included a
 
 Below is some more information on this & a possible way to detect affected Macs via the JSS.
 
-
-
 <!--more-->
 
- 
 
-# The Problem
+
+## The Problem
 
 The update itself was not a "normal" Apple Software Update, instead it the update was a ["ConfigData"](<https://derflounder.wordpress.com/2014/12/27/managing-automatic-installation-of-configdata-and-security-software-updates-on-yosemite/>) update. This is the same as GateKeeper updates.
 
@@ -36,7 +34,7 @@ But, don't worry. If your 10.11 Macs have been on over the weekend they will als
 
 It's also worth noting that a Mac that has the "Incompatible Kernel Extension Configuration Data: Version 3.28.1" update installed but wasn't restarted afterwards, you might not see the issue as the exclude list would only take affect on start up.
 
-# The Real Problem
+## The Real Problem
 
 Now the real problem comes down to the following:
 
@@ -44,9 +42,7 @@ Now the real problem comes down to the following:
   2. These Macs powered off over the weekend before installing "Incompatible Kernel Extension Configuration Data: Version 3.28.2"
   3. These Macs clients are on ethernet only.
 
-
-
-# JSS Detection
+## JSS Detection
 
 If you're Macs are managed via the JSS & you recon regularly, you might be able to create a smart group that detects Macs that might be affected by the above.
 
@@ -55,8 +51,8 @@ This might alert you to a group of Macs that installed "Incompatible Kernel Exte
 Or clients that have had the update installed, powered off over the weekend, & connected to wi-fi when next on.
 
 To create Smart Group for this, the criteria is:
-    
-    
+
+
     Packages Installed By Installer.app/SWU has com.apple.pkg.IncompatibleKextConfigData.14U2129
     AND
     Packages Installed By Installer.app/SWU does not have com.apple.pkg.IncompatibleKextConfigData.14U2130
@@ -73,7 +69,7 @@ One other thing to note is that this only affects some models of Mac. Sadly (luc
 
 But you might want to also limit the scope to only iMacs, Mac Pro's & MacBook Pros.
 
-# Resolution
+## Resolution
 
 Apple has posted an updated version of the update as well as this [support article.](<https://support.apple.com/en-us/HT6672?utm_source=dlvr.it&utm_medium=twitter>)
 
@@ -85,7 +81,7 @@ Then asking the user to restart, or maybe building a script out that will do the
 
 If someone is connected to Wi-Fi, they might not notice. But if you have ethernet only labs then you might have a bad Monday.
 
-# SIP
+## SIP
 
 So with 10.11, we now have [SIP.](<https://derflounder.wordpress.com/category/system-integrity-protection/>) This causes an issue with a resolution for things like this.
 
@@ -93,7 +89,7 @@ Apple have their own exclusions, & so their installers can work without being im
 
 This is shown in Apple's [support article.](<https://support.apple.com/en-us/HT6672?utm_source=dlvr.it&utm_medium=twitter>)
 
-# Managing Updates
+## Managing Updates
 
 For years, admins have managed updates via Apple's Software Update Server or [Reposado](<https://www.google.co.uk/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&ved=0ahUKEwiuiaj7qZrLAhUBuhQKHXx0AV8QFggdMAA&url=https%3A%2F%2Fgithub.com%2Fwdas%2Freposado&usg=AFQjCNF79xmfH46nVqSja2tsuK7gLYcR7Q>). This allows the admin to manage the updates offered to clients.
 

@@ -5,10 +5,10 @@ date: 2015-11-04 16:30:16
 header:
   teaser: /assets/images/2015/11/lets-talk-about-certificates_1500_844_70_s_1444845395-1024x576.jpg
 categories:
-  - "Talks"
+- "Talks"
 tags:
-  - "Certficates"
-  - "JNUC"
+- "Certficates"
+- "JNUC"
 ---
 
 ![lets-talk-about-certificates_1500_844_70_s_1444845395](/assets/images/2015/11/lets-talk-about-certificates_1500_844_70_s_1444845395-1024x576.jpg)
@@ -23,21 +23,17 @@ Links to the video as well as a PDF of the Keynote & some extra resources can be
 
 I'd urge you to spend 30 minutes watching the video. I had a lot of fun putting it together & the feedback I've had is that is was funny & informative.
 
-
-
 <!--more-->
 
-
-
-# The Video
+## The Video
 
 {% include youtube.html id="x1KRbuEwJ58" %}
 
-# The Presentation
+## The Presentation
 
 A PDF export of the Keynote can be found [here.](</assets/images/2015/11/Lets-Talk-About-Certificates.pdf>)
 
-# Links From The Talk
+## Links From The Talk
 
 <https://cabforum.org/internal-names/>
 
@@ -51,7 +47,7 @@ A PDF export of the Keynote can be found [here.](</assets/images/2015/11/Lets-Ta
 
 [MacAdmins.org Slack](<https://macadmins.org>)
 
-# Other Resources
+## Other Resources
 
 [Public Key Infrastructure Fundamentals - Bart Preneel](<https://youtu.be/GQVSpHDfW4s>)
 

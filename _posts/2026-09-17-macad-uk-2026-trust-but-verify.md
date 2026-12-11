@@ -1,13 +1,13 @@
 ---
 layout: single
 title: "MacAD.UK 2026: Trust, but Verify"
-date: 2026-09-17 17:00:00 
+date: 2026-09-17 17:00:00
 header:
   teaser: /assets/images/2026/09/Trust_But_Verify_MacAD_UK_2026.png
 categories:
-  - "Talks"
+- "Talks"
 tags:
-  - "macaduk"
+- "macaduk"
 ---
 
 ![](/assets/images/2026/09/Trust_But_Verify_MacAD_UK_2026.png)
@@ -16,11 +16,9 @@ During [macad.uk](<https://www.macad.uk>) 2026, I presented alongside [Paul Coss
 
 See below for a link to the video, the GitHub repo with all of the links and the script to generate the PPTX.. as well as a link to the [macad.uk](<https://www.macad.uk>) 2026 YouTube playlist.
 
-
-
 <!--more-->
 
- 
+
 
 ## The video
 

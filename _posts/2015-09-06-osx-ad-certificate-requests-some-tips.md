@@ -1,16 +1,16 @@
 ---
 layout: single
 title: "OSX & AD Certificate Requests, some tips"
-date: 2015-09-06 09:49:26 
+date: 2015-09-06 09:49:26
 header:
   teaser: /assets/images/2015/09/Icon_CertificateStandard-300x245.png
 categories:
-  - "Tips"
+- "Tips"
 tags:
-  - "Active Directory"
-  - "certificates"
-  - "NPS"
-  - "RADIUS"
+- "Active Directory"
+- "certificates"
+- "NPS"
+- "RADIUS"
 ---
 
 ![Icon_CertificateStandard](/assets/images/2015/09/Icon_CertificateStandard-300x245.png)
@@ -19,13 +19,11 @@ If your environment is based around [Active Directory](<https://msdn.microsoft.c
 
 As MacAdmins, we may need to configure our Macs to request certificates from our ADCS, below are some hopefully helpful tips that might make that easier.
 
-
-
 <!--more-->
 
- 
 
-# Have You Tried A Profile?
+
+## Have You Tried A Profile?
 
 [![Screenshot 2015-09-05 22.22.21](/assets/images/2015/09/Screenshot-2015-09-05-22.22.21.png)](</assets/images/2015/09/Screenshot-2015-09-05-22.22.21.png>)
 
@@ -37,7 +35,7 @@ It's simple & if you're deploying an internal Root Certificate & via an MDM wher
 
 [![Screenshot 2015-09-06 09.45.39](/assets/images/2015/09/Screenshot-2015-09-06-09.45.39.png)](</assets/images/2015/09/Screenshot-2015-09-06-09.45.39.png>)
 
-# That's Not My Name
+## That's Not My Name
 
 The payload should ask you for details similar to that shown below, (which is from a JSS). Each option is important, but make note of the Certificate Template field.
 
@@ -49,7 +47,7 @@ This needs to be the "Template name" of the Certificate Template to use when req
 
 Your ADCS administrator or someone with access to the server should be able to verify the details of the certificate template to use from the CertSrv mmc.
 
-# Before You Go
+## Before You Go
 
 Like all things AD, certificate templates have [Access Control  Lists (ACLs)](<https://technet.microsoft.com/en-us/library/cc962096.aspx>) which if not properly set can trip you up.
 
@@ -57,7 +55,7 @@ Like all things AD, certificate templates have [Access Control  Lists (ACLs)](<h
 
 So it's always worth double checking the ACLs on any certificate template you're struggling with.
 
-# No Worky
+## No Worky
 
 Even after all the above the request might fail. To find out why, on a Mac that has tried & failed to request a certificate search the system.log for "GetCertificateFromCAServer"
 
@@ -71,6 +69,6 @@ As these are "Failed Requests" open the CertSrv mmc & search for the "request ID
 
 Now armed with the "Request Status Code" & the internet, you should be able to stumble through a few TechNet articles &/or blog posts that will lead you to a resolution.
 
-# Anymore?
+## Anymore?
 
 If you have anymore tips on this, please comment below!

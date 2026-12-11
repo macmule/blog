@@ -1,14 +1,14 @@
 ---
 layout: single
 title: "Issue accessing certain websites after installing the iOS 16.5.1 (a), iPadOS 16.5.1 (a), and macOS 13.4.1 (a) Rapid Security Responses"
-date: 2023-07-11 21:21:04 
+date: 2023-07-11 21:21:04
 header:
   teaser: /assets/images/2023/07/Screenshot-2023-07-11-at-20.21.03-972x1024.png
 categories:
-  - "Errors"
+- "Errors"
 tags:
-  - "Rapid Security Response"
-  - "Ventura"
+- "Rapid Security Response"
+- "Ventura"
 ---
 
 [![](/assets/images/2023/07/Screenshot-2023-07-11-at-20.21.03-972x1024.png)](</assets/images/2023/07/Screenshot-2023-07-11-at-20.21.03.png>)
@@ -21,11 +21,9 @@ In response to this, [Apple posted the above shown KB.](<https://support.apple.c
 
 See below for some more details on the issue affecting the [iOS 16.5.1, iPadOS 16.5.1,](<https://support.apple.com/en-us/HT213823>) and [macOS 13.4.1](<https://support.apple.com/en-us/HT213825>) RSR's, how to remove and detect.
 
-
-
 <!--more-->
 
- 
+
 
 ## What's the issue?
 
@@ -40,9 +38,9 @@ Apple has detailed in both the original [iOS 16.5.1, iPadOS 16.5.1,](<https://su
 This boils down to manual removal (as is the way with all RSR's), and the steps to remove as per the below:
 
 > > _iPhone or iPad: Open Settings > About > iOS Version, then tap "Remove Security Response." Tap Remove to confirm._
->> 
+>>
 >> Mac: Choose the Apple menu  > About this Mac, then click More Information. Under macOS, click the Info (i) button next to the version number. Click Remove and Restart, then click to confirm.
-> 
+>
 > <https://support.apple.com/en-us/HT213825>
 
 ## Detection using Jamf Pro

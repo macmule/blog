@@ -1,14 +1,14 @@
 ---
 layout: single
 title: "Signing up to Adobe Creative Cloud product update emails"
-date: 2021-10-06 22:02:00 
+date: 2021-10-06 22:02:00
 header:
   teaser: /assets/images/2021/10/AdobeCreativeCloudDesktopApp-300x300.png
 categories:
-  - "How to"
+- "How to"
 tags:
-  - "Adobe"
-  - "Adobe Creative Cloud Desktop App"
+- "Adobe"
+- "Adobe Creative Cloud Desktop App"
 ---
 
 ![](/assets/images/2021/10/AdobeCreativeCloudDesktopApp-300x300.png)
@@ -19,21 +19,17 @@ Well, Adobe does have a way to notify you via email. But it's a little hidden, a
 
 See below for how to subscribe to these email updates.
 
-
-
 <!--more-->
 
- 
 
-# Requirements
+
+## Requirements
 
   1. An account with access to [adminconsole.adobe.com](<https://adminconsole.adobe.com>) (It doesn't seem to matter what license you have, as Teams still has the needed access)
   2. The account will need an email associated (not sure if you can get past step 1 without this)
   3. The account will need access to the Packages tab within the [adminconsole.adobe.com](<https://adminconsole.adobe.com>)
 
-
-
-# What's next?
+## What's next?
 
   1. Login to [adminconsole.adobe.com](<https://adminconsole.adobe.com>)
   2. Click "Packages" within the top menu items
@@ -42,7 +38,7 @@ See below for how to subscribe to these email updates.
 
 ![](/assets/images/2021/10/Screenshot-2021-10-06-at-21.21.00-1024x337.png)
 
-# When, what and what's missing?
+## When, what and what's missing?
 
 The emails are released on a Monday, and will include updates for items released since the last email, and look like the below:
 
@@ -56,7 +52,5 @@ However, the following titles seem to be omitted:
   2. Adobe XD
   3. Until the email prior to this post, none of the Adobe Substance 3D applications were included. But Stager has started to show and others might too.
   4. It's also worth bearing in mind that these emails pertain to Creative Cloud products, which are the products you can create packages of within [adminconsole.adobe.com](<https://adminconsole.adobe.com>)
-
-
 
 And, as per the last point, as the emails pertain to the Creative Cloud products which  you can create packages of within [adminconsole.adobe.com](<https://adminconsole.adobe.com>) you might get an update for a prior Creative Cloud release (as shown by Dimension above). But for other titles you might need to double check the major version.

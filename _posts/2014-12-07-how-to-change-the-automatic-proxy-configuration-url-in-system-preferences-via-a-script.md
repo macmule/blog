@@ -1,28 +1,26 @@
 ---
 layout: single
 title: "How To: Change the \"Automatic Proxy Configuration\" url in System Preferences via a Script"
-date: 2014-12-07 22:07:15 
+date: 2014-12-07 22:07:15
 header:
   teaser: /assets/images/2011/09/auto-proxy-url.jpg
 categories:
-  - "How to"
+- "How to"
 tags:
-  - "10.6"
-  - "10.7"
-  - "OSX"
-  - "Policy"
-  - "Scripting"
+- "10.6"
+- "10.7"
+- "OSX"
+- "Policy"
+- "Scripting"
 ---
 
 [![](/assets/images/2011/09/auto-proxy-url.jpg)](</assets/images/2011/09/auto-proxy-url.jpg>)
 
 The "Automatic Proxy Configuration" url in System Preferences is used to point the clients to a PAC file to set the proxy server when on the Office LAN. Below are some scripts to manage this setting.
 
-
-
 <!--more-->
 
- 
+
 
 1\. This version will only set the "Automatic Proxy Configuration" url for the defined services.
 

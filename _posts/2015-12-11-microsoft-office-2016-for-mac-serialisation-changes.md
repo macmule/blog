@@ -5,9 +5,9 @@ date: 2015-12-11 00:28:04
 header:
   teaser: /assets/images/2015/12/Microsoft-Office-2016-for-Mac_thumb800.jpg
 categories:
-  - "Musing"
+- "Musing"
 tags:
-  - "Office 2016"
+- "Office 2016"
 ---
 
 ![Microsoft-Office-2016-for-Mac_thumb800](/assets/images/2015/12/Microsoft-Office-2016-for-Mac_thumb800.jpg)
@@ -18,13 +18,9 @@ This update is 15.17 & is the first that has a few changes that may affect the w
 
 These changes are going to be later enforced in 15.20 & onwards. Below are some details on the changes, some of the why & how via the power of the [MacAdmins.org Slack](<http://macadmins.org>) & the awesome [@pbowden](https://macadmins.enterprise.slack.com/team/U0E006XK8) that some of us have had a sneak peek.
 
-
-
 <!--more-->
 
-
-
-# What's Changing?
+## What's Changing?
 
 When you download the .iso from VLSC you'll notice two packages within it:
 
@@ -32,7 +28,7 @@ When you download the .iso from VLSC you'll notice two packages within it:
 
 The change is the new second pkg: "Microsoft_Office_2016_VL_Serializer.pkg"
 
-## What's that about?
+### What's that about?
 
 Well, for a while now it's been fairly common practice to deploy the Office license to Macs outside of the Office installers or updates.
 
@@ -40,7 +36,7 @@ This came about as on occasion an [Office Update or Installer would delete the f
 
 However, whilst the deletion itself was a bug, the ability to use the license.plist across Macs was also a bug.
 
-## What is it & should I use it?
+### What is it & should I use it?
 
 With Office 2016, Microsoft are moving to a device based serialisation method. Which means that deploying the plist /Library/Preferences/com.microsoft.office.licensingv2.plist will no longer work.
 
@@ -58,13 +54,13 @@ Running this will correctly serialise the Office 2016 suite, & should be run fro
 
 To be clear, this will only affect you if using the Volume Licensed version of Office 2016 & not the Office365 version.
 
-## What happens if I carry on copying the licensing.plist?
+### What happens if I carry on copying the licensing.plist?
 
 For now, not much.
 
 15.17 is the first release with the "Microsoft_Office_2016_VL_Serializer.pkg", from 15.20 (scheduled for Q1 2016) you will have to use the correct license.
 
-## How did people find this out?
+### How did people find this out?
 
 Well a little over a month ago a gentleman with the nick [@pbowden](https://macadmins.enterprise.slack.com/team/U0E006XK8) hopped into the #microsoft-office channel on the [MacAdmins.org Slack](<http://macadmins.org>), this was awesome as [@pbowden](https://macadmins.enterprise.slack.com/team/U0E006XK8) is a: Software engineer for Office for Mac/iOS at Microsoft, a fellow Brit & nice guy.
 

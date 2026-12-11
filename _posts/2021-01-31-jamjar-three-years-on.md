@@ -1,15 +1,15 @@
 ---
 layout: single
 title: "jamJAR: Three years on"
-date: 2021-01-31 16:27:49 
+date: 2021-01-31 16:27:49
 header:
   teaser: /assets/images/2021/01/jnuc-2020-landing-page-hero-virtual-1-1024x378.jpg
 categories:
-  - "Talks"
+- "Talks"
 tags:
-  - "jamjar"
-  - "JNUC"
-  - "JNUC2020"
+- "jamjar"
+- "JNUC"
+- "JNUC2020"
 ---
 
 ![](/assets/images/2021/01/jnuc-2020-landing-page-hero-virtual-1-1024x378.jpg)
@@ -42,6 +42,6 @@ You can see an example below:
 
 However, with Apple silicon has come changes with the [softwareupdate binary as detailed previously.](<https://macmule.com/2020/12/15/apple-silicon-the-softwareupdate-binary-and-password-prompts/>)
 
-This will impact this functionality within Munki (and other tools), which will then impact jamJAR. 
+This will impact this functionality within Munki (and other tools), which will then impact jamJAR.
 
 So this functionality might need to be removed, and looking into an alternative (as well as hoping this new behaviour will change), is why the delay in posting this blog post.

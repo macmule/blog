@@ -1,13 +1,13 @@
 ---
 layout: single
 title: "Apple platform deployment - Accessing the latest version when your locale is neither en-ca or en-us"
-date: 2023-06-06 09:29:51 
+date: 2023-06-06 09:29:51
 header:
   teaser: /assets/images/2023/06/Screenshot-2023-06-06-at-09.09.15-1-1024x857.png
 categories:
-  - "Info"
+- "Info"
 tags:
-  - "Apple platform deployment"
+- "Apple platform deployment"
 ---
 
 [![](/assets/images/2023/06/Screenshot-2023-06-06-at-09.09.15-1-1024x857.png)](</assets/images/2023/06/Screenshot-2023-06-06-at-09.09.15-1.png>)
@@ -16,11 +16,9 @@ TL;DR - To get the latest version of Apple platform deployment which has been up
 
 More details on this below.
 
-
-
 <!--more-->
 
- 
+
 
 ## Déjà vu
 
@@ -51,6 +49,6 @@ There is a 2 week turnaround in updating Apple platform deployment to other loca
 ## Feedback
 
 In my prior post, I mentioned that I filed some feedback on this and I've just updated to advise that the issue has returned with the latest updates.
-    
-    
+
+
     FB11718598 (When a locales documentation isn’t available, redirect to en-US)

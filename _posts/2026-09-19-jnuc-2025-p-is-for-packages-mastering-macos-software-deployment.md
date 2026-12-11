@@ -1,14 +1,14 @@
 ---
 layout: single
 title: "JNUC 2025: P is for Packages: Mastering macOS Software Deployment"
-date: 2026-09-19 17:00:00 
+date: 2026-09-19 17:00:00
 header:
   teaser: /assets/images/2026/09/Untitled-1024x576.png
 categories:
-  - "Talks"
+- "Talks"
 tags:
-  - "JNUC"
-  - "packages"
+- "JNUC"
+- "packages"
 ---
 
 [![](/assets/images/2026/09/Untitled-1024x576.png)](</assets/images/2026/09/Untitled.png>)
@@ -17,11 +17,9 @@ On the Thursday of JNUC 2025, I presented a slightly more Jamf Pro focussed vers
 
 See below for a link to the video, the GitHub repo with all of the links and a link to the JNUC 2025 YouTube playlist.
 
-
-
 <!--more-->
 
- 
+
 
 ## The video
 

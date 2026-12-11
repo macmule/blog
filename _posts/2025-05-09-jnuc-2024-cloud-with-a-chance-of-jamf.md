@@ -1,13 +1,13 @@
 ---
 layout: single
 title: "JNUC 2024: Cloud with a chance of Jamf"
-date: 2025-05-09 23:23:04 
+date: 2025-05-09 23:23:04
 header:
   teaser: /assets/images/2025/05/Cloud-with-a-chance-of-Jamf-1024x573.png
 categories:
-  - "Talks"
+- "Talks"
 tags:
-  - "JNUC2024"
+- "JNUC2024"
 ---
 
 [![](/assets/images/2025/05/Cloud-with-a-chance-of-Jamf-1024x573.png)](</assets/images/2025/05/Cloud-with-a-chance-of-Jamf.png>)
@@ -16,11 +16,9 @@ I was finalising my [macad.uk 2025 talk](<https://www.macad.uk>), when I realise
 
 Below you'll find a link to the video, the GitHub repo with all of the links as well as PDF of the slides, and lastly a link to the [JNUC2024](<https://www.youtube.com/playlist?list=PLlxHm_Px-Ie1NYs8E3zHEL0ktmM-Mrgzn>) playlist.
 
-
-
 <!--more-->
 
- 
+
 
 ## The Video
 

@@ -1,13 +1,13 @@
 ---
 layout: single
 title: "Jamf Enrollment Customization - kCFErrorDomainCFNetwork:303"
-date: 2020-05-02 16:43:48 
+date: 2020-05-02 16:43:48
 header:
   teaser: /assets/images/2020/05/Screenshot-2020-05-02-16.14.39-300x203.png
 categories:
-  - "Errors"
+- "Errors"
 tags:
-  - "Jamf Pro"
+- "Jamf Pro"
 ---
 
 ![](/assets/images/2020/05/Screenshot-2020-05-02-16.14.39-300x203.png)

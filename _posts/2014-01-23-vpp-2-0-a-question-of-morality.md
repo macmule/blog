@@ -1,11 +1,11 @@
 ---
 layout: single
 title: "VPP 2.0 & \"A Question Of Morality\""
-date: 2014-01-23 22:35:10 
+date: 2014-01-23 22:35:10
 header:
   teaser: /assets/images/2021/11/vpp-128x128_2x.png
 categories:
-  - "Musing"
+- "Musing"
 ---
 
 [![](/assets/images/2021/11/vpp-128x128_2x.png)](</assets/images/2021/11/vpp-128x128_2x.png>)
@@ -18,11 +18,9 @@ After several discussions with various Apple employees we came to a solution, wh
 
 So how did the conversations get to that point? Well, let me explain..
 
-
-
 <!--more-->
 
- 
+
 
 If you head over to <http://www.pentland.com/contact-us.html> you will see that we have a global presence, & whilst we do not have Macs in every office (I'm working on it ok!), we do have Macs in the UK, US & Hong Kong.
 
@@ -33,8 +31,8 @@ This itself gives a headache when it comes to VPP as currently VPP is only avail
 Another thing we needed to consider was how many VPP accounts we wanted, you should have one per country that has VPP available.. which means our 200 seat licenses would be split across UK & US VPP accounts as well as some other mechanism for our Macs in Hong Kong.
 
 During the discussions the Apple representatives pointed us to [Addendum E in the iTunes Store Terms & Conditions](<http://www.apple.com/legal/internet-services/itunes/volume/us/terms.html#ADDENDUM>).
-    
-    
+
+
     E. ADDENDUM TO APP STORE TERMS AND CONDITIONS
     You agree that your authorization is limited to purchasing Volume Content solely for use by Your Authorized End Users in accordance with the Terms. Solely as an accommodation to you, Apple agrees to permit you to use a single Content Code to sync an App Store Product to multiple devices, up to the number of codes you have purchased (instead of having to redeem a separate code), provided that you meet the following terms:
     • You agree to sync no more copies than the number of codes you purchased.
@@ -48,13 +46,11 @@ As we centrally manage our Macs from the UK, & use Casper to track our licenses 
 
 So the steps we decided upon are below;
 
-  * We enrolled in the UK under the VPP scheme & "purchased" 200 licenses for Mavericks & the iLife '13 apps. (As we manage/control our global estate from the UK, we are using the licenses from the UK VPP for all our Macs).
-  * Macs that are updated to 10.9 have the iLife '09 suite uninstalled. (As leaving these installed post a Mavericks update will prompt the user to download the iLife '13 copies from the App Store &, technically the only software on a company Mac should be licensed to the company that owns the Mac).
-  * We then advise people to download the iLife '13 suite from Self Service, these applications are licensed under a company Apple ID.
-  * We then update these apps as a part of our weekly patching, this means that if someone installs their own licensed copies of the iLife suite.. we will uninstall & install our licensed copies. (This is done so we know we own the license & to stop us having an issue where apps that we support cannot be updated due to the AppleID's owner leaving the company).
-  * The iWork apps are deployed in a similar manner, but scoped to 2013+ Macs.
-
-
+- We enrolled in the UK under the VPP scheme & "purchased" 200 licenses for Mavericks & the iLife '13 apps. (As we manage/control our global estate from the UK, we are using the licenses from the UK VPP for all our Macs).
+- Macs that are updated to 10.9 have the iLife '09 suite uninstalled. (As leaving these installed post a Mavericks update will prompt the user to download the iLife '13 copies from the App Store &, technically the only software on a company Mac should be licensed to the company that owns the Mac).
+- We then advise people to download the iLife '13 suite from Self Service, these applications are licensed under a company Apple ID.
+- We then update these apps as a part of our weekly patching, this means that if someone installs their own licensed copies of the iLife suite.. we will uninstall & install our licensed copies. (This is done so we know we own the license & to stop us having an issue where apps that we support cannot be updated due to the AppleID's owner leaving the company).
+- The iWork apps are deployed in a similar manner, but scoped to 2013+ Macs.
 
 So the "question of morality" part has come about as _technically_ , this can be seen as breaking Apples iTunes Terms & Conditions in some ways.. but also can be seen as us making inroads to follow them.
 

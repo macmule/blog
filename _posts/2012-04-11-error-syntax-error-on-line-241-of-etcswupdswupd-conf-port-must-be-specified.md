@@ -1,14 +1,14 @@
 ---
 layout: single
 title: "Error: Syntax error on line 241 of /etc/swupd/swupd.conf: Port must be specified"
-date: 2012-04-11 10:34:07 
+date: 2012-04-11 10:34:07
 header:
   teaser: /assets/images/2015/11/SoftwareUpdate.png
 categories:
-  - "Errors"
+- "Errors"
 tags:
-  - "ASUS"
-  - "OSX Server"
+- "ASUS"
+- "OSX Server"
 ---
 
 [![](/assets/images/2015/11/SoftwareUpdate.png)](</assets/images/2015/11/SoftwareUpdate.png>)
@@ -19,13 +19,11 @@ Syntax error on line 241 of /etc/swupd/swupd.conf: Port must be specified
 
 Below can be found more details and the solution.
 
-
-
 <!--more-->
 
- 
 
-# Discovery
+
+## Discovery
 
 In the Server Admin GUI I checked the value of the "Provide updates using Port:" & sure enough, it was empty.
 
@@ -43,15 +41,15 @@ However, on restarting the service the file changed the value back to:
 
 `Listen *:portToUse`
 
-# Solution
+## Solution
 
 So with the Apple Software Update Service running, I edited line 241 so it read;
 
 `Listen *:8088`
 
 The error log started to fill with the normal gumpf:
-    
-    
+
+
     [Wed Apr 11 09:04:05 2012] [notice] mod_bw : Memory Allocated 32 bytes (each conf takes 32 bytes)
     [Wed Apr 11 09:04:05 2012] [notice] mod_bw : Version 0.8 - Initialized [1 Confs]
     [Wed Apr 11 09:04:05 2012] [notice] Apache/2.2.21 (Unix) configured -- resuming normal operations

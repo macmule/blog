@@ -1,14 +1,14 @@
 ---
 layout: single
 title: "MacAD.UK 2025: P is for Packages"
-date: 2025-06-11 21:13:40 
+date: 2025-06-11 21:13:40
 header:
   teaser: /assets/images/2025/06/Untitled-1.png
 categories:
-  - "Talks"
+- "Talks"
 tags:
-  - "macaduk"
-  - "packages"
+- "macaduk"
+- "packages"
 ---
 
 [![](/assets/images/2025/06/Untitled-1.png)](</assets/images/2025/06/Untitled-1.png>)
@@ -17,11 +17,9 @@ During [macad.uk](<https://www.macad.uk>) 2025, I presented on Packages.. with t
 
 See below for a link to the video, the GitHub repo with all of the links and the slides AI prompts.. as well as a link to the [](<https://www.youtube.com/playlist?list=PLmBOyWhgnnx9EoZVSRdzvbmOiI7lREkJk>)[](<https://macad.uk>)macad.uk 2025 YouTube playlist.
 
-
-
 <!--more-->
 
- 
+
 
 ## The video
 

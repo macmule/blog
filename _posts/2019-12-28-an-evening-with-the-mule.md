@@ -1,15 +1,15 @@
 ---
 layout: single
 title: "An Evening with the Mule"
-date: 2019-12-28 22:01:01 
+date: 2019-12-28 22:01:01
 header:
   teaser: /assets/images/2019/12/Episode-Header-143.png
 categories:
-  - "Talks"
+- "Talks"
 tags:
-  - "AutoCasperNBI"
-  - "AutoImagrNBI"
-  - "Podcast"
+- "AutoCasperNBI"
+- "AutoImagrNBI"
+- "Podcast"
 ---
 
 ![](/assets/images/2019/12/Episode-Header-143.png)
@@ -18,20 +18,18 @@ As mentioned in my [last post,](<https://macmule.com/2019/11/09/farewell-autocas
 
 This was actually some weeks ago, but things have been busy. Apologies for the delay but the details can be found below.
 
-
-
 <!--more-->
 
- 
 
-# Link to the Episode
+
+## Link to the Episode
 
 <http://podcast.macadmins.org/2019/11/13/episode-143-an-evening-with-the-mule/>
 
-# About the MacAdmins.org Podcast
+## About the MacAdmins.org Podcast
 
 [About](<http://podcast.macadmins.org/about-the-macadmins-org-podcast/>)
 
-# MacAdmins.org Podcast Site
+## MacAdmins.org Podcast Site
 
 [http](<https://podcast.macadmins.org>)[s://podcast.macadmins.org](<https://podcast.macadmins.org>)

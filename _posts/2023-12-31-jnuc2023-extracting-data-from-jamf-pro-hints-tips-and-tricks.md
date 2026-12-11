@@ -1,15 +1,15 @@
 ---
 layout: single
 title: "JNUC2023: Extracting data from Jamf Pro: Hints, Tips and Tricks"
-date: 2023-12-31 16:45:11 
+date: 2023-12-31 16:45:11
 header:
   teaser: /assets/images/2023/12/Untitled-1024x576.png
 categories:
-  - "Talks"
+- "Talks"
 tags:
-  - "API"
-  - "Jamf Pro"
-  - "JNUC2023"
+- "API"
+- "Jamf Pro"
+- "JNUC2023"
 ---
 
 [![](/assets/images/2023/12/Untitled-1024x576.png)](</assets/images/2023/12/Untitled.png>)
@@ -18,11 +18,9 @@ During [JNUC2023](<https://www.jamf.com/events/jamf-nation-user-conference/2023/
 
 See below for a link to the video, the GitHub repo with all of the links as well as PDF of the slides, and lastly a link to the [JNUC2023](<https://www.youtube.com/playlist?list=PLlxHm_Px-Ie0FDHdVMYBW-wRZv3OnHvUn>) playlist.
 
-
-
 <!--more-->
 
- 
+
 
 ## The Video
 

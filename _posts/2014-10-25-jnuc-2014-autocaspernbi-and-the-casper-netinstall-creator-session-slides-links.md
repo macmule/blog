@@ -1,15 +1,15 @@
 ---
 layout: single
 title: "JNUC 2014 AutoCasperNBI and the Casper NetInstall Creator - Session Slides & Links"
-date: 2014-10-25 16:00:12 
+date: 2014-10-25 16:00:12
 header:
   teaser: /assets/images/2014/10/1932674_899299676746746_5904681699686308528_o-1024x768.jpg
 categories:
-  - "Talks"
+- "Talks"
 tags:
-  - "AutoCasperNBI"
-  - "JNUC"
-  - "NetBoot"
+- "AutoCasperNBI"
+- "JNUC"
+- "NetBoot"
 ---
 
 [![1932674_899299676746746_5904681699686308528_o](/assets/images/2014/10/1932674_899299676746746_5904681699686308528_o-1024x768.jpg)](</assets/images/2014/10/1932674_899299676746746_5904681699686308528_o.jpg>)Photo courtesy of Richard Purves
@@ -24,11 +24,9 @@ Also, a special mention to those whom beta-tested AutoCasperNBI & my JAMF buddie
 
 Below are some links to the content that was covered, as well as some links from the Q&A.
 
-
-
 <!--more-->
 
- 
+
 
 ## **Session Content**
 
