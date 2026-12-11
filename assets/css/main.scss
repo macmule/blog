@@ -352,17 +352,34 @@ a:has(> img) {
 }
 
 // Google CSE search widget — full width
-.gsc-search-box,
-.gsc-search-box-tools,
-.gsc-input-box,
-.gsc-search-box table,
-.gsc-search-box tbody,
-.gsc-search-box tr {
+// The MM theme sets table { display: block } globally which breaks CSE layout.
+// Restore proper table display and force full width.
+.gcse-search,
+.gsc-control-cse,
+.gsc-control-wrapper-cse,
+form.gsc-search-box {
   width: 100% !important;
 }
 
-.gcse-search,
-form.gsc-search-box {
+.gsc-control-cse table {
+  display: table !important;
+  overflow-x: visible !important;
+  width: 100% !important;
+  table-layout: fixed !important;
+  margin-bottom: 0 !important;
+}
+
+td.gsc-input {
+  width: 100% !important;
+}
+
+td.gsc-search-button,
+td.gsc-clear-button {
+  width: 1px !important;
+  white-space: nowrap !important;
+}
+
+.gsc-input-box {
   width: 100% !important;
 }
 
